@@ -1,0 +1,4500 @@
+{
+    "id": 1,
+    "analogy": "Nếu hồ tương ứng với biển, thì cần thiết tương ứng với ....",
+    "true_preds": [
+        "quan trọng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu hồ tương ứng với biển, thì cần thiết tương ứng với ....\n\nTrong trường hợp này, chúng ta có thể suy luận rằng \"cần thiết\" tương ứng với \"biển.\" Vì vậy, câu trả lời là \"biển.\""
+}
+{
+    "id": 2,
+    "analogy": "Nếu mưa phùn tương ứng với mưa, thì nỗi đau tương ứng với ....",
+    "true_preds": [
+        "tra tấn"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu mưa phùn tương ứng với mưa, thì nỗi đau tương ứng với sự nhẹ nhàng."
+}
+{
+    "id": 3,
+    "analogy": "Nếu ngủ gật tương ứng với ngủ, thì hấp dẫn tương ứng với ....",
+    "true_preds": [
+        "thú vị"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu ngủ gật tương ứng với ngủ, thì hấp dẫn tương ứng với tỉnh táo."
+}
+{
+    "id": 4,
+    "analogy": "Nếu mưa phùn tương ứng với mưa, thì yếu kém tương ứng với ....",
+    "true_preds": [
+        "bị đau đớn"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu mưa phùn tương ứng với mưa, thì yếu kém tương ứng với mạnh mẽ."
+}
+{
+    "id": 5,
+    "analogy": "Nếu bữa tối tương ứng với tiệc, thì ngủ trưa tương ứng với ....",
+    "true_preds": [
+        "ngủ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu bữa tối tương ứng với tiệc, thì ngủ trưa tương ứng với ....\n\nCâu trả lời là \"nghỉ ngơi.\" Giống như bữa tối là một sự kiện xã hội lớn, tiệc tùng, thì ngủ trưa là một khoảng thời gian nghỉ ngơi và thư giãn."
+}
+{
+    "id": 6,
+    "analogy": "Nếu buồn tương ứng với tuyệt vọng, thì tốt tương ứng với ....",
+    "true_preds": [
+        "thịnh vượng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu buồn tương ứng với tuyệt vọng, thì tốt tương ứng với hạnh phúc."
+}
+{
+    "id": 7,
+    "analogy": "Nếu sáng tạo tương ứng với tài tình, thì không thích tương ứng với ....",
+    "true_preds": [
+        "ghét"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu sáng tạo tương ứng với tài tình, thì không thích tương ứng với ...."
+}
+{
+    "id": 8,
+    "analogy": "Nếu mệt tương ứng với kiệt sức, thì không vui tương ứng với ....",
+    "true_preds": [
+        "khốn khổ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu mệt tương ứng với kiệt sức, thì không vui tương ứng với hạnh phúc."
+}
+{
+    "id": 9,
+    "analogy": "Nếu ẩm ướt tương ứng với ướt sũng, thì không may tương ứng với ....",
+    "true_preds": [
+        "thảm họa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu ẩm ướt tương ứng với ướt sũng, thì không may tương ứng với ...., chúng ta có thể suy luận rằng \"may mắn\" tương ứng với \"không may mắn.\" Do đó, \"may mắn\" tương ứng với \"không may mắn.\""
+}
+{
+    "id": 10,
+    "analogy": "Nếu xấu tương ứng với tồi tệ, thì làm phiền tương ứng với ....",
+    "true_preds": [
+        "làm bực tức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu xấu tương ứng với tồi tệ, thì làm phiền tương ứng với ....\n\nCâu trả lời là \"buồn chán.\" Trong ngữ cảnh này, \"xấu\" và \"tồi tệ\" có thể được coi là đối lập của \"tốt\" và \"tốt,\" tương ứng. Tương tự, \"làm phiền\" và \"buồn chán\" có thể được coi là đối lập của \"vui vẻ\" và \"vui vẻ.\" Do đó, nếu \"xấu\" tương ứng với \"tồi tệ,\" thì \"làm phiền\" tương ứng với \"buồn chán.\""
+}
+{
+    "id": 11,
+    "analogy": "Nếu bối rối tương ứng với lạc lối, thì ngựa con tương ứng với ....",
+    "true_preds": [
+        "ngựa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu bối rối tương ứng với lạc lối, thì ngựa con tương ứng với ngựa trưởng thành."
+}
+{
+    "id": 12,
+    "analogy": "Nếu mưa phùn tương ứng với mưa, thì mệt tương ứng với ....",
+    "true_preds": [
+        "kiệt sức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu mưa phùn tương ứng với mưa, thì mệt tương ứng với ....\n\nCâu trả lời là \"khỏe mạnh.\" Mưa phùn và mưa đều là những dạng của mưa, và mệt và khỏe mạnh là những trạng thái đối lập của sự mệt mỏi."
+}
+{
+    "id": 13,
+    "analogy": "Nếu cần thiết tương ứng với quan trọng, thì ngon tương ứng với ....",
+    "true_preds": [
+        "thơm ngon"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu cần thiết tương ứng với quan trọng, thì ngon tương ứng với ....\n\nCâu trả lời là \"thích thú.\" Trong ngữ cảnh này, \"ngon\" tương tự như \"quan trọng\" giống như \"cần thiết\" tương tự với \"quan trọng.\" Vì vậy, \"thích thú\" là từ tương ứng với \"ngon\" trong ngữ cảnh này."
+}
+{
+    "id": 14,
+    "analogy": "Nếu sợ tương ứng với kinh hãi, thì nỗi đau tương ứng với ....",
+    "true_preds": [
+        "tra tấn"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu sợ tương ứng với kinh hãi, thì nỗi đau tương ứng với đau đớn."
+}
+{
+    "id": 15,
+    "analogy": "Nếu cười khúc khích tương ứng với cười, thì biển tương ứng với ....",
+    "true_preds": [
+        "đại dương"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu cười khúc khích tương ứng với cười, thì biển tương ứng với đại dương."
+}
+{
+    "id": 16,
+    "analogy": "Nếu xấu tương ứng với tồi tệ, thì sáng tạo tương ứng với ....",
+    "true_preds": [
+        "tài tình"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu xấu tương ứng với tồi tệ, thì sáng tạo tương ứng với ....\n\nCâu trả lời là \"tốt.\" Trong ngữ cảnh này, \"xấu\" tương đương với \"tồi tệ,\" và \"sáng tạo\" tương đương với \"tốt.\" Vì vậy, nếu \"xấu\" tương ứng với \"tồi tệ,\" thì \"sáng tạo\" tương ứng với \"tốt.\""
+}
+{
+    "id": 17,
+    "analogy": "Nếu mặc cảm tội lỗi tương ứng với hối hận, thì hắt hơi tương ứng với ....",
+    "true_preds": [
+        "viêm phổi"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Hắt hơi tương ứng với ho."
+}
+{
+    "id": 18,
+    "analogy": "Nếu tức giận tương ứng với bực tức, thì vui mừng tương ứng với ....",
+    "true_preds": [
+        "vui sướng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Vui mừng tương ứng với hạnh phúc."
+}
+{
+    "id": 19,
+    "analogy": "Nếu cần thiết tương ứng với quan trọng, thì không vui tương ứng với ....",
+    "true_preds": [
+        "khốn khổ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu cần thiết tương ứng với quan trọng, thì không vui tương ứng với ...., câu trả lời là \"không quan trọng.\""
+}
+{
+    "id": 20,
+    "analogy": "Nếu phản đối tương ứng với ghét bỏ, thì cơn mưa tương ứng với ....",
+    "true_preds": [
+        "mưa rào"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu phản đối tương ứng với ghét bỏ, thì cơn mưa tương ứng với nắng."
+}
+{
+    "id": 21,
+    "analogy": "Nếu con khỉ tương ứng với khỉ đột, thì yếu kém tương ứng với ....",
+    "true_preds": [
+        "bị đau đớn"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu con khỉ tương ứng với khỉ đột, thì yếu kém tương ứng với mạnh mẽ."
+}
+{
+    "id": 22,
+    "analogy": "Nếu hồ tương ứng với biển, thì nỗi đau tương ứng với ....",
+    "true_preds": [
+        "tra tấn"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu hồ tương ứng với biển, thì nỗi đau tương ứng với sự bình yên."
+}
+{
+    "id": 23,
+    "analogy": "Nếu khóc tương ứng với kêu gào, thì cần thiết tương ứng với ....",
+    "true_preds": [
+        "quan trọng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu khóc tương ứng với kêu gào, thì cần thiết tương ứng với ...., chúng ta có thể suy luận rằng cần thiết tương ứng với \"không cần thiết.\" Điều này là do khi một cái gì đó là cần thiết, nó là bắt buộc hoặc quan trọng, trong khi không cần thiết có nghĩa là không bắt buộc hoặc không quan trọng. Vì vậy, tương ứng với \"không cần thiết\" sẽ là một lựa chọn hợp lý."
+}
+{
+    "id": 24,
+    "analogy": "Nếu ẩm ướt tương ứng với ướt sũng, thì đói bụng tương ứng với ....",
+    "true_preds": [
+        "đói"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu ẩm ướt tương ứng với ướt sũng, thì đói bụng tương ứng với đói."
+}
+{
+    "id": 25,
+    "analogy": "Nếu làm phiền tương ứng với làm bực tức, thì ngựa con tương ứng với ....",
+    "true_preds": [
+        "ngựa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu làm phiền tương ứng với làm bực tức, thì ngựa con tương ứng với ngựa trưởng thành."
+}
+{
+    "id": 26,
+    "analogy": "Nếu bữa tối tương ứng với tiệc, thì hấp dẫn tương ứng với ....",
+    "true_preds": [
+        "thú vị"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu bữa tối tương ứng với tiệc, thì hấp dẫn tương ứng với ....\n\nCâu trả lời là \"thú vị.\" Tương tự như cách bữa tối và tiệc đều là những sự kiện xã hội, hấp dẫn và thú vị đều là những tính từ mô tả trải nghiệm hoặc tình huống thú vị và hấp dẫn."
+}
+{
+    "id": 27,
+    "analogy": "Nếu đói bụng tương ứng với đói, thì ngon tương ứng với ....",
+    "true_preds": [
+        "thơm ngon"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu đói bụng tương ứng với đói, thì ngon tương ứng với no."
+}
+{
+    "id": 28,
+    "analogy": "Nếu sự tin tưởng tương ứng với sự cuồng tín, thì mặc cảm tội lỗi tương ứng với ....",
+    "true_preds": [
+        "hối hận"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu sự tin tưởng tương ứng với sự cuồng tín, thì mặc cảm tội lỗi tương ứng với sự nghi ngờ."
+}
+{
+    "id": 29,
+    "analogy": "Nếu con mèo tương ứng với con báo, thì muốn tương ứng với ....",
+    "true_preds": [
+        "đói"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu con mèo tương ứng với con báo, thì muốn tương ứng với mèo."
+}
+{
+    "id": 30,
+    "analogy": "Nếu buồn tương ứng với tuyệt vọng, thì không vui tương ứng với ....",
+    "true_preds": [
+        "khốn khổ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu buồn tương ứng với tuyệt vọng, thì không vui tương ứng với hạnh phúc."
+}
+{
+    "id": 31,
+    "analogy": "Nếu chán nản tương ứng với tẻ nhạt, thì không vui tương ứng với ....",
+    "true_preds": [
+        "khốn khổ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu chán nản tương ứng với tẻ nhạt, thì không vui tương ứng với vui vẻ."
+}
+{
+    "id": 32,
+    "analogy": "Nếu ngon tương ứng với thơm ngon, thì ấm tương ứng với ....",
+    "true_preds": [
+        "nóng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu ngon tương ứng với thơm ngon, thì ấm tương ứng với ....\n\nCâu trả lời là \"ấm áp.\" Trong ngữ cảnh của câu hỏi, \"ấm\" tương ứng với \"lạnh\" giống như \"ngon\" tương ứng với \"thơm ngon.\" Vì vậy, nếu \"ngon\" tương ứng với \"thơm ngon,\" thì \"ấm\" tương ứng với \"ấm áp.\""
+}
+{
+    "id": 33,
+    "analogy": "Nếu hấp dẫn tương ứng với thú vị, thì ngon tương ứng với ....",
+    "true_preds": [
+        "thơm ngon"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu hấp dẫn tương ứng với thú vị, thì ngon tương ứng với ngon."
+}
+{
+    "id": 34,
+    "analogy": "Nếu cười khúc khích tương ứng với cười, thì muốn tương ứng với ....",
+    "true_preds": [
+        "đói"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu cười khúc khích tương ứng với cười, thì muốn tương ứng với ....\n\nCâu trả lời là mong muốn."
+}
+{
+    "id": 35,
+    "analogy": "Nếu mặc cảm tội lỗi tương ứng với hối hận, thì ngựa con tương ứng với ....",
+    "true_preds": [
+        "ngựa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu mặc cảm tội lỗi tương ứng với hối hận, thì ngựa con tương ứng với ngựa trưởng thành."
+}
+{
+    "id": 36,
+    "analogy": "Nếu xấu tương ứng với tồi tệ, thì đồ ăn vặt tương ứng với ....",
+    "true_preds": [
+        "ăn"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu xấu tương ứng với tồi tệ, thì đồ ăn vặt tương ứng với không lành mạnh."
+}
+{
+    "id": 37,
+    "analogy": "Nếu mệt tương ứng với kiệt sức, thì không may tương ứng với ....",
+    "true_preds": [
+        "thảm họa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu mệt tương ứng với kiệt sức, thì không may tương ứng với may mắn."
+}
+{
+    "id": 38,
+    "analogy": "Nếu làm phiền tương ứng với làm bực tức, thì con khỉ tương ứng với ....",
+    "true_preds": [
+        "khỉ đột"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu làm phiền tương ứng với làm bực tức, thì con khỉ tương ứng với con khỉ."
+}
+{
+    "id": 39,
+    "analogy": "Nếu khúc khích tương ứng với cười, thì yêu tương ứng với ....",
+    "true_preds": [
+        "yêu mến"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu khúc khích tương ứng với cười, thì yêu tương ứng với hạnh phúc."
+}
+{
+    "id": 40,
+    "analogy": "Nếu căn nhà tương ứng với lâu đài, thì hồ tương ứng với ....",
+    "true_preds": [
+        "biển"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu căn nhà tương ứng với lâu đài, thì hồ tương ứng với biển."
+}
+{
+    "id": 41,
+    "analogy": "Nếu đói bụng tương ứng với đói, thì biển tương ứng với ....",
+    "true_preds": [
+        "đại dương"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu đói bụng tương ứng với đói, thì biển tương ứng với nước."
+}
+{
+    "id": 42,
+    "analogy": "Nếu thích tương ứng với yêu, thì mạnh tương ứng với ....",
+    "true_preds": [
+        "mạnh mẽ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu thích tương ứng với yêu, thì mạnh tương ứng với mạnh mẽ."
+}
+{
+    "id": 43,
+    "analogy": "Nếu hấp dẫn tương ứng với thú vị, thì chạy bộ tương ứng với ....",
+    "true_preds": [
+        "chạy"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu hấp dẫn tương ứng với thú vị, thì chạy bộ tương ứng với nhàm chán."
+}
+{
+    "id": 44,
+    "analogy": "Nếu yêu tương ứng với yêu mến, thì mệt tương ứng với ....",
+    "true_preds": [
+        "kiệt sức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu mệt tương ứng với yêu mến, thì mệt tương ứng với mệt mỏi."
+}
+{
+    "id": 45,
+    "analogy": "Nếu chán nản tương ứng với tẻ nhạt, thì kích thích tương ứng với ....",
+    "true_preds": [
+        "kích động"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu chán nản tương ứng với tẻ nhạt, thì kích thích tương ứng với thú vị."
+}
+{
+    "id": 46,
+    "analogy": "Nếu đói bụng tương ứng với đói, thì buồn tương ứng với ....",
+    "true_preds": [
+        "tuyệt vọng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Buồn tương ứng với buồn."
+}
+{
+    "id": 47,
+    "analogy": "Nếu kích thích tương ứng với kích động, thì hắt hơi tương ứng với ....",
+    "true_preds": [
+        "viêm phổi"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu kích thích tương ứng với kích động, thì hắt hơi tương ứng với ngứa."
+}
+{
+    "id": 48,
+    "analogy": "Nếu khóc tương ứng với kêu gào, thì phản đối tương ứng với ....",
+    "true_preds": [
+        "ghét bỏ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu khóc tương ứng với kêu gào, thì phản đối tương ứng với im lặng."
+}
+{
+    "id": 49,
+    "analogy": "Nếu thích tương ứng với yêu, thì ấm tương ứng với ....",
+    "true_preds": [
+        "nóng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu thích tương ứng với yêu, thì ấm tương ứng với ấm."
+}
+{
+    "id": 50,
+    "analogy": "Nếu con mèo tương ứng với con báo, thì ngựa con tương ứng với ....",
+    "true_preds": [
+        "ngựa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu con mèo tương ứng với con báo, thì ngựa con tương ứng với ngựa."
+}
+{
+    "id": 51,
+    "analogy": "Nếu ngựa con tương ứng với ngựa, thì yếu kém tương ứng với ....",
+    "true_preds": [
+        "bị đau đớn"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu ngựa con tương ứng với ngựa, thì yếu kém tương ứng với mạnh mẽ."
+}
+{
+    "id": 52,
+    "analogy": "Nếu ngựa con tương ứng với ngựa, thì ngon tương ứng với ....",
+    "true_preds": [
+        "thơm ngon"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu ngựa con tương ứng với ngựa, thì ngon tương ứng với ....\n\nTrong logic toán học, chúng ta có thể biểu diễn mối quan hệ này như sau:\n\nNgựa con ↔ ngựa\nNgon ↔"
+}
+{
+    "id": 53,
+    "analogy": "Nếu bữa tối tương ứng với tiệc, thì ngon tương ứng với ....",
+    "true_preds": [
+        "thơm ngon"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu bữa tối tương ứng với tiệc, thì ngon tương ứng với ....\n\nCâu trả lời là \"thú vị.\" Tương tự như cách bữa tối là một sự kiện trang trọng và tiệc là một sự kiện xã hội, ngon và thú vị đều là những tính từ mô tả trải nghiệm tích cực và thú vị."
+}
+{
+    "id": 54,
+    "analogy": "Nếu hỏi tương ứng với van nài, thì thích tương ứng với ....",
+    "true_preds": [
+        "yêu"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu hỏi tương ứng với van nài, thì thích tương ứng với mong muốn."
+}
+{
+    "id": 55,
+    "analogy": "Nếu vui mừng tương ứng với vui sướng, thì ngủ trưa tương ứng với ....",
+    "true_preds": [
+        "ngủ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu vui mừng tương ứng với vui sướng, thì ngủ trưa tương ứng với buồn ngủ."
+}
+{
+    "id": 56,
+    "analogy": "Nếu chán nản tương ứng với tẻ nhạt, thì cười khúc khích tương ứng với ....",
+    "true_preds": [
+        "cười"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu chán nản tương ứng với tẻ nhạt, thì cười khúc khích tương ứng với vui vẻ."
+}
+{
+    "id": 57,
+    "analogy": "Nếu bữa tối tương ứng với tiệc, thì nuông chiều tương ứng với ....",
+    "true_preds": [
+        "chiều chuộng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu bữa tối tương ứng với tiệc, thì nuông chiều tương ứng với ....\n\nCâu trả lời là \"thích thú.\" Tương tự như cách bữa tối là một sự kiện đặc biệt và tiệc tùng là một bữa tiệc lớn, nuông chiều là một hành động hoặc trạng thái tận hưởng và thích thú là một cảm giác vui vẻ và hạnh phúc."
+}
+{
+    "id": 58,
+    "analogy": "Nếu thích tương ứng với yêu, thì cần thiết tương ứng với ....",
+    "true_preds": [
+        "quan trọng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu thích tương ứng với yêu, thì cần thiết tương ứng với quan trọng."
+}
+{
+    "id": 59,
+    "analogy": "Nếu cần thiết tương ứng với quan trọng, thì yếu kém tương ứng với ....",
+    "true_preds": [
+        "bị đau đớn"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu cần thiết tương ứng với quan trọng, thì yếu kém tương ứng với không quan trọng."
+}
+{
+    "id": 60,
+    "analogy": "Nếu hắt hơi tương ứng với viêm phổi, thì sớm tương ứng với ....",
+    "true_preds": [
+        "ngay lập tức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu hắt hơi tương ứng với viêm phổi, thì sớm tương ứng với ....\n\nTrong trường hợp này, \"sớm\" tương ứng với \"không viêm phổi.\" Điều này là do hắt hơi thường là triệu chứng của viêm phổi, và \"sớm\" ngụ ý rằng người đó không bị viêm phổi."
+}
+{
+    "id": 61,
+    "analogy": "Nếu hồ tương ứng với biển, thì hắt hơi tương ứng với ....",
+    "true_preds": [
+        "viêm phổi"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu hồ tương ứng với biển, thì hắt hơi tương ứng với ....\n\nTrong trường hợp này, hắt hơi tương ứng với \"bão.\" Giống như một hồ có thể được coi là một phần nhỏ của một biển rộng lớn, hắt hơi là một phản ứng nhỏ của cơ thể đối với các kích thích như bụi hoặc phấn hoa. Tương tự, một cơn bão là một cơn bão nhỏ của thời tiết, là một phần nhỏ của một cơn bão lớn hơn."
+}
+{
+    "id": 62,
+    "analogy": "Nếu mưa phùn tương ứng với mưa, thì làm phiền tương ứng với ....",
+    "true_preds": [
+        "làm bực tức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu mưa phùn tương ứng với mưa, thì làm phiền tương ứng với nắng."
+}
+{
+    "id": 63,
+    "analogy": "Nếu tức giận tương ứng với bực tức, thì ngựa con tương ứng với ....",
+    "true_preds": [
+        "ngựa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu ngựa con tương ứng với ngựa con, thì ngựa con tương ứng với ngựa con."
+}
+{
+    "id": 64,
+    "analogy": "Nếu nuông chiều tương ứng với chiều chuộng, thì mệt tương ứng với ....",
+    "true_preds": [
+        "kiệt sức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu nuông chiều tương ứng với chiều chuộng, thì mệt tương ứng với nghỉ ngơi."
+}
+{
+    "id": 65,
+    "analogy": "Nếu đồ ăn vặt tương ứng với ăn, thì muốn tương ứng với ....",
+    "true_preds": [
+        "đói"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu đồ ăn vặt tương ứng với ăn, thì muốn tương ứng với đói."
+}
+{
+    "id": 66,
+    "analogy": "Nếu sự tin tưởng tương ứng với sự cuồng tín, thì ngon tương ứng với ....",
+    "true_preds": [
+        "thơm ngon"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu sự tin tưởng tương ứng với sự cuồng tín, thì ngon tương ứng với không ngon."
+}
+{
+    "id": 67,
+    "analogy": "Nếu tức giận tương ứng với bực tức, thì sáng tạo tương ứng với ....",
+    "true_preds": [
+        "tài tình"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu tức giận tương ứng với bực tức, thì sáng tạo tương ứng với không sáng tạo."
+}
+{
+    "id": 68,
+    "analogy": "Nếu sợ tương ứng với kinh hãi, thì không thích tương ứng với ....",
+    "true_preds": [
+        "ghét"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu sợ tương ứng với kinh hãi, thì không thích tương ứng với ...."
+}
+{
+    "id": 69,
+    "analogy": "Nếu sự tin tưởng tương ứng với sự cuồng tín, thì ngựa con tương ứng với ....",
+    "true_preds": [
+        "ngựa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu sự tin tưởng tương ứng với sự cuồng tín, thì ngựa con tương ứng với ngựa trưởng thành."
+}
+{
+    "id": 70,
+    "analogy": "Nếu sáng tạo tương ứng với tài tình, thì làm phiền tương ứng với ....",
+    "true_preds": [
+        "làm bực tức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu sáng tạo tương ứng với tài tình, thì làm phiền tương ứng với không tài tình."
+}
+{
+    "id": 71,
+    "analogy": "Nếu nỗi đau tương ứng với tra tấn, thì sớm tương ứng với ....",
+    "true_preds": [
+        "ngay lập tức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu nỗi đau tương ứng với tra tấn, thì sớm tương ứng với ....\n\nCâu trả lời là \"chậm.\" Trong ngữ cảnh này, \"sớm\" tương tự như \"tra tấn\" vì cả hai đều có ý nghĩa tiêu cực và đề cập đến những trải nghiệm khó chịu hoặc đau đớn. Do đó, \"chậm\" tương tự như \"không đau\" vì nó có ý nghĩa tích cực và đề cập đến một trải nghiệm dễ chịu hoặc thoải mái."
+}
+{
+    "id": 72,
+    "analogy": "Nếu thích tương ứng với yêu, thì cơn mưa tương ứng với ....",
+    "true_preds": [
+        "mưa rào"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu thích tương ứng với yêu, thì cơn mưa tương ứng với sự lạnh lẽo."
+}
+{
+    "id": 73,
+    "analogy": "Nếu yêu tương ứng với yêu mến, thì phản đối tương ứng với ....",
+    "true_preds": [
+        "ghét bỏ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu yêu tương ứng với yêu mến, thì phản đối tương ứng với ghét."
+}
+{
+    "id": 74,
+    "analogy": "Nếu bối rối tương ứng với lạc lối, thì muốn tương ứng với ....",
+    "true_preds": [
+        "đói"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu bối rối tương ứng với lạc lối, thì muốn tương ứng với ....?\n\nCâu trả lời là \"hiểu rõ.\" Khi ai đó bối rối, họ không hiểu rõ một tình huống hoặc vấn đề. Tương tự, khi ai đó muốn, họ đang tìm kiếm sự hiểu rõ hoặc làm rõ về một điều gì đó."
+}
+{
+    "id": 75,
+    "analogy": "Nếu ẩm ướt tương ứng với ướt sũng, thì con khỉ tương ứng với ....",
+    "true_preds": [
+        "khỉ đột"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu ẩm ướt tương ứng với ướt sũng, thì con khỉ tương ứng với khỉ."
+}
+{
+    "id": 76,
+    "analogy": "Nếu làm phiền tương ứng với làm bực tức, thì chạy bộ tương ứng với ....",
+    "true_preds": [
+        "chạy"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu làm phiền tương ứng với làm bực tức, thì chạy bộ tương ứng với thư giãn."
+}
+{
+    "id": 77,
+    "analogy": "Nếu hỏi tương ứng với van nài, thì ngủ gật tương ứng với ....",
+    "true_preds": [
+        "ngủ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu hỏi tương ứng với van nài, thì ngủ gật tương ứng với không hỏi."
+}
+{
+    "id": 78,
+    "analogy": "Nếu ẩm ướt tương ứng với ướt sũng, thì thích tương ứng với ....",
+    "true_preds": [
+        "yêu"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu ẩm ướt tương ứng với ướt sũng, thì thích tương ứng với ....\n\nCâu trả lời là \"thích thú.\""
+}
+{
+    "id": 79,
+    "analogy": "Nếu sáng tạo tương ứng với tài tình, thì mạnh tương ứng với ....",
+    "true_preds": [
+        "mạnh mẽ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu sáng tạo tương ứng với tài tình, thì mạnh tương ứng với dũng cảm."
+}
+{
+    "id": 80,
+    "analogy": "Nếu biển tương ứng với đại dương, thì mạnh tương ứng với ....",
+    "true_preds": [
+        "mạnh mẽ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu biển tương ứng với đại dương, thì mạnh tương ứng với yếu."
+}
+{
+    "id": 81,
+    "analogy": "Nếu cần thiết tương ứng với quan trọng, thì không may tương ứng với ....",
+    "true_preds": [
+        "thảm họa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu cần thiết tương ứng với quan trọng, thì không may tương ứng với ...."
+}
+{
+    "id": 82,
+    "analogy": "Nếu phản đối tương ứng với ghét bỏ, thì sớm tương ứng với ....",
+    "true_preds": [
+        "ngay lập tức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu phản đối tương ứng với ghét bỏ, thì sớm tương ứng với muộn."
+}
+{
+    "id": 83,
+    "analogy": "Nếu ẩm ướt tương ứng với ướt sũng, thì tốt tương ứng với ....",
+    "true_preds": [
+        "thịnh vượng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu ẩm ướt tương ứng với ướt sũng, thì tốt tương ứng với ...., chúng ta có thể suy luận rằng tốt tương ứng với tốt."
+}
+{
+    "id": 84,
+    "analogy": "Nếu cười khúc khích tương ứng với cười, thì đói bụng tương ứng với ....",
+    "true_preds": [
+        "đói"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu đói bụng tương ứng với cười, thì đói bụng tương ứng với không đói bụng."
+}
+{
+    "id": 85,
+    "analogy": "Nếu hấp dẫn tương ứng với thú vị, thì mệt tương ứng với ....",
+    "true_preds": [
+        "kiệt sức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu hấp dẫn tương ứng với thú vị, thì mệt tương ứng với không thú vị."
+}
+{
+    "id": 86,
+    "analogy": "Nếu không thích tương ứng với ghét, thì không may tương ứng với ....",
+    "true_preds": [
+        "thảm họa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu không thích tương ứng với ghét, thì không may tương ứng với may mắn."
+}
+{
+    "id": 87,
+    "analogy": "Nếu khúc khích tương ứng với cười, thì nuông chiều tương ứng với ....",
+    "true_preds": [
+        "chiều chuộng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu khúc khích tương ứng với cười, thì nuông chiều tương ứng với hạnh phúc."
+}
+{
+    "id": 88,
+    "analogy": "Nếu khúc khích tương ứng với cười, thì phản đối tương ứng với ....",
+    "true_preds": [
+        "ghét bỏ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu khúc khích tương ứng với cười, thì phản đối tương ứng với ....\n\nCâu trả lời là \"im lặng.\" Khi ai đó phản đối, họ thường không cười, và thay vào đó, họ giữ im lặng hoặc không nói gì."
+}
+{
+    "id": 89,
+    "analogy": "Nếu cười khúc khích tương ứng với cười, thì hồ tương ứng với ....",
+    "true_preds": [
+        "biển"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu cười khúc khích tương ứng với cười, thì hồ tương ứng với nước."
+}
+{
+    "id": 90,
+    "analogy": "Nếu sợ tương ứng với kinh hãi, thì vui mừng tương ứng với ....",
+    "true_preds": [
+        "vui sướng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu sợ tương ứng với kinh hãi, thì vui mừng tương ứng với hạnh phúc."
+}
+{
+    "id": 91,
+    "analogy": "Nếu bối rối tương ứng với lạc lối, thì mặc cảm tội lỗi tương ứng với ....",
+    "true_preds": [
+        "hối hận"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu bối rối tương ứng với lạc lối, thì mặc cảm tội lỗi tương ứng với không có tội lỗi."
+}
+{
+    "id": 92,
+    "analogy": "Nếu chán nản tương ứng với tẻ nhạt, thì thích tương ứng với ....",
+    "true_preds": [
+        "yêu"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu chán nản tương ứng với tẻ nhạt, thì thích tương ứng với thú vị."
+}
+{
+    "id": 93,
+    "analogy": "Nếu tức giận tương ứng với bực tức, thì căn nhà tương ứng với ....",
+    "true_preds": [
+        "lâu đài"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu tức giận tương ứng với bực tức, thì căn nhà tương ứng với nhà."
+}
+{
+    "id": 94,
+    "analogy": "Nếu khúc khích tương ứng với cười, thì kích thích tương ứng với ....",
+    "true_preds": [
+        "kích động"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu khúc khích tương ứng với cười, thì kích thích tương ứng với ....\n\nCâu trả lời là \"vui vẻ.\" Khi ai đó cười khúc khích, điều đó thường có nghĩa là họ đang vui vẻ hoặc thích thú với điều gì đó. Tương tự, khi một cái gì đó được mô tả là \"kích thích,\" nó thường có nghĩa là nó thú vị hoặc hấp dẫn, và do đó, nó cũng có thể được mô tả là \"vui vẻ.\""
+}
+{
+    "id": 95,
+    "analogy": "Nếu tức giận tương ứng với bực tức, thì khóc tương ứng với ....",
+    "true_preds": [
+        "kêu gào"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu tức giận tương ứng với bực tức, thì khóc tương ứng với cười."
+}
+{
+    "id": 96,
+    "analogy": "Nếu sợ tương ứng với kinh hãi, thì ngủ gật tương ứng với ....",
+    "true_preds": [
+        "ngủ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu sợ tương ứng với kinh hãi, thì ngủ gật tương ứng với tỉnh táo."
+}
+{
+    "id": 97,
+    "analogy": "Nếu căn nhà tương ứng với lâu đài, thì mạnh tương ứng với ....",
+    "true_preds": [
+        "mạnh mẽ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu căn nhà tương ứng với lâu đài, thì mạnh tương ứng với yếu."
+}
+{
+    "id": 98,
+    "analogy": "Nếu hấp dẫn tương ứng với thú vị, thì sớm tương ứng với ....",
+    "true_preds": [
+        "ngay lập tức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu hấp dẫn tương ứng với thú vị, thì sớm tương ứng với muộn."
+}
+{
+    "id": 99,
+    "analogy": "Nếu mặc cảm tội lỗi tương ứng với hối hận, thì nuông chiều tương ứng với ....",
+    "true_preds": [
+        "chiều chuộng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu mặc cảm tội lỗi tương ứng với hối hận, thì nuông chiều tương ứng với không hối hận."
+}
+{
+    "id": 100,
+    "analogy": "Nếu ngủ trưa tương ứng với ngủ, thì hắt hơi tương ứng với ....",
+    "true_preds": [
+        "viêm phổi"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Hắt hơi tương ứng với ho."
+}
+{
+    "id": 101,
+    "analogy": "Nếu sợ tương ứng với kinh hãi, thì con mèo tương ứng với ....",
+    "true_preds": [
+        "con báo"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu sợ tương ứng với kinh hãi, thì con mèo tương ứng với mèo."
+}
+{
+    "id": 102,
+    "analogy": "Nếu cười khúc khích tương ứng với cười, thì không may tương ứng với ....",
+    "true_preds": [
+        "thảm họa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu cười khúc khích tương ứng với cười, thì không may tương ứng với không vui."
+}
+{
+    "id": 103,
+    "analogy": "Nếu căn nhà tương ứng với lâu đài, thì yêu tương ứng với ....",
+    "true_preds": [
+        "yêu mến"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu căn nhà tương ứng với lâu đài, thì yêu tương ứng với tình yêu."
+}
+{
+    "id": 104,
+    "analogy": "Nếu không thích tương ứng với ghét, thì cơn mưa tương ứng với ....",
+    "true_preds": [
+        "mưa rào"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu không thích tương ứng với ghét, thì cơn mưa tương ứng với nắng."
+}
+{
+    "id": 105,
+    "analogy": "Nếu khúc khích tương ứng với cười, thì hồ tương ứng với ....",
+    "true_preds": [
+        "biển"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu khúc khích tương ứng với cười, thì hồ tương ứng với ....\n\nCâu trả lời là \"bình tĩnh.\" Khúc khích là một hình thức cười nhẹ nhàng, trong khi hồ là một hồ nước yên bình và tĩnh lặng. Cả hai đều có chung đặc điểm của sự yên bình và tĩnh lặng."
+}
+{
+    "id": 106,
+    "analogy": "Nếu bữa tối tương ứng với tiệc, thì cười khúc khích tương ứng với ....",
+    "true_preds": [
+        "cười"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu bữa tối tương ứng với tiệc, thì cười khúc khích tương ứng với tiếng cười."
+}
+{
+    "id": 107,
+    "analogy": "Nếu bối rối tương ứng với lạc lối, thì tốt tương ứng với ....",
+    "true_preds": [
+        "thịnh vượng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu bối rối tương ứng với lạc lối, thì tốt tương ứng với ....\n\nCâu trả lời là \"hạnh phúc.\" Trong ngữ cảnh này, \"tốt\" tương đương với \"hạnh phúc\" vì cả hai đều mang ý nghĩa tích cực và đối lập với \"lạc lối\" hoặc \"bối rối,\" mang ý nghĩa tiêu cực."
+}
+{
+    "id": 108,
+    "analogy": "Nếu bối rối tương ứng với lạc lối, thì phản đối tương ứng với ....",
+    "true_preds": [
+        "ghét bỏ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu bối rối tương ứng với lạc lối, thì phản đối tương ứng với rõ ràng."
+}
+{
+    "id": 109,
+    "analogy": "Nếu con khỉ tương ứng với khỉ đột, thì không vui tương ứng với ....",
+    "true_preds": [
+        "khốn khổ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu con khỉ tương ứng với khỉ đột, thì không vui tương ứng với vui vẻ."
+}
+{
+    "id": 110,
+    "analogy": "Nếu căn nhà tương ứng với lâu đài, thì thích tương ứng với ....",
+    "true_preds": [
+        "yêu"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu căn nhà tương ứng với lâu đài, thì thích tương ứng với yêu."
+}
+{
+    "id": 111,
+    "analogy": "Nếu hấp dẫn tương ứng với thú vị, thì tốt tương ứng với ....",
+    "true_preds": [
+        "thịnh vượng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu hấp dẫn tương ứng với thú vị, thì tốt tương ứng với ....\n\nCâu trả lời là \"tốt\" tương ứng với \"thú vị.\" Điều này có nghĩa là nếu một cái gì đó hấp dẫn, nó cũng thú vị, và nếu một cái gì đó tốt, nó cũng thú vị."
+}
+{
+    "id": 112,
+    "analogy": "Nếu sự tin tưởng tương ứng với sự cuồng tín, thì làm phiền tương ứng với ....",
+    "true_preds": [
+        "làm bực tức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu sự tin tưởng tương ứng với sự cuồng tín, thì làm phiền tương ứng với sự nghi ngờ."
+}
+{
+    "id": 113,
+    "analogy": "Nếu chạy bộ tương ứng với chạy, thì hồ tương ứng với ....",
+    "true_preds": [
+        "biển"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu chạy bộ tương ứng với chạy, thì hồ tương ứng với nước."
+}
+{
+    "id": 114,
+    "analogy": "Nếu ngủ gật tương ứng với ngủ, thì hồ tương ứng với ....",
+    "true_preds": [
+        "biển"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu ngủ gật tương ứng với ngủ, thì hồ tương ứng với nước."
+}
+{
+    "id": 115,
+    "analogy": "Nếu chạy bộ tương ứng với chạy, thì ngon tương ứng với ....",
+    "true_preds": [
+        "thơm ngon"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu chạy bộ tương ứng với chạy, thì ngon tương ứng với ....\n\nCâu trả lời là \"tốt.\" Trong ngữ cảnh này, \"ngon\" tương ứng với \"tốt\" giống như \"chạy bộ\" tương ứng với \"chạy.\""
+}
+{
+    "id": 116,
+    "analogy": "Nếu căn nhà tương ứng với lâu đài, thì biển tương ứng với ....",
+    "true_preds": [
+        "đại dương"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu căn nhà tương ứng với lâu đài, thì biển tương ứng với đại dương."
+}
+{
+    "id": 117,
+    "analogy": "Nếu sự tin tưởng tương ứng với sự cuồng tín, thì cần thiết tương ứng với ....",
+    "true_preds": [
+        "quan trọng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu sự tin tưởng tương ứng với sự cuồng tín, thì cần thiết tương ứng với sự không cần thiết."
+}
+{
+    "id": 118,
+    "analogy": "Nếu không thích tương ứng với ghét, thì cười khúc khích tương ứng với ....",
+    "true_preds": [
+        "cười"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu không thích tương ứng với ghét, thì cười khúc khích tương ứng với cười."
+}
+{
+    "id": 119,
+    "analogy": "Nếu tức giận tương ứng với bực tức, thì hỏi tương ứng với ....",
+    "true_preds": [
+        "van nài"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu tức giận tương ứng với bực tức, thì hỏi tương ứng với ...., chúng ta có thể suy luận rằng nếu tức giận tương ứng với bực tức, thì hỏi tương ứng với không bực tức. Do đó, nếu tức giận tương ứng với bực tức, thì hỏi tương ứng với không bực tức."
+}
+{
+    "id": 120,
+    "analogy": "Nếu vui mừng tương ứng với vui sướng, thì hắt hơi tương ứng với ....",
+    "true_preds": [
+        "viêm phổi"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu vui mừng tương ứng với vui sướng, thì hắt hơi tương ứng với ....\n\nCâu trả lời là \"ngứa mũi.\" Hắt hơi là một phản ứng tự nhiên của cơ thể để loại bỏ các chất kích thích hoặc dị ứng từ mũi, tương tự như cách vui sướng là một phản ứng cảm xúc đối với một sự kiện hoặc tình huống tích cực."
+}
+{
+    "id": 121,
+    "analogy": "Nếu con khỉ tương ứng với khỉ đột, thì ngựa con tương ứng với ....",
+    "true_preds": [
+        "ngựa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu con khỉ tương ứng với khỉ đột, thì ngựa con tương ứng với ngựa trưởng thành."
+}
+{
+    "id": 122,
+    "analogy": "Nếu mưa phùn tương ứng với mưa, thì kích thích tương ứng với ....",
+    "true_preds": [
+        "kích động"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Kích thích tương ứng với mưa phùn là mưa."
+}
+{
+    "id": 123,
+    "analogy": "Nếu vui mừng tương ứng với vui sướng, thì yêu tương ứng với ....",
+    "true_preds": [
+        "yêu mến"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu vui mừng tương ứng với vui sướng, thì yêu tương ứng với tình yêu."
+}
+{
+    "id": 124,
+    "analogy": "Nếu hấp dẫn tương ứng với thú vị, thì ấm tương ứng với ....",
+    "true_preds": [
+        "nóng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu hấp dẫn tương ứng với thú vị, thì ấm tương ứng với ....\n\nCâu trả lời là \"ấm áp.\" Trong ngữ cảnh của câu hỏi, \"ấm\" tương ứng với \"lạnh\" giống như \"hấp dẫn\" tương ứng với \"thú vị\" giống với \"chân thành\" và \"không chân thành.\" Do đó, \"ấm\" tương ứng với \"ấm áp\" giống như \"lạnh\" tương ứng với \"ấm.\""
+}
+{
+    "id": 125,
+    "analogy": "Nếu làm phiền tương ứng với làm bực tức, thì muốn tương ứng với ....",
+    "true_preds": [
+        "đói"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Nếu làm phiền tương ứng với làm bực tức, thì muốn tương ứng với mong muốn."
+}
+{
+    "id": 126,
+    "analogy": "Nếu vòng cổ tương ứng với trang sức, thì nước hoa tương ứng với ....",
+    "true_preds": [
+        "đồ tạo tác"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu vòng cổ tương ứng với trang sức, thì nước hoa tương ứng với mỹ phẩm."
+}
+{
+    "id": 127,
+    "analogy": "Nếu tủ lạnh tương ứng với thiết bị, thì bánh tương ứng với ....",
+    "true_preds": [
+        "đồ ngọt"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu tủ lạnh tương ứng với thiết bị, thì bánh tương ứng với thực phẩm."
+}
+{
+    "id": 128,
+    "analogy": "Nếu đầm tương ứng với quần áo, thì chanh vàng tương ứng với ....",
+    "true_preds": [
+        "quả họ cam quýt"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu đầm tương ứng với quần áo, thì chanh vàng tương ứng với trái cây."
+}
+{
+    "id": 129,
+    "analogy": "Nếu tủ lạnh tương ứng với thiết bị, thì bưu thiếp tương ứng với ....",
+    "true_preds": [
+        "thiệp"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu tủ lạnh tương ứng với thiết bị, thì bưu thiếp tương ứng với vật phẩm."
+}
+{
+    "id": 130,
+    "analogy": "Nếu nhật ký tương ứng với ghi chép, thì quả đào tương ứng với ....",
+    "true_preds": [
+        "đối tượng vật lý"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu nhật ký tương ứng với ghi chép, thì quả đào tương ứng với quả."
+}
+{
+    "id": 131,
+    "analogy": "Nếu áo sơ mi tương ứng với quần áo, thì vòng đeo tay tương ứng với ....",
+    "true_preds": [
+        "vòng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu áo sơ mi tương ứng với quần áo, thì vòng đeo tay tương ứng với phụ kiện."
+}
+{
+    "id": 132,
+    "analogy": "Nếu vải denim tương ứng với chất liệu, thì máy rửa chén tương ứng với ....",
+    "true_preds": [
+        "thiết bị gia dụng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu vải denim tương ứng với chất liệu, thì máy rửa chén tương ứng với thiết bị."
+}
+{
+    "id": 133,
+    "analogy": "Nếu máy nướng bánh mì tương ứng với thiết bị gia dụng, thì bồn tắm tương ứng với ....",
+    "true_preds": [
+        "bồn chứa"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu máy nướng bánh mì tương ứng với thiết bị gia dụng, thì bồn tắm tương ứng với thiết bị phòng tắm."
+}
+{
+    "id": 134,
+    "analogy": "Nếu bàn làm việc tương ứng với đồ nội thất, thì bàn chải đánh răng tương ứng với ....",
+    "true_preds": [
+        "bàn chải"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bàn làm việc tương ứng với đồ nội thất, thì bàn chải đánh răng tương ứng với dụng cụ vệ sinh cá nhân."
+}
+{
+    "id": 135,
+    "analogy": "Nếu trâm tương ứng với trang sức, thì nước thơm tương ứng với ....",
+    "true_preds": [
+        "đồ vệ sinh cơ thể"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu trâm tương ứng với trang sức, thì nước thơm tương ứng với nước hoa."
+}
+{
+    "id": 136,
+    "analogy": "Nếu tách tương ứng với dụng cụ ăn uống, thì mận tương ứng với ....",
+    "true_preds": [
+        "quả"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu tách tương ứng với dụng cụ ăn uống, thì mận tương ứng với trái cây."
+}
+{
+    "id": 137,
+    "analogy": "Nếu tủ lạnh tương ứng với thiết bị, thì máy nướng bánh mì tương ứng với ....",
+    "true_preds": [
+        "thiết bị gia dụng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu tủ lạnh tương ứng với thiết bị, thì máy nướng bánh mì tương ứng với thiết bị."
+}
+{
+    "id": 138,
+    "analogy": "Nếu nước hoa tương ứng với đồ tạo tác, thì áo len tương ứng với ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu nước hoa tương ứng với đồ tạo tác, thì áo len tương ứng với quần áo."
+}
+{
+    "id": 139,
+    "analogy": "Nếu ghế bành tương ứng với ghế, thì bánh tương ứng với ....",
+    "true_preds": [
+        "đồ ngọt"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu ghế bành tương ứng với ghế, thì bánh tương ứng với bánh."
+}
+{
+    "id": 140,
+    "analogy": "Nếu lưới trùm tóc tương ứng với lưới, thì vỉa hè tương ứng với ....",
+    "true_preds": [
+        "đường đi"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Vỉa hè tương ứng với đường."
+}
+{
+    "id": 141,
+    "analogy": "Nếu trâm tương ứng với trang sức, thì vải denim tương ứng với ....",
+    "true_preds": [
+        "chất liệu"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu trâm tương ứng với trang sức, thì vải denim tương ứng với quần áo."
+}
+{
+    "id": 142,
+    "analogy": "Nếu kẹp tóc tương ứng với đồ cố định, thì ghế sofa tương ứng với ....",
+    "true_preds": [
+        "đồ nội thất"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu kẹp tóc tương ứng với đồ cố định, thì ghế sofa tương ứng với đồ nội thất."
+}
+{
+    "id": 143,
+    "analogy": "Nếu máy xay sinh tố tương ứng với thiết bị nhà bếp, thì bánh hamburger tương ứng với ....",
+    "true_preds": [
+        "bánh kẹp"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu máy xay sinh tố tương ứng với thiết bị nhà bếp, thì bánh hamburger tương ứng với thực phẩm."
+}
+{
+    "id": 144,
+    "analogy": "Nếu nước hoa tương ứng với đồ tạo tác, thì bồn tắm tương ứng với ....",
+    "true_preds": [
+        "bồn chứa"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu nước hoa tương ứng với đồ tạo tác, thì bồn tắm tương ứng với không gian."
+}
+{
+    "id": 145,
+    "analogy": "Nếu ảnh tương ứng với hình ảnh, thì cái kệ tương ứng với ....",
+    "true_preds": [
+        "đồ nội thất"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu ảnh tương ứng với hình ảnh, thì cái kệ tương ứng với không gian."
+}
+{
+    "id": 146,
+    "analogy": "Nếu bánh ngọt tương ứng với đồ ăn, thì bưu thiếp tương ứng với ....",
+    "true_preds": [
+        "thiệp"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bánh ngọt tương ứng với đồ ăn, thì bưu thiếp tương ứng với thông tin liên lạc."
+}
+{
+    "id": 147,
+    "analogy": "Nếu vòng cổ tương ứng với trang sức, thì bánh tương ứng với ....",
+    "true_preds": [
+        "đồ ngọt"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu vòng cổ tương ứng với trang sức, thì bánh tương ứng với thực phẩm."
+}
+{
+    "id": 148,
+    "analogy": "Nếu lăn khử mùi tương ứng với đồ vệ sinh cơ thể, thì nước hoa tương ứng với ....",
+    "true_preds": [
+        "đồ tạo tác"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu lăn khử mùi tương ứng với đồ vệ sinh cơ thể, thì nước hoa tương ứng với mỹ phẩm."
+}
+{
+    "id": 149,
+    "analogy": "Nếu bàn làm việc tương ứng với đồ nội thất, thì quần jean tương ứng với ....",
+    "true_preds": [
+        "quần"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bàn làm việc tương ứng với đồ nội thất, thì quần jean tương ứng với quần áo."
+}
+{
+    "id": 150,
+    "analogy": "Nếu nước thơm tương ứng với đồ vệ sinh cơ thể, thì mận tương ứng với ....",
+    "true_preds": [
+        "quả"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu nước thơm tương ứng với đồ vệ sinh cơ thể, thì mận tương ứng với trái cây."
+}
+{
+    "id": 151,
+    "analogy": "Nếu nhật ký tương ứng với ghi chép, thì chanh vàng tương ứng với ....",
+    "true_preds": [
+        "quả họ cam quýt"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu nhật ký tương ứng với ghi chép, thì chanh vàng tương ứng với cam."
+}
+{
+    "id": 152,
+    "analogy": "Nếu quần jean tương ứng với quần, thì áo len tương ứng với ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu quần jean tương ứng với quần, thì áo len tương ứng với áo."
+}
+{
+    "id": 153,
+    "analogy": "Nếu bưởi tương ứng với quả họ cam quýt, thì kẹp tóc tương ứng với ....",
+    "true_preds": [
+        "đồ cố định"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Kẹp tóc tương ứng với phụ kiện tóc."
+}
+{
+    "id": 154,
+    "analogy": "Nếu máy tính tương ứng với thiết bị, thì tivi tương ứng với ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu máy tính tương ứng với thiết bị, thì tivi tương ứng với thiết bị hiển thị."
+}
+{
+    "id": 155,
+    "analogy": "Nếu áo sơ mi tương ứng với quần áo, thì bồn tắm tương ứng với ....",
+    "true_preds": [
+        "bồn chứa"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu áo sơ mi tương ứng với quần áo, thì bồn tắm tương ứng với phòng tắm."
+}
+{
+    "id": 156,
+    "analogy": "Nếu bánh ngọt tương ứng với món tráng miệng, thì bồn tắm tương ứng với ....",
+    "true_preds": [
+        "bồn chứa"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bánh ngọt tương ứng với món tráng miệng, thì bồn tắm tương ứng với phòng tắm."
+}
+{
+    "id": 157,
+    "analogy": "Nếu áo len tương ứng với quần áo, thì lọ cắm hoa tương ứng với ....",
+    "true_preds": [
+        "bình"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu áo len tương ứng với quần áo, thì lọ cắm hoa tương ứng với đồ trang trí."
+}
+{
+    "id": 158,
+    "analogy": "Nếu chanh vàng tương ứng với quả họ cam quýt, thì áo len tương ứng với ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu chanh vàng tương ứng với quả họ cam quýt, thì áo len tương ứng với quần áo."
+}
+{
+    "id": 159,
+    "analogy": "Nếu lưới trùm tóc tương ứng với lưới, thì tivi tương ứng với ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Dựa trên các cặp tương ứng đã cho, chúng ta có thể suy luận rằng nếu lưới trùm tóc tương ứng với lưới, thì tivi tương ứng với đài. Điều này là do cả hai đều là thiết bị điện tử có thể được sử dụng để xem nội dung."
+}
+{
+    "id": 160,
+    "analogy": "Nếu kẹp tóc tương ứng với đồ cố định, thì mận tương ứng với ....",
+    "true_preds": [
+        "quả"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu kẹp tóc tương ứng với đồ cố định, thì mận tương ứng với quả."
+}
+{
+    "id": 161,
+    "analogy": "Nếu trâm tương ứng với trang sức, thì váy ngắn tương ứng với ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu trâm tương ứng với trang sức, thì váy ngắn tương ứng với quần áo."
+}
+{
+    "id": 162,
+    "analogy": "Nếu máy nướng bánh mì tương ứng với thiết bị gia dụng, thì bàn chải đánh răng tương ứng với ....",
+    "true_preds": [
+        "bàn chải"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu máy nướng bánh mì tương ứng với thiết bị gia dụng, thì bàn chải đánh răng tương ứng với sản phẩm vệ sinh cá nhân."
+}
+{
+    "id": 163,
+    "analogy": "Nếu nước thơm tương ứng với đồ vệ sinh cơ thể, thì bánh ngọt tương ứng với ....",
+    "true_preds": [
+        "đồ ăn"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu nước thơm tương ứng với đồ vệ sinh cơ thể, thì bánh ngọt tương ứng với thực phẩm."
+}
+{
+    "id": 164,
+    "analogy": "Nếu bánh sừng bò tương ứng với bánh, thì tập ghi chép tương ứng với ....",
+    "true_preds": [
+        "tập"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bánh sừng bò tương ứng với bánh, thì tập ghi chép tương ứng với sách."
+}
+{
+    "id": 165,
+    "analogy": "Nếu áo khoác tương ứng với quần áo, thì vòng cổ tương ứng với ....",
+    "true_preds": [
+        "trang sức"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu áo khoác tương ứng với quần áo, thì vòng cổ tương ứng với phụ kiện."
+}
+{
+    "id": 166,
+    "analogy": "Nếu quần jean tương ứng với quần, thì vỉa hè tương ứng với ....",
+    "true_preds": [
+        "đường đi"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu quần jean tương ứng với quần, thì vỉa hè tương ứng với đường."
+}
+{
+    "id": 167,
+    "analogy": "Nếu sổ tay tương ứng với vở, thì kem chống nắng tương ứng với ....",
+    "true_preds": [
+        "kem"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu sổ tay tương ứng với vở, thì kem chống nắng tương ứng với kem dưỡng ẩm."
+}
+{
+    "id": 168,
+    "analogy": "Nếu chanh vàng tương ứng với quả họ cam quýt, thì mascara tương ứng với ....",
+    "true_preds": [
+        "đồ trang điểm"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu chanh vàng tương ứng với quả họ cam quýt, thì mascara tương ứng với mỹ phẩm."
+}
+{
+    "id": 169,
+    "analogy": "Nếu tập ghi chép tương ứng với tập, thì máy nướng bánh mì tương ứng với ....",
+    "true_preds": [
+        "thiết bị gia dụng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu tập ghi chép tương ứng với tập, thì máy nướng bánh mì tương ứng với lò nướng."
+}
+{
+    "id": 170,
+    "analogy": "Nếu bánh ngọt tương ứng với món tráng miệng, thì xăng tương ứng với ....",
+    "true_preds": [
+        "nhiên liệu"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bánh ngọt tương ứng với món tráng miệng, thì xăng tương ứng với nhiên liệu."
+}
+{
+    "id": 171,
+    "analogy": "Nếu quần jean tương ứng với quần, thì áo sơ mi tương ứng với ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu quần jean tương ứng với quần, thì áo sơ mi tương ứng với áo."
+}
+{
+    "id": 172,
+    "analogy": "Nếu xăng tương ứng với nhiên liệu, thì ghế sofa tương ứng với ....",
+    "true_preds": [
+        "đồ nội thất"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu xăng tương ứng với nhiên liệu, thì ghế sofa tương ứng với đồ nội thất."
+}
+{
+    "id": 173,
+    "analogy": "Nếu lăn khử mùi tương ứng với đồ vệ sinh cơ thể, thì ảnh tương ứng với ....",
+    "true_preds": [
+        "hình ảnh"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu lăn khử mùi tương ứng với đồ vệ sinh cơ thể, thì ảnh tương ứng với nghệ thuật."
+}
+{
+    "id": 174,
+    "analogy": "Nếu sổ tay tương ứng với vở, thì lọ cắm hoa tương ứng với ....",
+    "true_preds": [
+        "bình"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu sổ tay tương ứng với vở, thì lọ cắm hoa tương ứng với hộp."
+}
+{
+    "id": 175,
+    "analogy": "Nếu máy tính tương ứng với thiết bị, thì mận tương ứng với ....",
+    "true_preds": [
+        "quả"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu máy tính tương ứng với thiết bị, thì mận tương ứng với trái cây."
+}
+{
+    "id": 176,
+    "analogy": "Nếu mận tương ứng với quả, thì bưu thiếp tương ứng với ....",
+    "true_preds": [
+        "thiệp"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu mận tương ứng với quả, thì bưu thiếp tương ứng với thư."
+}
+{
+    "id": 177,
+    "analogy": "Nếu mận tương ứng với quả, thì áo len tương ứng với ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu mận tương ứng với quả, thì áo len tương ứng với quần áo."
+}
+{
+    "id": 178,
+    "analogy": "Nếu nhật ký tương ứng với ghi chép, thì áo len tương ứng với ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu nhật ký tương ứng với ghi chép, thì áo len tương ứng với quần áo."
+}
+{
+    "id": 179,
+    "analogy": "Nếu vòng đeo tay tương ứng với trang sức, thì sổ tay tương ứng với ....",
+    "true_preds": [
+        "vở"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu vòng đeo tay tương ứng với trang sức, thì sổ tay tương ứng với sách."
+}
+{
+    "id": 180,
+    "analogy": "Nếu bánh hamburger tương ứng với bánh kẹp, thì quả đào tương ứng với ....",
+    "true_preds": [
+        "đối tượng vật lý"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bánh hamburger tương ứng với bánh kẹp, thì quả đào tương ứng với quả."
+}
+{
+    "id": 181,
+    "analogy": "Nếu bánh ngọt tương ứng với món tráng miệng, thì lưới trùm tóc tương ứng với ....",
+    "true_preds": [
+        "lưới"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bánh ngọt tương ứng với món tráng miệng, thì lưới trùm tóc tương ứng với phụ kiện tóc."
+}
+{
+    "id": 182,
+    "analogy": "Nếu nhật ký tương ứng với ghi chép, thì máy ép trái cây tương ứng với ....",
+    "true_preds": [
+        "dụng cụ nhà bếp"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu nhật ký tương ứng với ghi chép, thì máy ép trái cây tương ứng với ép."
+}
+{
+    "id": 183,
+    "analogy": "Nếu sổ tay tương ứng với vở, thì nước hoa tương ứng với ....",
+    "true_preds": [
+        "đồ tạo tác"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu sổ tay tương ứng với vở, thì nước hoa tương ứng với bút."
+}
+{
+    "id": 184,
+    "analogy": "Nếu nước hoa tương ứng với đồ tạo tác, thì bưu thiếp tương ứng với ....",
+    "true_preds": [
+        "thiệp"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bưu thiếp tương ứng với thư."
+}
+{
+    "id": 185,
+    "analogy": "Nếu ghế sofa tương ứng với đồ nội thất, thì máy bấm ghim tương ứng với ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu ghế sofa tương ứng với đồ nội thất, thì máy bấm ghim tương ứng với dụng cụ văn phòng."
+}
+{
+    "id": 186,
+    "analogy": "Nếu vòng cổ tương ứng với trang sức, thì ghế sofa tương ứng với ....",
+    "true_preds": [
+        "đồ nội thất"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu vòng cổ tương ứng với trang sức, thì ghế sofa tương ứng với đồ nội thất."
+}
+{
+    "id": 187,
+    "analogy": "Nếu tủ lạnh tương ứng với thiết bị, thì nước thơm tương ứng với ....",
+    "true_preds": [
+        "đồ vệ sinh cơ thể"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu tủ lạnh tương ứng với thiết bị, thì nước thơm tương ứng với sản phẩm."
+}
+{
+    "id": 188,
+    "analogy": "Nếu máy xay sinh tố tương ứng với thiết bị nhà bếp, thì mận tương ứng với ....",
+    "true_preds": [
+        "quả"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu máy xay sinh tố tương ứng với thiết bị nhà bếp, thì mận tương ứng với trái cây."
+}
+{
+    "id": 189,
+    "analogy": "Nếu máy ép trái cây tương ứng với dụng cụ nhà bếp, thì máy nướng bánh mì tương ứng với ....",
+    "true_preds": [
+        "thiết bị gia dụng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu máy ép trái cây tương ứng với dụng cụ nhà bếp, thì máy nướng bánh mì tương ứng với dụng cụ nhà bếp."
+}
+{
+    "id": 190,
+    "analogy": "Nếu váy ngắn tương ứng với quần áo, thì tivi tương ứng với ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Dựa trên ví dụ đã cho, chúng ta có thể suy luận rằng nếu \"váy ngắn tương ứng với quần áo,\" thì \"tivi tương ứng với phương tiện truyền thông.\" Điều này là do cả hai đều là những loại hình khác nhau của phương tiện truyền thông, với váy ngắn là một loại quần áo và tivi là một loại phương tiện truyền thông."
+}
+{
+    "id": 191,
+    "analogy": "Nếu bưởi tương ứng với quả họ cam quýt, thì áo len tương ứng với ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bưởi tương ứng với quả họ cam quýt, thì áo len tương ứng với quần áo."
+}
+{
+    "id": 192,
+    "analogy": "Nếu máy xay sinh tố tương ứng với thiết bị nhà bếp, thì vải denim tương ứng với ....",
+    "true_preds": [
+        "chất liệu"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu máy xay sinh tố tương ứng với thiết bị nhà bếp, thì vải denim tương ứng với quần áo."
+}
+{
+    "id": 193,
+    "analogy": "Nếu ghế bành tương ứng với ghế, thì máy rửa chén tương ứng với ....",
+    "true_preds": [
+        "thiết bị gia dụng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu ghế bành tương ứng với ghế, thì máy rửa chén tương ứng với tủ lạnh."
+}
+{
+    "id": 194,
+    "analogy": "Nếu bưởi tương ứng với quả họ cam quýt, thì mận tương ứng với ....",
+    "true_preds": [
+        "quả"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bưởi tương ứng với quả họ cam quýt, thì mận tương ứng với quả họ mận."
+}
+{
+    "id": 195,
+    "analogy": "Nếu vải denim tương ứng với chất liệu, thì nước thơm tương ứng với ....",
+    "true_preds": [
+        "đồ vệ sinh cơ thể"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu vải denim tương ứng với chất liệu, thì nước thơm tương ứng với mùi hương."
+}
+{
+    "id": 196,
+    "analogy": "Nếu bánh tương ứng với đồ ngọt, thì máy bấm ghim tương ứng với ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bánh tương ứng với đồ ngọt, thì máy bấm ghim tương ứng với dụng cụ văn phòng."
+}
+{
+    "id": 197,
+    "analogy": "Nếu sổ tay tương ứng với vở, thì cái kệ tương ứng với ....",
+    "true_preds": [
+        "đồ nội thất"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu sổ tay tương ứng với vở, thì cái kệ tương ứng với tủ sách."
+}
+{
+    "id": 198,
+    "analogy": "Nếu tập ghi chép tương ứng với tập, thì ảnh tương ứng với ....",
+    "true_preds": [
+        "hình ảnh"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu tập ghi chép tương ứng với tập, thì ảnh tương ứng với bản in."
+}
+{
+    "id": 199,
+    "analogy": "Nếu tách tương ứng với dụng cụ ăn uống, thì tivi tương ứng với ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu tách tương ứng với dụng cụ ăn uống, thì tivi tương ứng với giải trí."
+}
+{
+    "id": 200,
+    "analogy": "Nếu bàn làm việc tương ứng với đồ nội thất, thì bánh ngọt tương ứng với ....",
+    "true_preds": [
+        "đồ ăn"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bàn làm việc tương ứng với đồ nội thất, thì bánh ngọt tương ứng với thực phẩm."
+}
+{
+    "id": 201,
+    "analogy": "Nếu nước thơm tương ứng với đồ vệ sinh cơ thể, thì mascara tương ứng với ....",
+    "true_preds": [
+        "đồ trang điểm"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu nước thơm tương ứng với đồ vệ sinh cơ thể, thì mascara tương ứng với trang điểm."
+}
+{
+    "id": 202,
+    "analogy": "Nếu vòng đeo tay tương ứng với trang sức, thì đầm tương ứng với ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu vòng đeo tay tương ứng với trang sức, thì đầm tương ứng với quần áo."
+}
+{
+    "id": 203,
+    "analogy": "Nếu bàn làm việc tương ứng với đồ nội thất, thì sổ tay tương ứng với ....",
+    "true_preds": [
+        "vở"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bàn làm việc tương ứng với đồ nội thất, thì sổ tay tương ứng với sách."
+}
+{
+    "id": 204,
+    "analogy": "Nếu vải denim tương ứng với chất liệu, thì kem chống nắng tương ứng với ....",
+    "true_preds": [
+        "kem"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu vải denim tương ứng với chất liệu, thì kem chống nắng tương ứng với sản phẩm."
+}
+{
+    "id": 205,
+    "analogy": "Nếu vỉa hè tương ứng với đường đi, thì kem chống nắng tương ứng với ....",
+    "true_preds": [
+        "kem"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu vỉa hè tương ứng với đường đi, thì kem chống nắng tương ứng với ánh nắng mặt trời."
+}
+{
+    "id": 206,
+    "analogy": "Nếu nước hoa tương ứng với đồ tạo tác, thì bàn chải đánh răng tương ứng với ....",
+    "true_preds": [
+        "bàn chải"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu nước hoa tương ứng với đồ tạo tác, thì bàn chải đánh răng tương ứng với vật dụng cá nhân."
+}
+{
+    "id": 207,
+    "analogy": "Nếu ảnh tương ứng với hình ảnh, thì máy bấm ghim tương ứng với ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu ảnh tương ứng với hình ảnh, thì máy bấm ghim tương ứng với máy in."
+}
+{
+    "id": 208,
+    "analogy": "Nếu bàn làm việc tương ứng với đồ nội thất, thì vòng đeo tay tương ứng với ....",
+    "true_preds": [
+        "vòng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bàn làm việc tương ứng với đồ nội thất, thì vòng đeo tay tương ứng với phụ kiện."
+}
+{
+    "id": 209,
+    "analogy": "Nếu lưới trùm tóc tương ứng với lưới, thì quần jean tương ứng với ....",
+    "true_preds": [
+        "quần"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu lưới trùm tóc tương ứng với lưới, thì quần jean tương ứng với quần."
+}
+{
+    "id": 210,
+    "analogy": "Nếu chanh vàng tương ứng với quả họ cam quýt, thì máy nướng bánh mì tương ứng với ....",
+    "true_preds": [
+        "thiết bị gia dụng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu chanh vàng tương ứng với quả họ cam quýt, thì máy nướng bánh mì tương ứng với thiết bị nhà bếp."
+}
+{
+    "id": 211,
+    "analogy": "Nếu máy rửa chén tương ứng với thiết bị gia dụng, thì bàn chải đánh răng tương ứng với ....",
+    "true_preds": [
+        "bàn chải"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu máy rửa chén tương ứng với thiết bị gia dụng, thì bàn chải đánh răng tương ứng với sản phẩm vệ sinh cá nhân."
+}
+{
+    "id": 212,
+    "analogy": "Nếu bánh sừng bò tương ứng với bánh, thì máy ép trái cây tương ứng với ....",
+    "true_preds": [
+        "dụng cụ nhà bếp"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bánh sừng bò tương ứng với bánh, thì máy ép trái cây tương ứng với máy ép rau củ."
+}
+{
+    "id": 213,
+    "analogy": "Nếu bánh sừng bò tương ứng với bánh, thì ảnh tương ứng với ....",
+    "true_preds": [
+        "hình ảnh"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bánh sừng bò tương ứng với bánh, thì ảnh tương ứng với tranh."
+}
+{
+    "id": 214,
+    "analogy": "Nếu lưới trùm tóc tương ứng với lưới, thì vòng cổ tương ứng với ....",
+    "true_preds": [
+        "trang sức"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu lưới trùm tóc tương ứng với lưới, thì vòng cổ tương ứng với dây chuyền."
+}
+{
+    "id": 215,
+    "analogy": "Nếu ghế bành tương ứng với ghế, thì bánh hamburger tương ứng với ....",
+    "true_preds": [
+        "bánh kẹp"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu ghế bành tương ứng với ghế, thì bánh hamburger tương ứng với thức ăn."
+}
+{
+    "id": 216,
+    "analogy": "Nếu tách tương ứng với dụng cụ ăn uống, thì kẹp tóc tương ứng với ....",
+    "true_preds": [
+        "đồ cố định"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu tách tương ứng với dụng cụ ăn uống, thì kẹp tóc tương ứng với phụ kiện tóc."
+}
+{
+    "id": 217,
+    "analogy": "Nếu bánh ngọt tương ứng với món tráng miệng, thì sổ tay tương ứng với ....",
+    "true_preds": [
+        "vở"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bánh ngọt tương ứng với món tráng miệng, thì sổ tay tương ứng với sách."
+}
+{
+    "id": 218,
+    "analogy": "Nếu máy xay sinh tố tương ứng với thiết bị nhà bếp, thì áo khoác tương ứng với ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu máy xay sinh tố tương ứng với thiết bị nhà bếp, thì áo khoác tương ứng với quần áo."
+}
+{
+    "id": 219,
+    "analogy": "Nếu bánh sừng bò tương ứng với bánh, thì xăng tương ứng với ....",
+    "true_preds": [
+        "nhiên liệu"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bánh sừng bò tương ứng với bánh, thì xăng tương ứng với dầu diesel."
+}
+{
+    "id": 220,
+    "analogy": "Nếu máy xay sinh tố tương ứng với thiết bị nhà bếp, thì lăn khử mùi tương ứng với ....",
+    "true_preds": [
+        "đồ vệ sinh cơ thể"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu máy xay sinh tố tương ứng với thiết bị nhà bếp, thì lăn khử mùi tương ứng với sản phẩm vệ sinh cá nhân."
+}
+{
+    "id": 221,
+    "analogy": "Nếu ghế bành tương ứng với ghế, thì đầm tương ứng với ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu ghế bành tương ứng với ghế, thì đầm tương ứng với váy."
+}
+{
+    "id": 222,
+    "analogy": "Nếu áo khoác tương ứng với quần áo, thì kem chống nắng tương ứng với ....",
+    "true_preds": [
+        "kem"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu áo khoác tương ứng với quần áo, thì kem chống nắng tương ứng với quần áo bảo vệ."
+}
+{
+    "id": 223,
+    "analogy": "Nếu chanh vàng tương ứng với quả họ cam quýt, thì máy bấm ghim tương ứng với ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu chanh vàng tương ứng với quả họ cam quýt, thì máy bấm ghim tương ứng với dụng cụ văn phòng."
+}
+{
+    "id": 224,
+    "analogy": "Nếu kẹp tóc tương ứng với đồ cố định, thì máy ép trái cây tương ứng với ....",
+    "true_preds": [
+        "dụng cụ nhà bếp"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu kẹp tóc tương ứng với đồ cố định, thì máy ép trái cây tương ứng với máy xay."
+}
+{
+    "id": 225,
+    "analogy": "Nếu quả đào tương ứng với đối tượng vật lý, thì ghế sofa tương ứng với ....",
+    "true_preds": [
+        "đồ nội thất"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu quả đào tương ứng với đối tượng vật lý, thì ghế sofa tương ứng với không gian."
+}
+{
+    "id": 226,
+    "analogy": "Nếu ghế bành tương ứng với ghế, thì máy tính tương ứng với ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu ghế bành tương ứng với ghế, thì máy tính tương ứng với bàn làm việc."
+}
+{
+    "id": 227,
+    "analogy": "Nếu lưới trùm tóc tương ứng với lưới, thì bàn chải đánh răng tương ứng với ....",
+    "true_preds": [
+        "bàn chải"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu lưới trùm tóc tương ứng với lưới, thì bàn chải đánh răng tương ứng với bàn chải."
+}
+{
+    "id": 228,
+    "analogy": "Nếu áo khoác tương ứng với quần áo, thì tập ghi chép tương ứng với ....",
+    "true_preds": [
+        "tập"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu áo khoác tương ứng với quần áo, thì tập ghi chép tương ứng với sách."
+}
+{
+    "id": 229,
+    "analogy": "Nếu máy rửa chén tương ứng với thiết bị gia dụng, thì cái kệ tương ứng với ....",
+    "true_preds": [
+        "đồ nội thất"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu máy rửa chén tương ứng với thiết bị gia dụng, thì cái kệ tương ứng với đồ nội thất."
+}
+{
+    "id": 230,
+    "analogy": "Nếu bánh sừng bò tương ứng với bánh, thì vòng cổ tương ứng với ....",
+    "true_preds": [
+        "trang sức"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bánh sừng bò tương ứng với bánh, thì vòng cổ tương ứng với trang sức."
+}
+{
+    "id": 231,
+    "analogy": "Nếu nhật ký tương ứng với ghi chép, thì lưới trùm tóc tương ứng với ....",
+    "true_preds": [
+        "lưới"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu nhật ký tương ứng với ghi chép, thì lưới trùm tóc tương ứng với mũ."
+}
+{
+    "id": 232,
+    "analogy": "Nếu tách tương ứng với dụng cụ ăn uống, thì vòng đeo tay tương ứng với ....",
+    "true_preds": [
+        "vòng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu tách tương ứng với dụng cụ ăn uống, thì vòng đeo tay tương ứng với trang sức."
+}
+{
+    "id": 233,
+    "analogy": "Nếu tách tương ứng với dụng cụ ăn uống, thì ảnh tương ứng với ....",
+    "true_preds": [
+        "hình ảnh"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu tách tương ứng với dụng cụ ăn uống, thì ảnh tương ứng với nghệ thuật thị giác."
+}
+{
+    "id": 234,
+    "analogy": "Nếu bánh ngọt tương ứng với đồ ăn, thì bồn tắm tương ứng với ....",
+    "true_preds": [
+        "bồn chứa"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bánh ngọt tương ứng với đồ ăn, thì bồn tắm tương ứng với phòng tắm."
+}
+{
+    "id": 235,
+    "analogy": "Nếu áo khoác tương ứng với quần áo, thì sổ tay tương ứng với ....",
+    "true_preds": [
+        "vở"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu áo khoác tương ứng với quần áo, thì sổ tay tương ứng với sách."
+}
+{
+    "id": 236,
+    "analogy": "Nếu chanh vàng tương ứng với quả họ cam quýt, thì vòng đeo tay tương ứng với ....",
+    "true_preds": [
+        "vòng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Vòng đeo tay tương ứng với trang sức."
+}
+{
+    "id": 237,
+    "analogy": "Nếu bưởi tương ứng với quả họ cam quýt, thì nước thơm tương ứng với ....",
+    "true_preds": [
+        "đồ vệ sinh cơ thể"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bưởi tương ứng với quả họ cam quýt, thì nước thơm tương ứng với nước ép cam quýt."
+}
+{
+    "id": 238,
+    "analogy": "Nếu mascara tương ứng với đồ trang điểm, thì vòng cổ tương ứng với ....",
+    "true_preds": [
+        "trang sức"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu mascara tương ứng với đồ trang điểm, thì vòng cổ tương ứng với trang sức."
+}
+{
+    "id": 239,
+    "analogy": "Nếu đầm tương ứng với quần áo, thì vòng cổ tương ứng với ....",
+    "true_preds": [
+        "trang sức"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu đầm tương ứng với quần áo, thì vòng cổ tương ứng với phụ kiện."
+}
+{
+    "id": 240,
+    "analogy": "Nếu mascara tương ứng với đồ trang điểm, thì áo len tương ứng với ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu mascara tương ứng với đồ trang điểm, thì áo len tương ứng với quần áo."
+}
+{
+    "id": 241,
+    "analogy": "Nếu áo khoác tương ứng với quần áo, thì vỉa hè tương ứng với ....",
+    "true_preds": [
+        "đường đi"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Vỉa hè tương ứng với đường phố."
+}
+{
+    "id": 242,
+    "analogy": "Nếu bưởi tương ứng với quả họ cam quýt, thì nước hoa tương ứng với ....",
+    "true_preds": [
+        "đồ tạo tác"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bưởi tương ứng với quả họ cam quýt, thì nước hoa tương ứng với hương thơm."
+}
+{
+    "id": 243,
+    "analogy": "Nếu máy rửa chén tương ứng với thiết bị gia dụng, thì lưới trùm tóc tương ứng với ....",
+    "true_preds": [
+        "lưới"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu máy rửa chén tương ứng với thiết bị gia dụng, thì lưới trùm tóc tương ứng với phụ kiện phòng tắm."
+}
+{
+    "id": 244,
+    "analogy": "Nếu máy xay sinh tố tương ứng với thiết bị nhà bếp, thì vòng đeo tay tương ứng với ....",
+    "true_preds": [
+        "trang sức"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu máy xay sinh tố tương ứng với thiết bị nhà bếp, thì vòng đeo tay tương ứng với phụ kiện cá nhân."
+}
+{
+    "id": 245,
+    "analogy": "Nếu bánh hamburger tương ứng với bánh kẹp, thì ghế sofa tương ứng với ....",
+    "true_preds": [
+        "đồ nội thất"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bánh hamburger tương ứng với bánh kẹp, thì ghế sofa tương ứng với giường."
+}
+{
+    "id": 246,
+    "analogy": "Nếu bánh ngọt tương ứng với đồ ăn, thì mận tương ứng với ....",
+    "true_preds": [
+        "quả"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bánh ngọt tương ứng với đồ ăn, thì mận tương ứng với trái cây."
+}
+{
+    "id": 247,
+    "analogy": "Nếu tủ lạnh tương ứng với thiết bị, thì xăng tương ứng với ....",
+    "true_preds": [
+        "nhiên liệu"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu tủ lạnh tương ứng với thiết bị, thì xăng tương ứng với nhiên liệu."
+}
+{
+    "id": 248,
+    "analogy": "Nếu bánh hamburger tương ứng với bánh kẹp, thì tập ghi chép tương ứng với ....",
+    "true_preds": [
+        "tập"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu bánh hamburger tương ứng với bánh kẹp, thì tập ghi chép tương ứng với sổ ghi chép."
+}
+{
+    "id": 249,
+    "analogy": "Nếu chanh vàng tương ứng với quả họ cam quýt, thì lọ cắm hoa tương ứng với ....",
+    "true_preds": [
+        "bình"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Nếu chanh vàng tương ứng với quả họ cam quýt, thì lọ cắm hoa tương ứng với bình hoa."
+}
+{
+    "id": 250,
+    "analogy": "Nếu nước thơm tương ứng với đồ vệ sinh cơ thể, thì tivi tương ứng với ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Dựa trên các cặp tương ứng đã cho, chúng ta có thể suy luận rằng nếu nước thơm tương ứng với đồ vệ sinh cơ thể, thì tivi tương ứng với một thiết bị điện tử. Do đó, câu trả lời là \"một thiết bị điện tử.\""
+}
+{
+    "id": 251,
+    "analogy": "Nếu người nghe tương ứng với khán giả, thì giáo dân tương ứng với ....",
+    "true_preds": [
+        "nhà thờ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người nghe tương ứng với khán giả, thì giáo dân tương ứng với người nghe."
+}
+{
+    "id": 252,
+    "analogy": "Nếu con quạ tương ứng với giết người, thì bức ảnh tương ứng với ....",
+    "true_preds": [
+        "album"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con quạ tương ứng với giết người, thì bức ảnh tương ứng với tội phạm."
+}
+{
+    "id": 253,
+    "analogy": "Nếu con bò tương ứng với bầy đàn, thì mèo con tương ứng với ....",
+    "true_preds": [
+        "lứa"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con bò tương ứng với bầy đàn, thì mèo con tương ứng với kitten."
+}
+{
+    "id": 254,
+    "analogy": "Nếu con quạ tương ứng với giết người, thì cảnh sát viên tương ứng với ....",
+    "true_preds": [
+        "nhóm cảnh sát"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con quạ tương ứng với giết người, thì cảnh sát viên tương ứng với công lý."
+}
+{
+    "id": 255,
+    "analogy": "Nếu trường cao đẳng tương ứng với trường đại học, thì trang tương ứng với ....",
+    "true_preds": [
+        "sách"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu trường cao đẳng tương ứng với trường đại học, thì trang tương ứng với sách."
+}
+{
+    "id": 256,
+    "analogy": "Nếu thượng nghị sĩ tương ứng với viện, thì từ tương ứng với ....",
+    "true_preds": [
+        "đoạn văn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu thượng nghị sĩ tương ứng với viện, thì từ tương ứng với thượng nghị sĩ là \"thành viên.\""
+}
+{
+    "id": 257,
+    "analogy": "Nếu gia súc tương ứng với bầy đàn, thì quận tương ứng với ....",
+    "true_preds": [
+        "quốc gia"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu gia súc tương ứng với bầy đàn, thì quận tương ứng với thành phố."
+}
+{
+    "id": 258,
+    "analogy": "Nếu ngôi sao tương ứng với chòm sao, thì học sinh tương ứng với ....",
+    "true_preds": [
+        "lớp học"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Trong ví dụ này, chúng ta đang tìm kiếm một từ hoặc cụm từ tương ứng với \"học sinh\" dựa trên mối quan hệ giữa các cặp từ khác. Hãy phân tích các cặp từ đã cho:\n\n1. Bánh ngọt giống với bánh\n2. Chanh vàng giống với quả\n3. Chân thành giống với không chân thành\n4. Ngôi sao tương ứng với chòm sao\n\nTừ cặp thứ ba, chúng ta có thể suy luận rằng \"chân thành\" tương ứng với \"không chân thành.\" Từ cặp thứ tư, chúng ta có thể suy luận rằng \"ngôi sao\" tương ứng với \"chòm sao.\" Bây giờ, hãy xem xét cặp đầu tiên và thứ hai. Vì \"bánh ngọt\" tương ứng với \"bánh,\" và \"chanh vàng\" tương ứng với \"quả,\" chúng ta có thể suy luận rằng \"học sinh\" tương ứng với \"sinh viên.\"\n\nDo đó, nếu ngôi sao tương ứng với chòm sao, thì học sinh tương ứng với sinh viên."
+}
+{
+    "id": 259,
+    "analogy": "Nếu công dân tương ứng với tiểu bang, thì tiểu bang tương ứng với ....",
+    "true_preds": [
+        "quốc gia"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu công dân tương ứng với tiểu bang, thì tiểu bang tương ứng với quốc gia."
+}
+{
+    "id": 260,
+    "analogy": "Nếu chim tương ứng với đàn, thì thư tương ứng với ....",
+    "true_preds": [
+        "bảng chữ cái"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu chim tương ứng với đàn, thì thư tương ứng với người."
+}
+{
+    "id": 261,
+    "analogy": "Nếu con mèo tương ứng với đông đúc, thì người chơi tương ứng với ....",
+    "true_preds": [
+        "đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con mèo tương ứng với đông đúc, thì người chơi tương ứng với \"đơn lẻ.\" Điều này là do một con mèo thường đại diện cho một cá nhân, trong khi đông đúc đại diện cho một nhóm lớn các cá nhân. Tương tự, một người chơi thường đại diện cho một cá nhân, trong khi đơn lẻ đại diện cho một cá nhân duy nhất."
+}
+{
+    "id": 262,
+    "analogy": "Nếu con quạ tương ứng với giết người, thì ngôi sao tương ứng với ....",
+    "true_preds": [
+        "chòm sao"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con quạ tương ứng với giết người, thì ngôi sao tương ứng với nổi tiếng."
+}
+{
+    "id": 263,
+    "analogy": "Nếu giáo dân tương ứng với nhà thờ, thì vợ chồng tương ứng với ....",
+    "true_preds": [
+        "mối quan hệ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu giáo dân tương ứng với nhà thờ, thì vợ chồng tương ứng với hôn nhân."
+}
+{
+    "id": 264,
+    "analogy": "Nếu người nhào lộn tương ứng với đoàn kịch, thì bức ảnh tương ứng với ....",
+    "true_preds": [
+        "album"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người nhào lộn tương ứng với đoàn kịch, thì bức ảnh tương ứng với nghệ sĩ."
+}
+{
+    "id": 265,
+    "analogy": "Nếu người lao động tương ứng với nhân viên, thì con cừu tương ứng với ....",
+    "true_preds": [
+        "đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người lao động tương ứng với nhân viên, thì con cừu tương ứng với động vật."
+}
+{
+    "id": 266,
+    "analogy": "Nếu chim tương ứng với đàn, thì gia súc tương ứng với ....",
+    "true_preds": [
+        "bầy đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu chim tương ứng với đàn, thì gia súc tương ứng với đàn."
+}
+{
+    "id": 267,
+    "analogy": "Nếu cá tương ứng với trường học, thì ca sĩ tương ứng với ....",
+    "true_preds": [
+        "ban nhạc"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu cá tương ứng với trường học, thì ca sĩ tương ứng với người biểu diễn."
+}
+{
+    "id": 268,
+    "analogy": "Nếu linh dương tương ứng với bầy đàn, thì hoa tương ứng với ....",
+    "true_preds": [
+        "bó hoa"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu linh dương tương ứng với bầy đàn, thì hoa tương ứng với vườn."
+}
+{
+    "id": 269,
+    "analogy": "Nếu giáo dân tương ứng với nhà thờ, thì học sinh tương ứng với ....",
+    "true_preds": [
+        "lớp học"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu giáo dân tương ứng với nhà thờ, thì học sinh tương ứng với trường học."
+}
+{
+    "id": 270,
+    "analogy": "Nếu người tương ứng với xã hội, thì thư ký tương ứng với ....",
+    "true_preds": [
+        "nhân viên"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người tương ứng với xã hội, thì thư ký tương ứng với công việc văn phòng."
+}
+{
+    "id": 271,
+    "analogy": "Nếu dân du mục tương ứng với bầy đàn, thì cảnh sát viên tương ứng với ....",
+    "true_preds": [
+        "nhóm cảnh sát"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Trong ví dụ này, chúng ta đang tìm kiếm một từ tương ứng với \"cảnh sát viên\" dựa trên mối quan hệ giữa \"dân du mục\" và \"bầy đàn.\" Vì \"dân du mục\" tương ứng với \"bầy đàn,\" chúng ta có thể suy luận rằng \"cảnh sát viên\" tương ứng với một từ có mối quan hệ tương tự với \"bầy đàn.\"\n\nMột từ có mối quan hệ tương tự với \"bầy đàn\" là \"đàn.\" Do đó, \"cảnh sát viên\" tương ứng với \"đàn.\""
+}
+{
+    "id": 272,
+    "analogy": "Nếu người nghe tương ứng với khán giả, thì bức ảnh tương ứng với ....",
+    "true_preds": [
+        "album"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người nghe tương ứng với khán giả, thì bức ảnh tương ứng với người xem."
+}
+{
+    "id": 273,
+    "analogy": "Nếu người theo đạo thiên chúa tương ứng với nhà thờ, thì giáo dân tương ứng với ....",
+    "true_preds": [
+        "nhà thờ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người theo đạo thiên chúa tương ứng với nhà thờ, thì giáo dân tương ứng với tín đồ."
+}
+{
+    "id": 274,
+    "analogy": "Nếu công dân tương ứng với tiểu bang, thì ngỗng tương ứng với ....",
+    "true_preds": [
+        "đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu công dân tương ứng với tiểu bang, thì ngỗng tương ứng với chim."
+}
+{
+    "id": 275,
+    "analogy": "Nếu thư tương ứng với bảng chữ cái, thì người chơi tương ứng với ....",
+    "true_preds": [
+        "đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu thư tương ứng với bảng chữ cái, thì người chơi tương ứng với người chơi."
+}
+{
+    "id": 276,
+    "analogy": "Nếu trường cao đẳng tương ứng với trường đại học, thì mèo con tương ứng với ....",
+    "true_preds": [
+        "lứa"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu trường cao đẳng tương ứng với trường đại học, thì mèo con tương ứng với mèo trưởng thành."
+}
+{
+    "id": 277,
+    "analogy": "Nếu ngỗng tương ứng với đàn, thì vợ chồng tương ứng với ....",
+    "true_preds": [
+        "mối quan hệ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu ngỗng tương ứng với đàn, thì vợ chồng tương ứng với cặp."
+}
+{
+    "id": 278,
+    "analogy": "Nếu con voi tương ứng với bầy đàn, thì cá tương ứng với ....",
+    "true_preds": [
+        "trường học"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con voi tương ứng với bầy đàn, thì cá tương ứng với trường."
+}
+{
+    "id": 279,
+    "analogy": "Nếu bê tương ứng với gia súc, thì cây tương ứng với ....",
+    "true_preds": [
+        "rừng"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu bê tương ứng với gia súc, thì cây tương ứng với cây."
+}
+{
+    "id": 280,
+    "analogy": "Nếu thượng nghị sĩ tương ứng với viện, thì học sinh tương ứng với ....",
+    "true_preds": [
+        "lớp học"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu thượng nghị sĩ tương ứng với viện, thì học sinh tương ứng với trường học."
+}
+{
+    "id": 281,
+    "analogy": "Nếu sách tương ứng với hệ thống kế toán, thì học sinh tương ứng với ....",
+    "true_preds": [
+        "lớp học"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu sách tương ứng với hệ thống kế toán, thì học sinh tương ứng với sinh viên."
+}
+{
+    "id": 282,
+    "analogy": "Nếu vợ chồng tương ứng với mối quan hệ, thì sói tương ứng với ....",
+    "true_preds": [
+        "bầy"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu vợ chồng tương ứng với mối quan hệ, thì sói tương ứng với động vật."
+}
+{
+    "id": 283,
+    "analogy": "Nếu mèo con tương ứng với lứa, thì vợ chồng tương ứng với ....",
+    "true_preds": [
+        "mối quan hệ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu mèo con tương ứng với lứa, thì vợ chồng tương ứng với cặp đôi."
+}
+{
+    "id": 284,
+    "analogy": "Nếu người lao động tương ứng với nhân viên, thì cây tương ứng với ....",
+    "true_preds": [
+        "rừng"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người lao động tương ứng với nhân viên, thì cây tương ứng với cây."
+}
+{
+    "id": 285,
+    "analogy": "Nếu cá tương ứng với trường học, thì người chơi tương ứng với ....",
+    "true_preds": [
+        "đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu cá tương ứng với trường học, thì người chơi tương ứng với học sinh."
+}
+{
+    "id": 286,
+    "analogy": "Nếu chim tương ứng với đàn, thì cây bụi tương ứng với ....",
+    "true_preds": [
+        "cây dâu"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu chim tương ứng với đàn, thì cây bụi tương ứng với bụi rậm."
+}
+{
+    "id": 287,
+    "analogy": "Nếu ngôi sao tương ứng với chòm sao, thì tiểu bang tương ứng với ....",
+    "true_preds": [
+        "quốc gia"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu ngôi sao tương ứng với chòm sao, thì tiểu bang tương ứng với khu vực."
+}
+{
+    "id": 288,
+    "analogy": "Nếu thư tương ứng với bảng chữ cái, thì dân du mục tương ứng với ....",
+    "true_preds": [
+        "bầy đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu thư tương ứng với bảng chữ cái, thì dân du mục tương ứng với du lịch."
+}
+{
+    "id": 289,
+    "analogy": "Nếu xe hơi tương ứng với đoàn tàu, thì nhạc sĩ tương ứng với ....",
+    "true_preds": [
+        "ban nhạc"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu xe hơi tương ứng với đoàn tàu, thì nhạc sĩ tương ứng với người biểu diễn."
+}
+{
+    "id": 290,
+    "analogy": "Nếu thiên hà tương ứng với vũ trụ, thì người nghe tương ứng với ....",
+    "true_preds": [
+        "khán giả"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Trong ví dụ này, chúng ta đang tìm kiếm một cặp từ tương ứng. Hãy phân tích từng cặp từ đã cho:\n\n1. Bánh ngọt giống với bánh: Cả hai đều là loại bánh nướng.\n2. Chanh vàng giống với quả: Cả hai đều là loại trái cây.\n3. Chân thành giống với không chân thành: Cả hai đều liên quan đến tính cách và hành vi.\n4. Ấm giống với lạnh: Cả hai đều liên quan đến nhiệt độ.\n\nBây giờ, hãy xem xét cặp từ thứ tư:\n\n5. Thiên hà tương ứng với vũ trụ: Cả hai đều là các khái niệm trong vũ trụ học.\n\nĐể tìm ra từ tương ứng với \"người nghe\", chúng ta cần tìm một từ liên quan đến giao tiếp hoặc tương tác giữa người với người. Hãy xem xét các từ sau:\n\n- Người nói: Một người phát ngôn hoặc truyền đạt thông tin.\n- Người nghe: Một người nhận thông tin từ người nói.\n- Người tham gia: Một người tham gia vào một cuộc trò chuyện hoặc tương tác.\n- Người tham dự: Một người tham gia vào một sự kiện hoặc hoạt động.\n\nTrong số các từ này, \"người nghe\" là từ tương ứng nhất với \"người nói\" trong cặp từ thiên hà-vũ trụ. Điều này bởi vì cả thiên hà và vũ trụ đều là các thành phần của một tổng thể lớn hơn, và người nghe và người nói đều là các thành phần của một cuộc trò chuyện hoặc tương tác lớn hơn."
+}
+{
+    "id": 291,
+    "analogy": "Nếu ngỗng tương ứng với đàn, thì con cừu tương ứng với ....",
+    "true_preds": [
+        "đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu ngỗng tương ứng với đàn, thì con cừu tương ứng với đàn."
+}
+{
+    "id": 292,
+    "analogy": "Nếu thành viên tương ứng với câu lạc bộ, thì bài hát tương ứng với ....",
+    "true_preds": [
+        "album"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu thành viên tương ứng với câu lạc bộ, thì bài hát tương ứng với album."
+}
+{
+    "id": 293,
+    "analogy": "Nếu mèo con tương ứng với lứa, thì con sư tử tương ứng với ....",
+    "true_preds": [
+        "kiêu hãnh"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu mèo con tương ứng với lứa, thì con sư tử tương ứng với sư tử."
+}
+{
+    "id": 294,
+    "analogy": "Nếu nhạc sĩ tương ứng với ban nhạc, thì ngôi sao tương ứng với ....",
+    "true_preds": [
+        "chòm sao"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu nhạc sĩ tương ứng với ban nhạc, thì ngôi sao tương ứng với nghệ sĩ solo."
+}
+{
+    "id": 295,
+    "analogy": "Nếu sách tương ứng với hệ thống kế toán, thì phân công tương ứng với ....",
+    "true_preds": [
+        "công ty"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu sách tương ứng với hệ thống kế toán, thì phân công tương ứng với hệ thống quản lý nhân sự."
+}
+{
+    "id": 296,
+    "analogy": "Nếu ngỗng tương ứng với đàn, thì thượng nghị sĩ tương ứng với ....",
+    "true_preds": [
+        "viện"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu ngỗng tương ứng với đàn, thì thượng nghị sĩ tương ứng với chính trị gia."
+}
+{
+    "id": 297,
+    "analogy": "Nếu phân công tương ứng với công ty, thì ca sĩ tương ứng với ....",
+    "true_preds": [
+        "ban nhạc"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu phân công tương ứng với công ty, thì ca sĩ tương ứng với nghệ sĩ."
+}
+{
+    "id": 298,
+    "analogy": "Nếu người theo đạo thiên chúa tương ứng với nhà thờ, thì người tương ứng với ....",
+    "true_preds": [
+        "xã hội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người theo đạo thiên chúa tương ứng với nhà thờ, thì người tương ứng với ...., có thể là \"người\" hoặc \"con người.\" Tuy nhiên, câu hỏi dường như không rõ ràng và có thể không có một câu trả lời rõ ràng."
+}
+{
+    "id": 299,
+    "analogy": "Nếu thành viên tương ứng với câu lạc bộ, thì sói tương ứng với ....",
+    "true_preds": [
+        "bầy"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu thành viên tương ứng với câu lạc bộ, thì sói tương ứng với một nhóm người có cùng sở thích, giá trị hoặc mục tiêu."
+}
+{
+    "id": 300,
+    "analogy": "Nếu bê tương ứng với gia súc, thì người chơi tương ứng với ....",
+    "true_preds": [
+        "đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Trong ví dụ này, chúng ta đang tìm kiếm một từ hoặc cụm từ tương ứng với \"người chơi\" dựa trên mối quan hệ giữa \"bê\" và \"gia súc.\" Vì \"bê\" là một loại gia súc, chúng ta có thể suy luận rằng \"người chơi\" có thể là một loại người hoặc một người tham gia vào một hoạt động cụ thể.\n\nMột từ hoặc cụm từ có thể tương ứng với \"người chơi\" trong ngữ cảnh này có thể là \"người tham gia.\" Điều này là do \"người chơi\" thường tham gia vào một hoạt động hoặc trò chơi, tương tự như cách \"bê\" là một phần của đàn gia súc."
+}
+{
+    "id": 301,
+    "analogy": "Nếu người chơi tương ứng với đội, thì cảnh sát viên tương ứng với ....",
+    "true_preds": [
+        "nhóm cảnh sát"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người chơi tương ứng với đội, thì cảnh sát viên tương ứng với cơ quan thực thi pháp luật."
+}
+{
+    "id": 302,
+    "analogy": "Nếu người chơi tương ứng với đội, thì vợ chồng tương ứng với ....",
+    "true_preds": [
+        "mối quan hệ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người chơi tương ứng với đội, thì vợ chồng tương ứng với cặp đôi."
+}
+{
+    "id": 303,
+    "analogy": "Nếu trường cao đẳng tương ứng với trường đại học, thì vợ chồng tương ứng với ....",
+    "true_preds": [
+        "mối quan hệ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu trường cao đẳng tương ứng với trường đại học, thì vợ chồng tương ứng với hôn nhân."
+}
+{
+    "id": 304,
+    "analogy": "Nếu con ong tương ứng với bầy, thì thành viên tương ứng với ....",
+    "true_preds": [
+        "câu lạc bộ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con ong tương ứng với bầy, thì thành viên tương ứng với tổ ong."
+}
+{
+    "id": 305,
+    "analogy": "Nếu hoa tương ứng với bó hoa, thì trang tương ứng với ....",
+    "true_preds": [
+        "sách"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu hoa tương ứng với bó hoa, thì trang tương ứng với sách."
+}
+{
+    "id": 306,
+    "analogy": "Nếu sách tương ứng với hệ thống kế toán, thì người lao động tương ứng với ....",
+    "true_preds": [
+        "nhân viên"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu sách tương ứng với hệ thống kế toán, thì người lao động tương ứng với công việc."
+}
+{
+    "id": 307,
+    "analogy": "Nếu trường cao đẳng tương ứng với trường đại học, thì bồi thẩm đoàn viên tương ứng với ....",
+    "true_preds": [
+        "bồi thẩm đoàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu trường cao đẳng tương ứng với trường đại học, thì bồi thẩm đoàn viên tương ứng với sinh viên."
+}
+{
+    "id": 308,
+    "analogy": "Nếu thành viên tương ứng với câu lạc bộ, thì giáo dân tương ứng với ....",
+    "true_preds": [
+        "nhà thờ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu thành viên tương ứng với câu lạc bộ, thì giáo dân tương ứng với nhà thờ."
+}
+{
+    "id": 309,
+    "analogy": "Nếu giáo dân tương ứng với nhà thờ, thì cảnh sát viên tương ứng với ....",
+    "true_preds": [
+        "nhóm cảnh sát"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu giáo dân tương ứng với nhà thờ, thì cảnh sát viên tương ứng với cảnh sát."
+}
+{
+    "id": 310,
+    "analogy": "Nếu ca sĩ tương ứng với ban nhạc, thì lính tương ứng với ....",
+    "true_preds": [
+        "quân đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu ca sĩ tương ứng với ban nhạc, thì lính tương ứng với quân đội."
+}
+{
+    "id": 311,
+    "analogy": "Nếu người nghe tương ứng với khán giả, thì ca sĩ tương ứng với ....",
+    "true_preds": [
+        "ban nhạc"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người nghe tương ứng với khán giả, thì ca sĩ tương ứng với người nghe."
+}
+{
+    "id": 312,
+    "analogy": "Nếu con quạ tương ứng với giết người, thì thư tương ứng với ....",
+    "true_preds": [
+        "bảng chữ cái"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con quạ tương ứng với giết người, thì thư tương ứng với viết."
+}
+{
+    "id": 313,
+    "analogy": "Nếu linh dương tương ứng với bầy đàn, thì người chơi tương ứng với ....",
+    "true_preds": [
+        "đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu linh dương tương ứng với bầy đàn, thì người chơi tương ứng với đội."
+}
+{
+    "id": 314,
+    "analogy": "Nếu bồi thẩm đoàn viên tương ứng với bồi thẩm đoàn, thì ngôi sao tương ứng với ....",
+    "true_preds": [
+        "chòm sao"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu bồi thẩm đoàn viên tương ứng với bồi thẩm đoàn, thì ngôi sao tương ứng với thiên thể."
+}
+{
+    "id": 315,
+    "analogy": "Nếu cây bụi tương ứng với cây dâu, thì cây tương ứng với ....",
+    "true_preds": [
+        "rừng"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu cây bụi tương ứng với cây dâu, thì cây tương ứng với cây."
+}
+{
+    "id": 316,
+    "analogy": "Nếu con voi tương ứng với bầy đàn, thì vợ chồng tương ứng với ....",
+    "true_preds": [
+        "mối quan hệ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con voi tương ứng với bầy đàn, thì vợ chồng tương ứng với cặp đôi."
+}
+{
+    "id": 317,
+    "analogy": "Nếu linh dương tương ứng với bầy đàn, thì gia súc tương ứng với ....",
+    "true_preds": [
+        "bầy đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu linh dương tương ứng với bầy đàn, thì gia súc tương ứng với trang trại."
+}
+{
+    "id": 318,
+    "analogy": "Nếu người nhào lộn tương ứng với đoàn kịch, thì quận tương ứng với ....",
+    "true_preds": [
+        "quốc gia"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người nhào lộn tương ứng với đoàn kịch, thì quận tương ứng với thành phố."
+}
+{
+    "id": 319,
+    "analogy": "Nếu con voi tương ứng với bầy đàn, thì người chơi tương ứng với ....",
+    "true_preds": [
+        "đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con voi tương ứng với bầy đàn, thì người chơi tương ứng với đội."
+}
+{
+    "id": 320,
+    "analogy": "Nếu gia súc tương ứng với bầy đàn, thì thư tương ứng với ....",
+    "true_preds": [
+        "bảng chữ cái"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu gia súc tương ứng với bầy đàn, thì thư tương ứng với \"nhóm\"."
+}
+{
+    "id": 321,
+    "analogy": "Nếu bức ảnh tương ứng với album, thì lính tương ứng với ....",
+    "true_preds": [
+        "quân đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu bức ảnh tương ứng với album, thì lính tương ứng với quân đội."
+}
+{
+    "id": 322,
+    "analogy": "Nếu thành viên tương ứng với câu lạc bộ, thì thư ký tương ứng với ....",
+    "true_preds": [
+        "nhân viên"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu thành viên tương ứng với câu lạc bộ, thì thư ký tương ứng với tổ chức."
+}
+{
+    "id": 323,
+    "analogy": "Nếu nhạc sĩ tương ứng với ban nhạc, thì người tương ứng với ....",
+    "true_preds": [
+        "xã hội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu nhạc sĩ tương ứng với ban nhạc, thì người tương ứng với người."
+}
+{
+    "id": 324,
+    "analogy": "Nếu con mèo tương ứng với đông đúc, thì cây tương ứng với ....",
+    "true_preds": [
+        "rừng"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con mèo tương ứng với đông đúc, thì cây tương ứng với không gian."
+}
+{
+    "id": 325,
+    "analogy": "Nếu công dân tương ứng với tiểu bang, thì dân du mục tương ứng với ....",
+    "true_preds": [
+        "bầy đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu công dân tương ứng với tiểu bang, thì dân du mục tương ứng với quốc gia."
+}
+{
+    "id": 326,
+    "analogy": "Nếu thư tương ứng với bảng chữ cái, thì con sư tử tương ứng với ....",
+    "true_preds": [
+        "kiêu hãnh"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu thư tương ứng với bảng chữ cái, thì con sư tử tương ứng với chữ cái \"L\"."
+}
+{
+    "id": 327,
+    "analogy": "Nếu con ong tương ứng với bầy, thì con bò tương ứng với ....",
+    "true_preds": [
+        "bầy đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con ong tương ứng với bầy, thì con bò tương ứng với đàn."
+}
+{
+    "id": 328,
+    "analogy": "Nếu công dân tương ứng với tiểu bang, thì thành viên tương ứng với ....",
+    "true_preds": [
+        "câu lạc bộ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu công dân tương ứng với tiểu bang, thì thành viên tương ứng với tổ chức."
+}
+{
+    "id": 329,
+    "analogy": "Nếu gia súc tương ứng với bầy đàn, thì bài hát tương ứng với ....",
+    "true_preds": [
+        "album"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu gia súc tương ứng với bầy đàn, thì bài hát tương ứng với buổi biểu diễn."
+}
+{
+    "id": 330,
+    "analogy": "Nếu con cừu tương ứng với đàn, thì bài hát tương ứng với ....",
+    "true_preds": [
+        "album"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con cừu tương ứng với đàn, thì bài hát tương ứng với buổi biểu diễn."
+}
+{
+    "id": 331,
+    "analogy": "Nếu giáo dân tương ứng với nhà thờ, thì tiểu bang tương ứng với ....",
+    "true_preds": [
+        "quốc gia"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu giáo dân tương ứng với nhà thờ, thì tiểu bang tương ứng với quốc gia."
+}
+{
+    "id": 332,
+    "analogy": "Nếu người tương ứng với xã hội, thì lính tương ứng với ....",
+    "true_preds": [
+        "quân đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người tương ứng với xã hội, thì lính tương ứng với quân đội."
+}
+{
+    "id": 333,
+    "analogy": "Nếu công dân tương ứng với tiểu bang, thì từ tương ứng với ....",
+    "true_preds": [
+        "đoạn văn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu công dân tương ứng với tiểu bang, thì từ tương ứng với ...., có thể là \"quốc gia.\" Điều này là do công dân là người dân của một quốc gia, và từ tương ứng với quốc gia là \"quốc gia.\""
+}
+{
+    "id": 334,
+    "analogy": "Nếu người lao động tương ứng với nhân viên, thì ngỗng tương ứng với ....",
+    "true_preds": [
+        "đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người lao động tương ứng với nhân viên, thì ngỗng tương ứng với chim."
+}
+{
+    "id": 335,
+    "analogy": "Nếu mèo con tương ứng với lứa, thì ngôi sao tương ứng với ....",
+    "true_preds": [
+        "chòm sao"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu mèo con tương ứng với lứa, thì ngôi sao tương ứng với thiên hà."
+}
+{
+    "id": 336,
+    "analogy": "Nếu quận tương ứng với quốc gia, thì tiểu bang tương ứng với ....",
+    "true_preds": [
+        "quốc gia"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu quận tương ứng với quốc gia, thì tiểu bang tương ứng với liên minh."
+}
+{
+    "id": 337,
+    "analogy": "Nếu xe hơi tương ứng với đoàn tàu, thì bồi thẩm đoàn viên tương ứng với ....",
+    "true_preds": [
+        "bồi thẩm đoàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu xe hơi tương ứng với đoàn tàu, thì bồi thẩm đoàn viên tương ứng với thẩm phán."
+}
+{
+    "id": 338,
+    "analogy": "Nếu xe hơi tương ứng với đoàn tàu, thì người tương ứng với ....",
+    "true_preds": [
+        "xã hội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu xe hơi tương ứng với đoàn tàu, thì người tương ứng với ...., có thể là \"người đi bộ\" hoặc \"người đi bộ.\" Điều này là do cả xe hơi và đoàn tàu đều là phương tiện giao thông, trong khi người là một cá nhân có thể đi bộ hoặc sử dụng các phương tiện giao thông khác."
+}
+{
+    "id": 339,
+    "analogy": "Nếu người lao động tương ứng với nhân viên, thì người nghe tương ứng với ....",
+    "true_preds": [
+        "khán giả"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người lao động tương ứng với nhân viên, thì người nghe tương ứng với người nói."
+}
+{
+    "id": 340,
+    "analogy": "Nếu người nhào lộn tương ứng với đoàn kịch, thì hoa tương ứng với ....",
+    "true_preds": [
+        "bó hoa"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người nhào lộn tương ứng với đoàn kịch, thì hoa tương ứng với vườn."
+}
+{
+    "id": 341,
+    "analogy": "Nếu con mèo tương ứng với đông đúc, thì cá tương ứng với ....",
+    "true_preds": [
+        "trường học"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con mèo tương ứng với đông đúc, thì cá tương ứng với không đông đúc."
+}
+{
+    "id": 342,
+    "analogy": "Nếu sách tương ứng với hệ thống kế toán, thì thành viên tương ứng với ....",
+    "true_preds": [
+        "câu lạc bộ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu sách tương ứng với hệ thống kế toán, thì thành viên tương ứng với hội viên."
+}
+{
+    "id": 343,
+    "analogy": "Nếu linh dương tương ứng với bầy đàn, thì thiên hà tương ứng với ....",
+    "true_preds": [
+        "vũ trụ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu linh dương tương ứng với bầy đàn, thì thiên hà tương ứng với cụm."
+}
+{
+    "id": 344,
+    "analogy": "Nếu xe hơi tương ứng với đoàn tàu, thì phân công tương ứng với ....",
+    "true_preds": [
+        "công ty"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu xe hơi tương ứng với đoàn tàu, thì phân công tương ứng với công việc."
+}
+{
+    "id": 345,
+    "analogy": "Nếu linh dương tương ứng với bầy đàn, thì người theo đạo thiên chúa tương ứng với ....",
+    "true_preds": [
+        "nhà thờ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu linh dương tương ứng với bầy đàn, thì người theo đạo thiên chúa tương ứng với nhà thờ."
+}
+{
+    "id": 346,
+    "analogy": "Nếu người nhào lộn tương ứng với đoàn kịch, thì con bò tương ứng với ....",
+    "true_preds": [
+        "bầy đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người nhào lộn tương ứng với đoàn kịch, thì con bò tương ứng với trang trại."
+}
+{
+    "id": 347,
+    "analogy": "Nếu thiên hà tương ứng với vũ trụ, thì bài hát tương ứng với ....",
+    "true_preds": [
+        "album"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu thiên hà tương ứng với vũ trụ, thì bài hát tương ứng với âm nhạc."
+}
+{
+    "id": 348,
+    "analogy": "Nếu mèo con tương ứng với lứa, thì lính tương ứng với ....",
+    "true_preds": [
+        "quân đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu mèo con tương ứng với lứa, thì lính tương ứng với quân đội."
+}
+{
+    "id": 349,
+    "analogy": "Nếu cá tương ứng với trường học, thì bồi thẩm đoàn viên tương ứng với ....",
+    "true_preds": [
+        "bồi thẩm đoàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu cá tương ứng với trường học, thì bồi thẩm đoàn viên tương ứng với giáo viên."
+}
+{
+    "id": 350,
+    "analogy": "Nếu trang tương ứng với sách, thì ca sĩ tương ứng với ....",
+    "true_preds": [
+        "ban nhạc"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu trang tương ứng với sách, thì ca sĩ tương ứng với buổi biểu diễn."
+}
+{
+    "id": 351,
+    "analogy": "Nếu người nhào lộn tương ứng với đoàn kịch, thì bê tương ứng với ....",
+    "true_preds": [
+        "gia súc"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người nhào lộn tương ứng với đoàn kịch, thì bê tương ứng với bò."
+}
+{
+    "id": 352,
+    "analogy": "Nếu người lao động tương ứng với nhân viên, thì tiểu bang tương ứng với ....",
+    "true_preds": [
+        "quốc gia"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu người lao động tương ứng với nhân viên, thì tiểu bang tương ứng với quốc gia."
+}
+{
+    "id": 353,
+    "analogy": "Nếu thiên hà tương ứng với vũ trụ, thì nhạc sĩ tương ứng với ....",
+    "true_preds": [
+        "ban nhạc"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu thiên hà tương ứng với vũ trụ, thì nhạc sĩ tương ứng với nghệ sĩ."
+}
+{
+    "id": 354,
+    "analogy": "Nếu quận tương ứng với quốc gia, thì thư ký tương ứng với ....",
+    "true_preds": [
+        "nhân viên"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu quận tương ứng với quốc gia, thì thư ký tương ứng với chính quyền địa phương."
+}
+{
+    "id": 355,
+    "analogy": "Nếu xe hơi tương ứng với đoàn tàu, thì người nghe tương ứng với ....",
+    "true_preds": [
+        "khán giả"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu xe hơi tương ứng với đoàn tàu, thì người nghe tương ứng với người nói."
+}
+{
+    "id": 356,
+    "analogy": "Nếu trường cao đẳng tương ứng với trường đại học, thì người lao động tương ứng với ....",
+    "true_preds": [
+        "nhân viên"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu trường cao đẳng tương ứng với trường đại học, thì người lao động tương ứng với sinh viên."
+}
+{
+    "id": 357,
+    "analogy": "Nếu con mèo tương ứng với đông đúc, thì từ tương ứng với ....",
+    "true_preds": [
+        "đoạn văn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con mèo tương ứng với đông đúc, thì từ tương ứng với mèo là ....\n\nĐể giải quyết câu đố này, chúng ta cần tìm một từ tương ứng với mèo và có ý nghĩa tương tự như từ \"đông đúc.\" Một từ như vậy là \"cô đơn.\" Mèo thường được liên kết với sự cô đơn hoặc cô lập, vì chúng thường là động vật đơn độc và thích dành thời gian một mình. Do đó, từ tương ứng với mèo trong bối cảnh này là \"cô đơn.\""
+}
+{
+    "id": 358,
+    "analogy": "Nếu con mèo tương ứng với đông đúc, thì người tương ứng với ....",
+    "true_preds": [
+        "xã hội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con mèo tương ứng với đông đúc, thì người tương ứng với một mình."
+}
+{
+    "id": 359,
+    "analogy": "Nếu dân du mục tương ứng với bầy đàn, thì học sinh tương ứng với ....",
+    "true_preds": [
+        "lớp học"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu dân du mục tương ứng với bầy đàn, thì học sinh tương ứng với lớp học."
+}
+{
+    "id": 360,
+    "analogy": "Nếu thiên hà tương ứng với vũ trụ, thì thành viên tương ứng với ....",
+    "true_preds": [
+        "câu lạc bộ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu thiên hà tương ứng với vũ trụ, thì thành viên tương ứng với cá nhân."
+}
+{
+    "id": 361,
+    "analogy": "Nếu mèo con tương ứng với lứa, thì từ tương ứng với ....",
+    "true_preds": [
+        "đoạn văn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu mèo con tương ứng với lứa, thì từ tương ứng với là \"kitten.\""
+}
+{
+    "id": 362,
+    "analogy": "Nếu con voi tương ứng với bầy đàn, thì thư tương ứng với ....",
+    "true_preds": [
+        "bảng chữ cái"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con voi tương ứng với bầy đàn, thì thư tương ứng với thư viện."
+}
+{
+    "id": 363,
+    "analogy": "Nếu con sư tử tương ứng với kiêu hãnh, thì người nghe tương ứng với ....",
+    "true_preds": [
+        "khán giả"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Trong ví dụ này, chúng ta đang tìm kiếm một từ tương ứng với \"người nghe\" dựa trên mối quan hệ giữa các cặp từ khác. Hãy phân tích các cặp từ đã cho:\n\n1. Bánh ngọt giống với bánh\n2. Chanh vàng giống với quả\n3. Chân thành giống với không chân thành\n4. Sư tử tương ứng với kiêu hãnh\n\nTừ cặp thứ hai, chúng ta có thể suy luận rằng \"chanh vàng\" tương ứng với \"quả\" vì cả hai đều là loại trái cây. Từ cặp thứ ba, chúng ta có thể suy luận rằng \"không chân thành\" tương ứng với \"chân thành\" vì cả hai đều liên quan đến sự trung thực và chân thật. Từ cặp thứ tư, chúng ta có thể suy luận rằng \"sư tử\" tương ứng với \"kiêu hãnh\" vì cả hai đều liên quan đến sức mạnh và quyền lực.\n\nBây giờ, hãy xem xét cặp đầu tiên: \"Bánh ngọt giống với bánh\". Vì \"bánh ngọt\" là một loại bánh, chúng ta có thể suy luận rằng \"bánh\" tương ứng với \"bánh ngọt\".\n\nDựa trên những suy luận này, chúng ta có thể suy luận rằng \"người nghe\" tương ứng với \"bánh ngọt\" vì cả hai đều liên quan đến việc tiếp nhận hoặc tiêu thụ thông tin hoặc ý tưởng."
+}
+{
+    "id": 364,
+    "analogy": "Nếu con bò tương ứng với bầy đàn, thì người nghe tương ứng với ....",
+    "true_preds": [
+        "khán giả"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Trong ví dụ này, chúng ta đang tìm kiếm một từ hoặc cụm từ tương ứng với \"người nghe\" dựa trên mối quan hệ đã cho. Mối quan hệ là \"tương ứng với\" có nghĩa là một cái gì đó hoặc ai đó có cùng đặc điểm hoặc thuộc tính như một cái khác.\n\nHãy phân tích các mối quan hệ đã cho:\n\n1. Bánh ngọt giống với bánh\n2. Chanh vàng giống với quả\n3. Chân thành giống với không chân thành\n4. Ấm giống với lạnh\n5. Con bò tương ứng với bầy đàn\n\nBây giờ, hãy tìm một từ hoặc cụm từ tương ứng với \"người nghe\" dựa trên các mối quan hệ này:\n\n6. Người nghe tương ứng với người nói\n\nVậy, nếu con bò tương ứng với bầy đàn, thì người nghe tương ứng với người nói."
+}
+{
+    "id": 365,
+    "analogy": "Nếu con sư tử tương ứng với kiêu hãnh, thì vợ chồng tương ứng với ....",
+    "true_preds": [
+        "mối quan hệ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con sư tử tương ứng với kiêu hãnh, thì vợ chồng tương ứng với tình yêu."
+}
+{
+    "id": 366,
+    "analogy": "Nếu thiên hà tương ứng với vũ trụ, thì con cừu tương ứng với ....",
+    "true_preds": [
+        "đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu thiên hà tương ứng với vũ trụ, thì con cừu tương ứng với động vật."
+}
+{
+    "id": 367,
+    "analogy": "Nếu con voi tương ứng với bầy đàn, thì giáo dân tương ứng với ....",
+    "true_preds": [
+        "nhà thờ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con voi tương ứng với bầy đàn, thì giáo dân tương ứng với nhà thờ."
+}
+{
+    "id": 368,
+    "analogy": "Nếu quận tương ứng với quốc gia, thì người lao động tương ứng với ....",
+    "true_preds": [
+        "nhân viên"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu quận tương ứng với quốc gia, thì người lao động tương ứng với công dân."
+}
+{
+    "id": 369,
+    "analogy": "Nếu linh dương tương ứng với bầy đàn, thì con ong tương ứng với ....",
+    "true_preds": [
+        "bầy"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu linh dương tương ứng với bầy đàn, thì con ong tương ứng với tổ ong."
+}
+{
+    "id": 370,
+    "analogy": "Nếu hoa tương ứng với bó hoa, thì ca sĩ tương ứng với ....",
+    "true_preds": [
+        "ban nhạc"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu hoa tương ứng với bó hoa, thì ca sĩ tương ứng với ban nhạc."
+}
+{
+    "id": 371,
+    "analogy": "Nếu dân du mục tương ứng với bầy đàn, thì người chơi tương ứng với ....",
+    "true_preds": [
+        "đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu dân du mục tương ứng với bầy đàn, thì người chơi tương ứng với người chơi."
+}
+{
+    "id": 372,
+    "analogy": "Nếu con quạ tương ứng với giết người, thì phân công tương ứng với ....",
+    "true_preds": [
+        "công ty"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu con quạ tương ứng với giết người, thì phân công tương ứng với ....\n\nTrong câu hỏi này, chúng ta đang cố gắng tìm ra một từ hoặc cụm từ tương ứng với \"phân công\" dựa trên mối quan hệ đã cho giữa \"con quạ\" và \"giết người.\" Vì \"con quạ\" thường được liên kết với cái chết và \"giết người\" là một hành động dẫn đến cái chết, nên có thể suy luận rằng \"phân công\" có thể tương ứng với một hành động hoặc sự kiện dẫn đến cái chết.\n\nMột từ hoặc cụm từ tương ứng với \"phân công\" có thể là \"bệnh tật.\" Bệnh tật là một tình trạng có thể dẫn đến cái chết, và nó có thể được coi là một \"phân công\" hoặc một sự kiện dẫn đến cái chết. Tuy nhiên, cần lưu ý rằng mối quan hệ giữa \"phân công\" và \"bệnh tật\" không trực tiếp như mối quan hệ giữa \"con quạ\" và \"giết người.\""
+}
+{
+    "id": 373,
+    "analogy": "Nếu hoa tương ứng với bó hoa, thì nhạc sĩ tương ứng với ....",
+    "true_preds": [
+        "ban nhạc"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu hoa tương ứng với bó hoa, thì nhạc sĩ tương ứng với ban nhạc."
+}
+{
+    "id": 374,
+    "analogy": "Nếu mèo con tương ứng với lứa, thì sói tương ứng với ....",
+    "true_preds": [
+        "bầy"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu mèo con tương ứng với lứa, thì sói tương ứng với lứa."
+}
+{
+    "id": 375,
+    "analogy": "Nếu thư tương ứng với bảng chữ cái, thì cây tương ứng với ....",
+    "true_preds": [
+        "rừng"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Nếu thư tương ứng với bảng chữ cái, thì cây tương ứng với cây."
+}
+{
+    "id": 376,
+    "analogy": "Nếu nóng tương ứng với lạnh, thì cục mịch tương ứng với ....",
+    "true_preds": [
+        "bằng phẳng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu nóng tương ứng với lạnh, thì cục mịch tương ứng với ....\n\nCâu trả lời là \"nhẹ nhàng.\" Trong ngữ cảnh của câu hỏi, \"nóng\" và \"lạnh\" đại diện cho hai thái cực đối lập của nhiệt độ, và \"cục mịch\" và \"nhẹ nhàng\" đại diện cho hai thái cực đối lập của tính cách. Vì \"nóng\" tương ứng với \"lạnh,\" và \"cục mịch\" tương ứng với \"lạnh,\" nên \"nhẹ nhàng\" tương ứng với \"nóng.\""
+}
+{
+    "id": 377,
+    "analogy": "Nếu đã nấu chín tương ứng với tái, thì bình thường tương ứng với ....",
+    "true_preds": [
+        "không bình thượng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu đã nấu chín tương ứng với tái, thì bình thường tương ứng với sống."
+}
+{
+    "id": 378,
+    "analogy": "Nếu lo lắng tương ứng với lơ là, thì hào phóng tương ứng với ....",
+    "true_preds": [
+        "keo kiệt"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu lo lắng tương ứng với lơ là, thì hào phóng tương ứng với keo kiệt."
+}
+{
+    "id": 379,
+    "analogy": "Nếu đã nấu chín tương ứng với tái, thì tái nhợt tương ứng với ....",
+    "true_preds": [
+        "rám nắng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu đã nấu chín tương ứng với tái, thì tái nhợt tương ứng với sống."
+}
+{
+    "id": 380,
+    "analogy": "Nếu phổ biến tương ứng với hiếm, thì dài tương ứng với ....",
+    "true_preds": [
+        "thoáng qua"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu phổ biến tương ứng với hiếm, thì dài tương ứng với ngắn."
+}
+{
+    "id": 381,
+    "analogy": "Nếu tỉnh táo tương ứng với điên rồ, thì trẻ tương ứng với ....",
+    "true_preds": [
+        "già"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu tỉnh táo tương ứng với điên rồ, thì trẻ tương ứng với già."
+}
+{
+    "id": 382,
+    "analogy": "Nếu rõ ràng tương ứng với không rõ ràng, thì có năng lực tương ứng với ....",
+    "true_preds": [
+        "không đủ trình độ"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu rõ ràng tương ứng với không rõ ràng, thì có năng lực tương ứng với không có năng lực."
+}
+{
+    "id": 383,
+    "analogy": "Nếu chặt tương ứng với lỏng, thì trắng tương ứng với ....",
+    "true_preds": [
+        "đen"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu chặt tương ứng với lỏng, thì trắng tương ứng với trong suốt."
+}
+{
+    "id": 384,
+    "analogy": "Nếu đầy màu sắc tương ứng với không màu, thì ấm tương ứng với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu đầy màu sắc tương ứng với không màu, thì ấm tương ứng với lạnh."
+}
+{
+    "id": 385,
+    "analogy": "Nếu xinh đẹp tương ứng với xấu, thì vui tương ứng với ....",
+    "true_preds": [
+        "buồn bã"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Vui tương ứng với buồn."
+}
+{
+    "id": 386,
+    "analogy": "Nếu sạch tương ứng với bẩn, thì có tổ chức tương ứng với ....",
+    "true_preds": [
+        "không có tổ chức"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu sạch tương ứng với bẩn, thì có tổ chức tương ứng với không có tổ chức."
+}
+{
+    "id": 387,
+    "analogy": "Nếu đã nấu chín tương ứng với tái, thì chặt tương ứng với ....",
+    "true_preds": [
+        "lỏng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu đã nấu chín tương ứng với tái, thì chặt tương ứng với sống."
+}
+{
+    "id": 388,
+    "analogy": "Nếu cục mịch tương ứng với bằng phẳng, thì ngon tương ứng với ....",
+    "true_preds": [
+        "nhạt nhẽo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu cục mịch tương ứng với bằng phẳng, thì ngon tương ứng với ....\n\nCâu trả lời là \"xấu.\" Trong ngữ cảnh này, \"cục mịch\" và \"bằng phẳng\" đều có nghĩa là không có bất kỳ đặc điểm hoặc tính cách nào, trong khi \"ngon\" và \"xấu\" là những tính từ đối lập nhau. Vì vậy, nếu cục mịch tương ứng với bằng phẳng, thì ngon tương ứng với xấu."
+}
+{
+    "id": 389,
+    "analogy": "Nếu có thể tương ứng với không thể, thì bình thường tương ứng với ....",
+    "true_preds": [
+        "không bình thượng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu có thể tương ứng với không thể, thì bình thường tương ứng với không thể."
+}
+{
+    "id": 390,
+    "analogy": "Nếu khô tương ứng với ẩm, thì ngắn tương ứng với ....",
+    "true_preds": [
+        "dài"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu khô tương ứng với ẩm, thì ngắn tương ứng với dài."
+}
+{
+    "id": 391,
+    "analogy": "Nếu xinh đẹp tương ứng với xấu, thì rõ ràng tương ứng với ....",
+    "true_preds": [
+        "không rõ ràng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu xinh đẹp tương ứng với xấu, thì rõ ràng tương ứng với không rõ ràng."
+}
+{
+    "id": 392,
+    "analogy": "Nếu mãnh liệt tương ứng với lờ đờ, thì chân thành tương ứng với ....",
+    "true_preds": [
+        "không chân thành"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu mãnh liệt tương ứng với lờ đờ, thì chân thành tương ứng với chân thành."
+}
+{
+    "id": 393,
+    "analogy": "Nếu dồi dào tương ứng với khan hiếm, thì thân thuộc tương ứng với ....",
+    "true_preds": [
+        "xa lạ"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu dồi dào tương ứng với khan hiếm, thì thân thuộc tương ứng với xa lạ."
+}
+{
+    "id": 394,
+    "analogy": "Nếu cục mịch tương ứng với bằng phẳng, thì trắng tương ứng với ....",
+    "true_preds": [
+        "đen"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu cục mịch tương ứng với bằng phẳng, thì trắng tương ứng với đen."
+}
+{
+    "id": 395,
+    "analogy": "Nếu ồn ào tương ứng với yên lặng, thì giàu tương ứng với ....",
+    "true_preds": [
+        "nghèo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu ồn ào tương ứng với yên lặng, thì giàu tương ứng với nghèo."
+}
+{
+    "id": 396,
+    "analogy": "Nếu lớn tương ứng với nhỏ, thì tái nhợt tương ứng với ....",
+    "true_preds": [
+        "rám nắng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu lớn tương ứng với nhỏ, thì tái nhợt tương ứng với ...., chúng ta có thể suy luận rằng nếu lớn tương ứng với nhỏ, thì tái nhợt tương ứng với sáng. Điều này là do lớn tương ứng với nhỏ, và tái nhợt tương ứng với sáng."
+}
+{
+    "id": 397,
+    "analogy": "Nếu nóng tương ứng với lạnh, thì bình thường tương ứng với ....",
+    "true_preds": [
+        "không bình thượng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu nóng tương ứng với lạnh, thì bình thường tương ứng với nóng."
+}
+{
+    "id": 398,
+    "analogy": "Nếu gần tương ứng với xa, thì cục mịch tương ứng với ....",
+    "true_preds": [
+        "bằng phẳng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu gần tương ứng với xa, thì cục mịch tương ứng với tinh tế."
+}
+{
+    "id": 399,
+    "analogy": "Nếu đầy màu sắc tương ứng với không màu, thì đầy tương ứng với ....",
+    "true_preds": [
+        "rỗng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu đầy màu sắc tương ứng với không màu, thì đầy tương ứng với không đầy."
+}
+{
+    "id": 400,
+    "analogy": "Nếu vui tương ứng với buồn bã, thì có tổ chức tương ứng với ....",
+    "true_preds": [
+        "không có tổ chức"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu vui tương ứng với buồn bã, thì có tổ chức tương ứng với hỗn loạn."
+}
+{
+    "id": 401,
+    "analogy": "Nếu phổ biến tương ứng với hiếm, thì hào phóng tương ứng với ....",
+    "true_preds": [
+        "keo kiệt"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu phổ biến tương ứng với hiếm, thì hào phóng tương ứng với keo kiệt."
+}
+{
+    "id": 402,
+    "analogy": "Nếu đầy tương ứng với rỗng, thì ngon tương ứng với ....",
+    "true_preds": [
+        "nhạt nhẽo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu đầy tương ứng với rỗng, thì ngon tương ứng với dở."
+}
+{
+    "id": 403,
+    "analogy": "Nếu quyết định tương ứng với không kiên quyết, thì mãnh liệt tương ứng với ....",
+    "true_preds": [
+        "lờ đờ"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu quyết định tương ứng với không kiên quyết, thì mãnh liệt tương ứng với không mãnh liệt."
+}
+{
+    "id": 404,
+    "analogy": "Nếu sáng tương ứng với xỉn, thì rộng tương ứng với ....",
+    "true_preds": [
+        "hẹp"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu sáng tương ứng với xỉn, thì rộng tương ứng với hẹp."
+}
+{
+    "id": 405,
+    "analogy": "Nếu tỉnh táo tương ứng với điên rồ, thì trắng tương ứng với ....",
+    "true_preds": [
+        "đen"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu tỉnh táo tương ứng với điên rồ, thì trắng tương ứng với đen."
+}
+{
+    "id": 406,
+    "analogy": "Nếu to tương ứng với bé, thì trắng tương ứng với ....",
+    "true_preds": [
+        "đen"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu to tương ứng với bé, thì trắng tương ứng với đen."
+}
+{
+    "id": 407,
+    "analogy": "Nếu ngon tương ứng với nhạt nhẽo, thì tự nguyện tương ứng với ....",
+    "true_preds": [
+        "không tự nguyện"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu ngon tương ứng với nhạt nhẽo, thì tự nguyện tương ứng với ....\n\nCâu trả lời là \"bắt buộc.\" Trong ngữ cảnh này, \"ngon\" và \"nhạt nhẽo\" là hai trạng thái đối lập, và \"tự nguyện\" và \"bắt buộc\" cũng là hai trạng thái đối lập. Vì vậy, nếu ngon tương ứng với nhạt nhẽo, thì tự nguyện tương ứng với bắt buộc."
+}
+{
+    "id": 408,
+    "analogy": "Nếu hào phóng tương ứng với keo kiệt, thì ngon tương ứng với ....",
+    "true_preds": [
+        "nhạt nhẽo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu hào phóng tương ứng với keo kiệt, thì ngon tương ứng với ....\n\nCâu trả lời là \"không ngon.\" Tương tự như cách mà hào phóng tương phản với keo kiệt, ngon tương phản với không ngon."
+}
+{
+    "id": 409,
+    "analogy": "Nếu khô tương ứng với ẩm, thì rộng tương ứng với ....",
+    "true_preds": [
+        "hẹp"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu khô tương ứng với ẩm, thì rộng tương ứng với hẹp."
+}
+{
+    "id": 410,
+    "analogy": "Nếu mãnh liệt tương ứng với lờ đờ, thì có tổ chức tương ứng với ....",
+    "true_preds": [
+        "không có tổ chức"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu mãnh liệt tương ứng với lờ đờ, thì có tổ chức tương ứng với không có tổ chức."
+}
+{
+    "id": 411,
+    "analogy": "Nếu xinh đẹp tương ứng với xấu, thì đơn giản tương ứng với ....",
+    "true_preds": [
+        "khó"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu xinh đẹp tương ứng với xấu, thì đơn giản tương ứng với phức tạp."
+}
+{
+    "id": 412,
+    "analogy": "Nếu chặt tương ứng với lỏng, thì ấm tương ứng với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu chặt tương ứng với lỏng, thì ấm tương ứng với nóng."
+}
+{
+    "id": 413,
+    "analogy": "Nếu vui tương ứng với buồn bã, thì lớn tương ứng với ....",
+    "true_preds": [
+        "nhỏ"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu vui tương ứng với buồn bã, thì lớn tương ứng với nhỏ."
+}
+{
+    "id": 414,
+    "analogy": "Nếu rẻ tương ứng với đắt, thì hướng nội tương ứng với ....",
+    "true_preds": [
+        "hướng ngoại"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu rẻ tương ứng với đắt, thì hướng nội tương ứng với hướng ngoại."
+}
+{
+    "id": 415,
+    "analogy": "Nếu mập tương ứng với gầy, thì nóng tương ứng với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu mập tương ứng với gầy, thì nóng tương ứng với lạnh."
+}
+{
+    "id": 416,
+    "analogy": "Nếu đầy tương ứng với rỗng, thì ngắn tương ứng với ....",
+    "true_preds": [
+        "dài"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu đầy tương ứng với rỗng, thì ngắn tương ứng với dài."
+}
+{
+    "id": 417,
+    "analogy": "Nếu hấp dẫn tương ứng với không thú vị, thì ngọt tương ứng với ....",
+    "true_preds": [
+        "chua"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu hấp dẫn tương ứng với không thú vị, thì ngọt tương ứng với ....\n\nCâu trả lời là đắng.\n\nLý do đằng sau điều này là khi một thứ gì đó hấp dẫn, nó thường có nghĩa là nó thú vị và hấp dẫn. Ngược lại, khi một thứ gì đó không hấp dẫn, nó thường có nghĩa là nó không thú vị và không hấp dẫn. Tương tự, khi một thứ gì đó ngọt, nó thường có nghĩa là nó ngon và dễ chịu. Ngược lại, khi một thứ gì đó đắng, nó thường có nghĩa là nó không ngon và không dễ chịu. Vì vậy, nếu hấp dẫn tương ứng với không thú vị, thì ngọt tương ứng với đắng."
+}
+{
+    "id": 418,
+    "analogy": "Nếu hào phóng tương ứng với keo kiệt, thì cứng tương ứng với ....",
+    "true_preds": [
+        "mềm"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu hào phóng tương ứng với keo kiệt, thì cứng tương ứng với ....\n\nCâu trả lời là mềm.\n\nLý do đằng sau điều này là trong ngữ cảnh của câu hỏi, các cặp từ được kết nối bởi mối quan hệ tương ứng. Trong trường hợp này, hào phóng tương ứng với keo kiệt, và cứng tương ứng với mềm. Vì hào phóng tương ứng với keo kiệt, nên cứng tương ứng với mềm."
+}
+{
+    "id": 419,
+    "analogy": "Nếu hướng nội tương ứng với hướng ngoại, thì chặt tương ứng với ....",
+    "true_preds": [
+        "lỏng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu hướng nội tương ứng với hướng ngoại, thì chặt tương ứng với ....\n\nTrong trường hợp này, chặt tương ứng với hướng ngoại. Điều này là do hướng ngoại là một tính cách hướng ngoại, trong khi chặt là một tính cách hướng nội. Vì hướng nội tương ứng với hướng ngoại, chặt cũng tương ứng với hướng ngoại."
+}
+{
+    "id": 420,
+    "analogy": "Nếu to tương ứng với bé, thì nguy hiểm tương ứng với ....",
+    "true_preds": [
+        "an toàn"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu to tương ứng với bé, thì nguy hiểm tương ứng với an toàn."
+}
+{
+    "id": 421,
+    "analogy": "Nếu đầy tương ứng với rỗng, thì tỉnh táo tương ứng với ....",
+    "true_preds": [
+        "điên rồ"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu đầy tương ứng với rỗng, thì tỉnh táo tương ứng với say."
+}
+{
+    "id": 422,
+    "analogy": "Nếu nguy hiểm tương ứng với an toàn, thì chân thành tương ứng với ....",
+    "true_preds": [
+        "không chân thành"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu nguy hiểm tương ứng với an toàn, thì chân thành tương ứng với ...., chúng ta có thể suy luận rằng chân thành tương ứng với không chân thành."
+}
+{
+    "id": 423,
+    "analogy": "Nếu gần tương ứng với xa, thì ồn ào tương ứng với ....",
+    "true_preds": [
+        "yên lặng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu gần tương ứng với xa, thì ồn ào tương ứng với yên tĩnh."
+}
+{
+    "id": 424,
+    "analogy": "Nếu hấp dẫn tương ứng với không thú vị, thì tự nguyện tương ứng với ....",
+    "true_preds": [
+        "không tự nguyện"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu hấp dẫn tương ứng với không thú vị, thì tự nguyện tương ứng với không tự nguyện."
+}
+{
+    "id": 425,
+    "analogy": "Nếu sáng tương ứng với xỉn, thì có tổ chức tương ứng với ....",
+    "true_preds": [
+        "không có tổ chức"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu sáng tương ứng với xỉn, thì có tổ chức tương ứng với không có tổ chức."
+}
+{
+    "id": 426,
+    "analogy": "Nếu có tổ chức tương ứng với không có tổ chức, thì tái nhợt tương ứng với ....",
+    "true_preds": [
+        "rám nắng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu có tổ chức tương ứng với không có tổ chức, thì tái nhợt tương ứng với đỏ."
+}
+{
+    "id": 427,
+    "analogy": "Nếu có tổ chức tương ứng với không có tổ chức, thì ngon tương ứng với ....",
+    "true_preds": [
+        "nhạt nhẽo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu có tổ chức tương ứng với không có tổ chức, thì ngon tương ứng với dở."
+}
+{
+    "id": 428,
+    "analogy": "Nếu phổ biến tương ứng với hiếm, thì ngon tương ứng với ....",
+    "true_preds": [
+        "nhạt nhẽo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu phổ biến tương ứng với hiếm, thì ngon tương ứng với dở."
+}
+{
+    "id": 429,
+    "analogy": "Nếu nhận thức tương ứng với không có nhận thức, thì hấp dẫn tương ứng với ....",
+    "true_preds": [
+        "không thú vị"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu nhận thức tương ứng với không có nhận thức, thì hấp dẫn tương ứng với không hấp dẫn."
+}
+{
+    "id": 430,
+    "analogy": "Nếu thân thuộc tương ứng với xa lạ, thì dài tương ứng với ....",
+    "true_preds": [
+        "thoáng qua"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu thân thuộc tương ứng với xa lạ, thì dài tương ứng với ngắn."
+}
+{
+    "id": 431,
+    "analogy": "Nếu to tương ứng với bé, thì khô tương ứng với ....",
+    "true_preds": [
+        "ẩm"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu to tương ứng với bé, thì khô tương ứng với ẩm."
+}
+{
+    "id": 432,
+    "analogy": "Nếu phổ biến tương ứng với hiếm, thì khí tương ứng với ....",
+    "true_preds": [
+        "rắn"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu phổ biến tương ứng với hiếm, thì khí tương ứng với khí hiếm."
+}
+{
+    "id": 433,
+    "analogy": "Nếu hấp dẫn tương ứng với không thú vị, thì cục mịch tương ứng với ....",
+    "true_preds": [
+        "bằng phẳng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu hấp dẫn tương ứng với không thú vị, thì cục mịch tương ứng với quyến rũ."
+}
+{
+    "id": 434,
+    "analogy": "Nếu cục mịch tương ứng với bằng phẳng, thì tái nhợt tương ứng với ....",
+    "true_preds": [
+        "rám nắng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu cục mịch tương ứng với bằng phẳng, thì tái nhợt tương ứng với ....\n\nCâu trả lời là sáng."
+}
+{
+    "id": 435,
+    "analogy": "Nếu chân thành tương ứng với không chân thành, thì chậm tương ứng với ....",
+    "true_preds": [
+        "nhanh gấp đôi"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu chân thành tương ứng với không chân thành, thì chậm tương ứng với nhanh."
+}
+{
+    "id": 436,
+    "analogy": "Nếu nóng tương ứng với lạnh, thì chân thành tương ứng với ....",
+    "true_preds": [
+        "không chân thành"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu nóng tương ứng với lạnh, thì chân thành tương ứng với không chân thành."
+}
+{
+    "id": 437,
+    "analogy": "Nếu đã nấu chín tương ứng với tái, thì vui tương ứng với ....",
+    "true_preds": [
+        "buồn bã"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu đã nấu chín tương ứng với tái, thì vui tương ứng với buồn."
+}
+{
+    "id": 438,
+    "analogy": "Nếu dồi dào tương ứng với khan hiếm, thì có tổ chức tương ứng với ....",
+    "true_preds": [
+        "không có tổ chức"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu dồi dào tương ứng với khan hiếm, thì có tổ chức tương ứng với vô tổ chức."
+}
+{
+    "id": 439,
+    "analogy": "Nếu khí tương ứng với rắn, thì chặt tương ứng với ....",
+    "true_preds": [
+        "lỏng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu khí tương ứng với rắn, thì chặt tương ứng với lỏng."
+}
+{
+    "id": 440,
+    "analogy": "Nếu đơn giản tương ứng với khó, thì rộng tương ứng với ....",
+    "true_preds": [
+        "hẹp"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu đơn giản tương ứng với khó, thì rộng tương ứng với hẹp."
+}
+{
+    "id": 441,
+    "analogy": "Nếu quyết định tương ứng với không kiên quyết, thì ngon tương ứng với ....",
+    "true_preds": [
+        "nhạt nhẽo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu quyết định tương ứng với không kiên quyết, thì ngon tương ứng với không ngon."
+}
+{
+    "id": 442,
+    "analogy": "Nếu dồi dào tương ứng với khan hiếm, thì rõ ràng tương ứng với ....",
+    "true_preds": [
+        "không rõ ràng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu dồi dào tương ứng với khan hiếm, thì rõ ràng tương ứng với không rõ ràng."
+}
+{
+    "id": 443,
+    "analogy": "Nếu có thể tương ứng với không thể, thì có năng lực tương ứng với ....",
+    "true_preds": [
+        "không đủ trình độ"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu có thể tương ứng với không thể, thì có năng lực tương ứng với không có năng lực."
+}
+{
+    "id": 444,
+    "analogy": "Nếu quyết định tương ứng với không kiên quyết, thì có tổ chức tương ứng với ....",
+    "true_preds": [
+        "không có tổ chức"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu quyết định tương ứng với không kiên quyết, thì có tổ chức tương ứng với không có tổ chức."
+}
+{
+    "id": 445,
+    "analogy": "Nếu rõ ràng tương ứng với không rõ ràng, thì vui tương ứng với ....",
+    "true_preds": [
+        "buồn bã"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu rõ ràng tương ứng với không rõ ràng, thì vui tương ứng với buồn."
+}
+{
+    "id": 446,
+    "analogy": "Nếu bình thường tương ứng với không bình thượng, thì chậm tương ứng với ....",
+    "true_preds": [
+        "nhanh gấp đôi"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu bình thường tương ứng với không bình thượng, thì chậm tương ứng với nhanh."
+}
+{
+    "id": 447,
+    "analogy": "Nếu hấp dẫn tương ứng với không thú vị, thì giàu tương ứng với ....",
+    "true_preds": [
+        "nghèo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu hấp dẫn tương ứng với không thú vị, thì giàu tương ứng với nghèo."
+}
+{
+    "id": 448,
+    "analogy": "Nếu hướng nội tương ứng với hướng ngoại, thì ồn ào tương ứng với ....",
+    "true_preds": [
+        "yên lặng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu hướng nội tương ứng với hướng ngoại, thì ồn ào tương ứng với yên tĩnh."
+}
+{
+    "id": 449,
+    "analogy": "Nếu sạch tương ứng với bẩn, thì rộng tương ứng với ....",
+    "true_preds": [
+        "hẹp"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu sạch tương ứng với bẩn, thì rộng tương ứng với hẹp."
+}
+{
+    "id": 450,
+    "analogy": "Nếu đầy màu sắc tương ứng với không màu, thì lớn tương ứng với ....",
+    "true_preds": [
+        "nhỏ"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu đầy màu sắc tương ứng với không màu, thì lớn tương ứng với nhỏ."
+}
+{
+    "id": 451,
+    "analogy": "Nếu vui tương ứng với buồn bã, thì cứng tương ứng với ....",
+    "true_preds": [
+        "mềm"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu vui tương ứng với buồn bã, thì cứng tương ứng với mềm."
+}
+{
+    "id": 452,
+    "analogy": "Nếu nhận thức tương ứng với không có nhận thức, thì lo lắng tương ứng với ....",
+    "true_preds": [
+        "lơ là"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu nhận thức tương ứng với không có nhận thức, thì lo lắng tương ứng với bình tĩnh."
+}
+{
+    "id": 453,
+    "analogy": "Nếu đầy màu sắc tương ứng với không màu, thì hấp dẫn tương ứng với ....",
+    "true_preds": [
+        "không thú vị"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu đầy màu sắc tương ứng với không màu, thì hấp dẫn tương ứng với không hấp dẫn."
+}
+{
+    "id": 454,
+    "analogy": "Nếu rõ ràng tương ứng với không rõ ràng, thì ngọt tương ứng với ....",
+    "true_preds": [
+        "chua"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu rõ ràng tương ứng với không rõ ràng, thì ngọt tương ứng với đắng."
+}
+{
+    "id": 455,
+    "analogy": "Nếu ngắn tương ứng với dài, thì ngọt tương ứng với ....",
+    "true_preds": [
+        "chua"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu ngắn tương ứng với dài, thì ngọt tương ứng với đắng."
+}
+{
+    "id": 456,
+    "analogy": "Nếu cục mịch tương ứng với bằng phẳng, thì ấm tương ứng với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu cục mịch tương ứng với bằng phẳng, thì ấm tương ứng với lạnh."
+}
+{
+    "id": 457,
+    "analogy": "Nếu ồn ào tương ứng với yên lặng, thì chậm tương ứng với ....",
+    "true_preds": [
+        "nhanh gấp đôi"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu ồn ào tương ứng với yên lặng, thì chậm tương ứng với nhanh."
+}
+{
+    "id": 458,
+    "analogy": "Nếu đầy màu sắc tương ứng với không màu, thì trẻ tương ứng với ....",
+    "true_preds": [
+        "già"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu đầy màu sắc tương ứng với không màu, thì trẻ tương ứng với không trẻ."
+}
+{
+    "id": 459,
+    "analogy": "Nếu khô tương ứng với ẩm, thì đầy tương ứng với ....",
+    "true_preds": [
+        "rỗng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu khô tương ứng với ẩm, thì đầy tương ứng với rỗng."
+}
+{
+    "id": 460,
+    "analogy": "Nếu hào phóng tương ứng với keo kiệt, thì chặt tương ứng với ....",
+    "true_preds": [
+        "lỏng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu hào phóng tương ứng với keo kiệt, thì chặt tương ứng với keo kiệt."
+}
+{
+    "id": 461,
+    "analogy": "Nếu có năng lực tương ứng với không đủ trình độ, thì ấm tương ứng với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu có năng lực tương ứng với không đủ trình độ, thì ấm tương ứng với lạnh."
+}
+{
+    "id": 462,
+    "analogy": "Nếu rẻ tương ứng với đắt, thì khí tương ứng với ....",
+    "true_preds": [
+        "rắn"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu rẻ tương ứng với đắt, thì khí tương ứng với ...., chúng ta có thể suy luận rằng khí tương ứng với đắt. Điều này là do khí thường đắt hơn so với các lựa chọn thay thế rẻ hơn, như nước hoặc các loại khí khác."
+}
+{
+    "id": 463,
+    "analogy": "Nếu rẻ tương ứng với đắt, thì ồn ào tương ứng với ....",
+    "true_preds": [
+        "yên lặng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu rẻ tương ứng với đắt, thì ồn ào tương ứng với yên tĩnh."
+}
+{
+    "id": 464,
+    "analogy": "Nếu khô tương ứng với ẩm, thì nóng tương ứng với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu khô tương ứng với ẩm, thì nóng tương ứng với lạnh."
+}
+{
+    "id": 465,
+    "analogy": "Nếu có thể tương ứng với không thể, thì thân thuộc tương ứng với ....",
+    "true_preds": [
+        "xa lạ"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu có thể tương ứng với không thể, thì thân thuộc tương ứng với không thân thuộc."
+}
+{
+    "id": 466,
+    "analogy": "Nếu sạch tương ứng với bẩn, thì mãnh liệt tương ứng với ....",
+    "true_preds": [
+        "lờ đờ"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu sạch tương ứng với bẩn, thì mãnh liệt tương ứng với ...., chúng ta có thể suy luận rằng mãnh liệt tương ứng với yếu. Điều này là do sự sạch sẽ và bẩn thường được coi là đối lập, và tương tự, sự mãnh liệt và yếu cũng được coi là đối lập."
+}
+{
+    "id": 467,
+    "analogy": "Nếu to tương ứng với bé, thì hấp dẫn tương ứng với ....",
+    "true_preds": [
+        "không thú vị"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu to tương ứng với bé, thì hấp dẫn tương ứng với không hấp dẫn."
+}
+{
+    "id": 468,
+    "analogy": "Nếu dồi dào tương ứng với khan hiếm, thì mập tương ứng với ....",
+    "true_preds": [
+        "gầy"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu dồi dào tương ứng với khan hiếm, thì mập tương ứng với gầy."
+}
+{
+    "id": 469,
+    "analogy": "Nếu rẻ tương ứng với đắt, thì nguy hiểm tương ứng với ....",
+    "true_preds": [
+        "an toàn"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu rẻ tương ứng với đắt, thì nguy hiểm tương ứng với an toàn."
+}
+{
+    "id": 470,
+    "analogy": "Nếu dồi dào tương ứng với khan hiếm, thì gần tương ứng với ....",
+    "true_preds": [
+        "xa"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu dồi dào tương ứng với khan hiếm, thì gần tương ứng với xa."
+}
+{
+    "id": 471,
+    "analogy": "Nếu có thể tương ứng với không thể, thì lo lắng tương ứng với ....",
+    "true_preds": [
+        "lơ là"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu có thể tương ứng với không thể, thì lo lắng tương ứng với không thể."
+}
+{
+    "id": 472,
+    "analogy": "Nếu mập tương ứng với gầy, thì ngọt tương ứng với ....",
+    "true_preds": [
+        "chua"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu mập tương ứng với gầy, thì ngọt tương ứng với đắng."
+}
+{
+    "id": 473,
+    "analogy": "Nếu hào phóng tương ứng với keo kiệt, thì chậm tương ứng với ....",
+    "true_preds": [
+        "nhanh gấp đôi"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu hào phóng tương ứng với keo kiệt, thì chậm tương ứng với ....\n\nCâu trả lời là nhanh.\n\nLý do là, trong ngữ cảnh của câu hỏi, \"hào phóng\" và \"keo kiệt\" là những tính từ đối lập nhau, và \"chậm\" và \"nhanh\" cũng là những tính từ đối lập nhau. Vì vậy, nếu \"hào phóng\" tương ứng với \"keo kiệt,\" thì \"chậm\" tương ứng với \"nhanh.\""
+}
+{
+    "id": 474,
+    "analogy": "Nếu mãnh liệt tương ứng với lờ đờ, thì khí tương ứng với ....",
+    "true_preds": [
+        "rắn"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu mãnh liệt tương ứng với lờ đờ, thì khí tương ứng với tĩnh."
+}
+{
+    "id": 475,
+    "analogy": "Nếu dài tương ứng với thoáng qua, thì chân thành tương ứng với ....",
+    "true_preds": [
+        "không chân thành"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu dài tương ứng với thoáng qua, thì chân thành tương ứng với ....\n\nCâu trả lời là \"không chân thành.\"\n\nTrong logic toán học, nếu A tương ứng với B và B tương ứng với C, thì A tương ứng với C. Trong trường hợp này, \"dài\" tương ứng với \"thoáng qua\" và \"chân thành\" tương ứng với \"không chân thành.\" Do đó, \"chân thành\" tương ứng với \"không chân thành.\""
+}
+{
+    "id": 476,
+    "analogy": "Nếu có thể tương ứng với không thể, thì sáng tương ứng với ....",
+    "true_preds": [
+        "xỉn"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu có thể tương ứng với không thể, thì sáng tương ứng với không thể."
+}
+{
+    "id": 477,
+    "analogy": "Nếu khô tương ứng với ẩm, thì ấm tương ứng với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu khô tương ứng với ẩm, thì ấm tương ứng với lạnh."
+}
+{
+    "id": 478,
+    "analogy": "Nếu mập tương ứng với gầy, thì hướng nội tương ứng với ....",
+    "true_preds": [
+        "hướng ngoại"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu mập tương ứng với gầy, thì hướng nội tương ứng với hướng ngoại."
+}
+{
+    "id": 479,
+    "analogy": "Nếu có năng lực tương ứng với không đủ trình độ, thì giàu tương ứng với ....",
+    "true_preds": [
+        "nghèo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu có năng lực tương ứng với không đủ trình độ, thì giàu tương ứng với nghèo."
+}
+{
+    "id": 480,
+    "analogy": "Nếu rẻ tương ứng với đắt, thì nóng tương ứng với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu rẻ tương ứng với đắt, thì nóng tương ứng với lạnh."
+}
+{
+    "id": 481,
+    "analogy": "Nếu phổ biến tương ứng với hiếm, thì khô tương ứng với ....",
+    "true_preds": [
+        "ẩm"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu phổ biến tương ứng với hiếm, thì khô tương ứng với ẩm ướt."
+}
+{
+    "id": 482,
+    "analogy": "Nếu sạch tương ứng với bẩn, thì trẻ tương ứng với ....",
+    "true_preds": [
+        "già"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu sạch tương ứng với bẩn, thì trẻ tương ứng với già."
+}
+{
+    "id": 483,
+    "analogy": "Nếu sạch tương ứng với bẩn, thì ồn ào tương ứng với ....",
+    "true_preds": [
+        "yên lặng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu sạch tương ứng với bẩn, thì ồn ào tương ứng với yên tĩnh."
+}
+{
+    "id": 484,
+    "analogy": "Nếu lớn tương ứng với nhỏ, thì trắng tương ứng với ....",
+    "true_preds": [
+        "đen"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu lớn tương ứng với nhỏ, thì trắng tương ứng với đen."
+}
+{
+    "id": 485,
+    "analogy": "Nếu mập tương ứng với gầy, thì hấp dẫn tương ứng với ....",
+    "true_preds": [
+        "không thú vị"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu mập tương ứng với gầy, thì hấp dẫn tương ứng với không hấp dẫn."
+}
+{
+    "id": 486,
+    "analogy": "Nếu hào phóng tương ứng với keo kiệt, thì trẻ tương ứng với ....",
+    "true_preds": [
+        "già"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu hào phóng tương ứng với keo kiệt, thì trẻ tương ứng với già."
+}
+{
+    "id": 487,
+    "analogy": "Nếu quyết định tương ứng với không kiên quyết, thì vui tương ứng với ....",
+    "true_preds": [
+        "buồn bã"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu quyết định tương ứng với không kiên quyết, thì vui tương ứng với buồn."
+}
+{
+    "id": 488,
+    "analogy": "Nếu cứng tương ứng với mềm, thì nóng tương ứng với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu cứng tương ứng với mềm, thì nóng tương ứng với lạnh."
+}
+{
+    "id": 489,
+    "analogy": "Nếu lo lắng tương ứng với lơ là, thì nóng tương ứng với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu lo lắng tương ứng với lơ là, thì nóng tương ứng với lạnh."
+}
+{
+    "id": 490,
+    "analogy": "Nếu cứng tương ứng với mềm, thì ngon tương ứng với ....",
+    "true_preds": [
+        "nhạt nhẽo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu cứng tương ứng với mềm, thì ngon tương ứng với ...., chúng ta có thể suy luận rằng nếu một thứ gì đó cứng và ngon, thì một thứ khác mềm và ngon. Vì vậy, ngon tương ứng với mềm."
+}
+{
+    "id": 491,
+    "analogy": "Nếu mập tương ứng với gầy, thì ngắn tương ứng với ....",
+    "true_preds": [
+        "dài"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu mập tương ứng với gầy, thì ngắn tương ứng với cao."
+}
+{
+    "id": 492,
+    "analogy": "Nếu quyết định tương ứng với không kiên quyết, thì cục mịch tương ứng với ....",
+    "true_preds": [
+        "bằng phẳng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu quyết định tương ứng với không kiên quyết, thì cục mịch tương ứng với không quyết định."
+}
+{
+    "id": 493,
+    "analogy": "Nếu có năng lực tương ứng với không đủ trình độ, thì khô tương ứng với ....",
+    "true_preds": [
+        "ẩm"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu có năng lực tương ứng với không đủ trình độ, thì khô tương ứng với ẩm ướt."
+}
+{
+    "id": 494,
+    "analogy": "Nếu dồi dào tương ứng với khan hiếm, thì nhận thức tương ứng với ....",
+    "true_preds": [
+        "không có nhận thức"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu dồi dào tương ứng với khan hiếm, thì nhận thức tương ứng với không nhận thức."
+}
+{
+    "id": 495,
+    "analogy": "Nếu thân thuộc tương ứng với xa lạ, thì chân thành tương ứng với ....",
+    "true_preds": [
+        "không chân thành"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu thân thuộc tương ứng với xa lạ, thì chân thành tương ứng với không chân thành."
+}
+{
+    "id": 496,
+    "analogy": "Nếu lớn tương ứng với nhỏ, thì có tổ chức tương ứng với ....",
+    "true_preds": [
+        "không có tổ chức"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu lớn tương ứng với nhỏ, thì có tổ chức tương ứng với không có tổ chức."
+}
+{
+    "id": 497,
+    "analogy": "Nếu đã nấu chín tương ứng với tái, thì nguy hiểm tương ứng với ....",
+    "true_preds": [
+        "an toàn"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu đã nấu chín tương ứng với tái, thì nguy hiểm tương ứng với an toàn."
+}
+{
+    "id": 498,
+    "analogy": "Nếu thân thuộc tương ứng với xa lạ, thì hướng nội tương ứng với ....",
+    "true_preds": [
+        "hướng ngoại"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu thân thuộc tương ứng với xa lạ, thì hướng nội tương ứng với hướng ngoại."
+}
+{
+    "id": 499,
+    "analogy": "Nếu hào phóng tương ứng với keo kiệt, thì tự nguyện tương ứng với ....",
+    "true_preds": [
+        "không tự nguyện"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu hào phóng tương ứng với keo kiệt, thì tự nguyện tương ứng với ....\n\nCâu trả lời là \"bắt buộc.\" Trong ngữ cảnh này, \"tự nguyện\" tương ứng với \"bắt buộc\" giống như \"hào phóng\" tương ứng với \"keo kiệt.\""
+}
+{
+    "id": 500,
+    "analogy": "Nếu vui tương ứng với buồn bã, thì rộng tương ứng với ....",
+    "true_preds": [
+        "hẹp"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Nếu vui tương ứng với buồn bã, thì rộng tương ứng với hẹp."
+}

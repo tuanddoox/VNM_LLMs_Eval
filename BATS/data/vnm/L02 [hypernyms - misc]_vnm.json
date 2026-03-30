@@ -1,0 +1,302 @@
+[
+    {
+        "source_eng": "armchair",
+        "target_eng": "chair/seat/piece of furniture/article of furniture/furnishing/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "ghế bành",
+        "target_vnm": "ghế/đồ trang trí/đồ tạo tác/thực thể vật lý/vật thể/thực thể/đồ vật nội thất/đơn vị/vật thể vật lý/đồ nội thất/ghế ngồi/vật/vật dụng/vật thể vật lý"
+    },
+    {
+        "source_eng": "blender",
+        "target_eng": "appliance/mixer/kitchen utensil/utensil/implement/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "máy xay sinh tố",
+        "target_vnm": "thiết bị nhà bếp/đối tượng vật lý/dụng cụ/thực thể vật lý/thực thể/hiện vật/đối tượng/đơn vị/thiết bị/thực hiện/dụng cụ nhà bếp/máy trộn"
+    },
+    {
+        "source_eng": "bracelet",
+        "target_eng": "jewelry/band/strip/slip/artifact/artefact/unit/object/physical object/physical entity/entity/jewellery/adornment/decoration/ornament/ornamentation/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "vòng đeo tay",
+        "target_vnm": "trang sức/đồ trang trí/đối tượng vật lý/thực thể vật lý/đồ trang sức/vải/hiện vật/đối tượng/thực thể/dải/đơn vị/dây"
+    },
+    {
+        "source_eng": "brooch",
+        "target_eng": "jewelry/jewellery/adornment/decoration/ornament/ornamentation/artifact/artefact/unit/object/physical object/",
+        "source_vnm": "trâm",
+        "target_vnm": "trang sức/đồ trang trí/đối tượng vật lý/đồ tạo tác//đồ trang sức/đối tượng/đơn vị"
+    },
+    {
+        "source_eng": "cake",
+        "target_eng": "dessert/baked goods/food/solid food/course/nutriment/nourishment/nutrition/sustenance/aliment/alimentation/victuals/food/nutrient/substance/matter/physical entity/entity",
+        "source_vnm": "bánh ngọt",
+        "target_vnm": "món tráng miệng/sự nuôi dưỡng/đồ nướng/thực thể vật lý/thức ăn bổ dưỡng/thức ăn/thực thể/đồ tráng miệng/món ăn/dinh dưỡng/vật chất/thức ăn rắn/chất/thực phẩm"
+    },
+    {
+        "source_eng": "computer",
+        "target_eng": "device/machine/gadget/artifact/artefact/unit/object/physical object/physical entity/entity/expert/person/individual/someone/somebody/mortal/soul/causal agent/cause/causal agency/organism/being/physical entity/living thing/animate thing/entity/unit/object/physical object/",
+        "source_vnm": "máy tính",
+        "target_vnm": "thiết bị/đối tượng/vật thể vật lý/sinh vật/tác nhân nhân quả/đồ dùng/người/ai đó/thực thể vật lý/máy móc/thực thể/chuyên gia/đơn vị/cá nhân/linh hồn/vật sống/nguyên nhân/phàm nhân/vật có sự sống/hiện vật"
+    },
+    {
+        "source_eng": "croissant",
+        "target_eng": "pastry/bun/roll/bread/breadstuff/staff of life/baked goods/starches/food/solid food/foodstuff/food product/solid/food/nutrient/matter/substance/physical entity/entity",
+        "source_vnm": "bánh sừng bò",
+        "target_vnm": "bánh/đồ nướng/thực thể vật lý/chất dinh dưỡng/bánh cuộn/thức ăn/thực thể/thực phẩm/vật chất/thức ăn rắn/bánh bao/đồ làm bánh mì/gậy sự sống/rắn/bánh mì/sản phẩm thực phẩm/chất/tinh bột/bánh ngọt"
+    },
+    {
+        "source_eng": "cup",
+        "target_eng": "tableware/crockery/dishware/ware/article/artifact/artefact/unit/object/physical object/physical entity/entity/container",
+        "source_vnm": "tách",
+        "target_vnm": "dụng cụ ăn uống/đối tượng vật lý/hộp đựng/đồ gốm/thực thể vật lý/đồ dùng/thực thể/hiện vật/đối tượng/đồ dùng trên bàn ăn/đơn vị/đồ đựng"
+    },
+    {
+        "source_eng": "denim",
+        "target_eng": "fabric/cloth/material/textile/artifact/artefact/unit/object/physical object/physical entity/entity/garment/clothing/article of clothing/vesture/wear/wearable/habiliment/consumer goods/covering/commodity/trade good/good/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "vải denim",
+        "target_vnm": "chất liệu/đối tượng vật lý/đồ mặc/thực thể vật lý/hàng may mặc/mặt hàng quần áo/hàng hóa thương mại/trang phục/vải/hiện vật/đối tượng/thực thể/quần áo/đơn vị/hàng hóa/dệt may/hàng tiêu dùng/lớp phủ"
+    },
+    {
+        "source_eng": "deodorant",
+        "target_eng": "toiletry/toilet articles/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "lăn khử mùi",
+        "target_vnm": "đồ vệ sinh cơ thể/đồ dùng vệ sinh/thực thể vật lý/vật thể/thực thể/đơn vị/vật thể vật lý"
+    },
+    {
+        "source_eng": "desk",
+        "target_eng": "furniture/table/piece of furniture/article of furniture/furnishing/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "bàn làm việc",
+        "target_vnm": "đồ nội thất/đồ trang trí/đối tượng vật lý/đồ tạo tác/thực thể vật lý/đồ vật trong nhà/thực thể/đối tượng/đơn vị/bàn"
+    },
+    {
+        "source_eng": "diary",
+        "target_eng": "journal/writing/written material/piece of writing/written communication/written language/black and white/communication/abstraction/abstract entity/entity/journal/book/volume/product/production/creation/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "nhật ký",
+        "target_vnm": "ghi chép/bài viết/sản xuất/đối tượng/sáng tạo/đối tượng vật lý/trừu tượng thực thể/ngôn ngữ viết/giao tiếp/viết/tập/thực thể vật lý/thực thể/đơn vị/sản phẩm/đen trắng/sách/hiện vật/tài liệu viết/trừu tượng/nhật ký/giao tiếp bằng văn bản"
+    },
+    {
+        "source_eng": "dishwasher",
+        "target_eng": "appliance/machine/entity/unit/object/physical object/white goods/home appliance/household appliance/durables/durable goods/consumer durables/consumer goods/commodity/trade good/good/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "máy rửa chén",
+        "target_vnm": "thiết bị gia dụng/thiết bị/thực thể vật lý/hàng hóa thương mại/máy móc/thực thể/hàng hóa trắng/đối tượng/hàng hóa tiêu dùng bền/đơn vị/hàng hóa/vật thể vật lý/hiện vật/hàng hóa tiêu dùng"
+    },
+    {
+        "source_eng": "dress",
+        "target_eng": "clothes/garment/clothing/article of clothing/vesture/wear/wearable/habiliment/consumer goods/covering/commodity/trade good/good/artifact/artefact/unit/object/physical object/physical entity/entity/",
+        "source_vnm": "đầm",
+        "target_vnm": "quần áo/đối tượng vật lý/áo choàng/thực thể vật lý/hàng hóa thương mại/mặt hàng quần áo/trang phục/đồ dùng/thực thể/hàng hóa/hiện vật/đối tượng/đơn vị/che phủ/đồ mặc/hàng tiêu dùng"
+    },
+    {
+        "source_eng": "fridge",
+        "target_eng": "appliance/icebox/white goods/home appliance/household appliance/appliance/durables/durable goods/consumer durables/consumer goods/commodity/trade good/good/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "tủ lạnh",
+        "target_vnm": "thiết bị/thiết bị gia dụng/đồ dùng/đồ nhà bếp/đối tượng vật lý/thực thể vật lý/hàng hóa thương mại/hàng tiêu dùng bền/thực thể/hàng hóa trắng/hàng hóa/hiện vật/đơn vị/đối tượng/hàng bền/hàng tiêu dùng/tủ lạnh"
+    },
+    {
+        "source_eng": "gasoline",
+        "target_eng": "fuel/hydrocarbon/substance/organic compound/matter/compound/chemical compound/physical entity/chemical/chemical substance/entity/material/stuff/substance/part/portion/component part/component/constituent/relation/abstraction/abstract entity",
+        "source_vnm": "xăng",
+        "target_vnm": "nhiên liệu/chất đốt/hóa chất/hợp chất/hydrocacbon/hợp chất hóa học/chất/bộ phận/hợp chất hữu cơ/thực thể vật lý/thực thể/thành phần/vật chất/hóa chất/phần/thành phần bộ phận/mối quan hệ/vật liệu/trừu tượng/thực thể trừu tượng"
+    },
+    {
+        "source_eng": "grapefruit",
+        "target_eng": "citrus/citrus fruit/citrous fruit/fruit/edible fruit/fruit/produce/green goods/green groceries/garden truck/food/matter/natural object/physical entity/unit/entity/object/physical object",
+        "source_vnm": "bưởi",
+        "target_vnm": "quả họ cam quýt/đối tượng vật lý/sản phẩm/xe tải làm vườn/hàng hóa xanh/thực thể vật lý/quả/cam quýt/thực thể/đối tượng/đối tượng tự nhiên/đơn vị/hàng tạp hóa xanh/vật chất/thực phẩm/quả ăn được"
+    },
+    {
+        "source_eng": "hairnet",
+        "target_eng": "net/network/mesh/meshing/meshwork/fabric/cloth/material/textile/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "lưới trùm tóc",
+        "target_vnm": "lưới/vật liệu/đối tượng vật lý/thực thể vật lý/lưới lưới/vải/hiện vật/đối tượng/thực thể/đơn vị/dệt may/mạng"
+    },
+    {
+        "source_eng": "hairpin",
+        "target_eng": "pin/fastener/fastening/holdfast/fixing/restraint/constraint/device/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "kẹp tóc",
+        "target_vnm": "đồ cố định/đối tượng vật lý/thực thể vật lý/thực thể/hiện vật/đối tượng/kiềm chế/giữ chặt/khóa/cố định/thiết bị/đơn vị/chốt"
+    },
+    {
+        "source_eng": "hamburger",
+        "target_eng": "sandwich/snack food/dish/nutriment/nourishment/nutrition/sustenance/aliment/alimentation/victuals/food/nutrient/substance/matter/physical entity/entity/beef/boeuf/meat/food/solid food/solid/matter/physical entity/entity",
+        "source_vnm": "bánh hamburger",
+        "target_vnm": "bánh kẹp/thịt/thực thể vật lý/thịt bò/thức ăn bổ dưỡng/bánh sandwich/thức ăn/thực thể/rắn/dinh dưỡng/món ăn/vật chất/thức ăn rắn/đồ ăn nhẹ/chất/thực phẩm/chất dinh dưỡng"
+    },
+    {
+        "source_eng": "jacket",
+        "target_eng": "clothes/coat/overgarment/outer garment/garment/clothing/article of clothing/vesture/wear/wearable/habiliment/consumer goods/covering/commodity/trade good/good/artifact/artefact/unit/object/physical object/physical entity/entity/",
+        "source_vnm": "áo khoác",
+        "target_vnm": "quần áo/vật phẩm/đối tượng vật lý/áo choàng/thực thể vật lý/hàng hóa thương mại/mặt hàng quần áo/áo khoác/trang phục/thực thể/hàng hóa/hiện vật/đối tượng/đơn vị/hàng tiêu dùng/đồ mặc/áo khoác ngoài/đồ che phủ"
+    },
+    {
+        "source_eng": "jeans",
+        "target_eng": "trousers/pants/workwear/garment/clothing/clothes/article of clothing/vesture/wear/wearable/habiliment/consumer goods/covering/commodity/trade good/good/artifact/artefact/unit/object/physical object/physical entity/entity/",
+        "source_vnm": "quần jean",
+        "target_vnm": "quần/đối tượng vật lý/mặt hàng quần áo/áo khoác/đồ dùng/đồ bảo hộ lao động/hàng tiêu dùng/đồ che phủ/quần dài/thực thể vật lý/hàng hóa thương mại/thực thể/quần áo/đơn vị/đồ mặc/hiện vật/hàng hóa"
+    },
+    {
+        "source_eng": "juicer",
+        "target_eng": "utensil/physical entity/entity/unit/object/physical object/squeezer/kitchen utensil/implement/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "máy ép trái cây",
+        "target_vnm": "dụng cụ nhà bếp/đối tượng vật lý/thực thể vật lý/dụng cụ/thực thể/hiện vật/đối tượng/đơn vị/máy ép/công cụ"
+    },
+    {
+        "source_eng": "lemon",
+        "target_eng": "citrus/citrus fruit/citrous fruit/fruit/edible fruit/fruit/produce/green goods/green groceries/garden truck/food/matter/natural object/physical entity/unit/entity/object/physical object",
+        "source_vnm": "chanh vàng",
+        "target_vnm": "quả họ cam quýt/đối tượng vật lý/sản phẩm/xe tải làm vườn/hàng hóa xanh/thực thể vật lý/quả/cam quýt/thực thể/đối tượng/đối tượng tự nhiên/đơn vị/hàng tạp hóa xanh/vật chất/thực phẩm/quả ăn được"
+    },
+    {
+        "source_eng": "lotion",
+        "target_eng": "toiletry/toilet articles/artifact/artefact/unit/object/physical object/physical entity/entity/",
+        "source_vnm": "nước thơm",
+        "target_vnm": "đồ vệ sinh cơ thể/đối tượng vật lý/đồ tạo tác/đồ dùng vệ sinh/thực thể vật lý/thực thể/đối tượng/đơn vị"
+    },
+    {
+        "source_eng": "mascara",
+        "target_eng": "makeup/make-up/war paint/cosmetic/toiletry/toilet articles/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "mascara",
+        "target_vnm": "đồ trang điểm/đồ dùng trong nhà vệ sinh/đồ dùng vệ sinh/thực thể vật lý/vật thể/thực thể/hiện vật/đơn vị/vật thể vật lý/mỹ phẩm/sơn chiến tranh/trang điểm"
+    },
+    {
+        "source_eng": "necklace",
+        "target_eng": "jewelry/jewellery/adornment/decoration/ornament/ornamentation/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "vòng cổ",
+        "target_vnm": "trang sức/đồ trang trí/đối tượng vật lý/đồ tạo tác/thực thể vật lý/đồ trang sức/thực thể/đối tượng/đơn vị"
+    },
+    {
+        "source_eng": "notebook",
+        "target_eng": "book/volume/product/production/creation/artifact/artefact/unit/object/physical object/physical entity/entity/portable computer/personal computer/pc/microcomputer/digital computer/computer/computing machine/computing device/data processor/electronic computer/information processing system/machine/device/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "sổ tay",
+        "target_vnm": "vở/hệ thống xử lý thông tin/máy tính kỹ thuật số/sản xuất/đối tượng/máy tính cá nhân/sáng tạo/máy tính điện tử/đối tượng vật lý/bộ xử lý dữ liệu/tập/thực thể vật lý/máy móc/thực thể/đơn vị/thiết bị/máy tính xách tay/sản phẩm/thiết bị tính toán/máy vi tính/sách/hiện vật/máy tính"
+    },
+    {
+        "source_eng": "notepad",
+        "target_eng": "pad/pad of paper/tablet/paper/material/stuff/substance/matter/part/portion/component part/component/constituent/physical entity/relation/entity/abstraction/abstract entity",
+        "source_vnm": "tập ghi chép",
+        "target_vnm": "tập/tập giấy/vật liệu/chất liệu/thực thể vật lý/viên/thực thể/thành phần/thành phần phần/trừu tượng/giấy/vật chất/thực thể trừu tượng/chất/phần/mối quan hệ"
+    },
+    {
+        "source_eng": "pastry",
+        "target_eng": "food/dough/concoction/mixture/intermixture/foodstuff/food product/food/nutrient/substance/matter/physical entity/entity/baked goods/solid food/solid/matter/physical entity/entity",
+        "source_vnm": "bánh ngọt",
+        "target_vnm": "đồ ăn/hàng nướng/bột/thực thể vật lý/thực thể/rắn/hỗn hợp/vật chất/chất/thực phẩm rắn/thực phẩm/chất dinh dưỡng/sản phẩm thực phẩm"
+    },
+    {
+        "source_eng": "peach",
+        "target_eng": "fruit/drupe/stone fruit/edible fruit/fruit/produce/green goods/green groceries/garden truck/food/matter/natural object/physical entity/unit/entity/object/physical object",
+        "source_vnm": "quả đào",
+        "target_vnm": "đối tượng vật lý/sản phẩm/xe tải làm vườn/hàng hóa xanh/thực thể vật lý/trái cây/trái cây có hạt/thực thể/trái cây ăn được/quả hạch/đối tượng tự nhiên/đối tượng/đơn vị/vật chất/thực phẩm/hàng tạp hóa xanh"
+    },
+    {
+        "source_eng": "perfume",
+        "target_eng": "toiletry/toilet articles/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "nước hoa",
+        "target_vnm": "đồ tạo tác/đồ dùng vệ sinh/thực thể vật lý/vật thể/thực thể/đơn vị/vật thể vật lý"
+    },
+    {
+        "source_eng": "photo",
+        "target_eng": "picture/image/representation/creation/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "ảnh",
+        "target_vnm": "hình ảnh/tấm hình/đối tượng vật lý/thực thể vật lý/thực thể/hiện vật/biểu diễn/đối tượng/đơn vị/sáng tạo"
+    },
+    {
+        "source_eng": "pie",
+        "target_eng": "pastry/baked goods/food/solid food/solid/matter/physical entity/entity/indo-european/indo-european language/indo-hittite/natural language/tongue/language/linguistic communication/communication/abstraction/abstract entity/entity",
+        "source_vnm": "bánh",
+        "target_vnm": "đồ ngọt/bánh nướng/ngôn ngữ ấn-âu/thực thể vật lý/ngôn ngữ tự nhiên/giao tiếp ngôn ngữ/lưỡi/thực thể/trừu tượng/vật chất/thực thể trừu tượng/thức ăn rắn/giao tiếp/thực phẩm/rắn/ngôn ngữ"
+    },
+    {
+        "source_eng": "plum",
+        "target_eng": "fruit/drupe/stone fruit/edible fruit/fruit/produce/green goods/green groceries/garden truck/food/matter/natural object/physical entity/unit/entity/object/physical object",
+        "source_vnm": "mận",
+        "target_vnm": "quả/đối tượng vật lý/sản phẩm/xe tải làm vườn/hàng hóa xanh/thực thể vật lý/trái cây/trái cây có hạt/thực thể/trái cây ăn được/quả hạch/đối tượng tự nhiên/đối tượng/đơn vị/vật chất/thực phẩm/hàng tạp hóa xanh"
+    },
+    {
+        "source_eng": "postcard",
+        "target_eng": "card/correspondence/first class/1st class/first-class mail/1st-class mail/written communication/written language/black and white/mail/communication/message/abstraction/abstract entity/entity",
+        "source_vnm": "bưu thiếp",
+        "target_vnm": "thiệp/thẻ/thư/đen trắng/thực thể/hạng nhất/trừu tượng/thực thể trừu tượng/giao tiếp bằng văn bản/thư từ/ngôn ngữ viết/giao tiếp/thư hạng nhất/tin nhắn"
+    },
+    {
+        "source_eng": "shelf",
+        "target_eng": "furniture/support/piece of furniture/article of furniture/furnishing/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "cái kệ",
+        "target_vnm": "đồ nội thất/đồ trang trí/đối tượng vật lý/thực thể vật lý/thực thể/hiện vật/đối tượng/đơn vị/giá đỡ/đồ vật trong đồ nội thất"
+    },
+    {
+        "source_eng": "shirt",
+        "target_eng": "clothes/garment/clothing/garment/clothing/article of clothing/vesture/wear/wearable/habiliment/consumer goods/covering/commodity/trade good/good/artifact/artefact/unit/object/physical object/physical entity/entity/",
+        "source_vnm": "áo sơ mi",
+        "target_vnm": "quần áo/đối tượng vật lý/áo choàng/thực thể vật lý/hàng hóa thương mại/mặt hàng quần áo/trang phục/thực thể/hàng hóa/hiện vật/đối tượng/đơn vị/che phủ/đồ mặc/hàng tiêu dùng"
+    },
+    {
+        "source_eng": "sidewalk",
+        "target_eng": "walk/walkway/paseo/path/way/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "vỉa hè",
+        "target_vnm": "đường đi/đối tượng vật lý/thực thể vật lý/bước đi/hiện vật/đối tượng/thực thể/lối đi/đơn vị/con đường/lối đi bộ/đi bộ"
+    },
+    {
+        "source_eng": "skirt",
+        "target_eng": "clothes/garment/clothing/garment/clothing/article of clothing/vesture/wear/wearable/habiliment/consumer goods/covering/commodity/trade good/good/artifact/artefact/unit/object/physical object/physical entity/entity/",
+        "source_vnm": "váy ngắn",
+        "target_vnm": "quần áo/đối tượng vật lý/áo choàng/thực thể vật lý/hàng hóa thương mại/mặt hàng quần áo/trang phục/thực thể/hàng hóa/hiện vật/đối tượng/đơn vị/che phủ/đồ mặc/hàng tiêu dùng"
+    },
+    {
+        "source_eng": "sofa",
+        "target_eng": "furniture/seat/piece of furniture/article of furniture/furnishing/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "ghế sofa",
+        "target_vnm": "đồ nội thất/đồ trang trí/đối tượng vật lý/thực thể vật lý/thực thể/hiện vật/đối tượng/đơn vị/đồ vật trong đồ nội thất/ghế"
+    },
+    {
+        "source_eng": "stapler",
+        "target_eng": "device/machine/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "máy bấm ghim",
+        "target_vnm": "thiết bị/đối tượng vật lý/thực thể vật lý/máy móc/thực thể/hiện vật/đối tượng/đơn vị"
+    },
+    {
+        "source_eng": "sunscreen",
+        "target_eng": "cream/lotion/ointment/emollient/toiletry/toilet articles/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "kem chống nắng",
+        "target_vnm": "kem/đồ dùng vệ sinh/thực thể vật lý/thuốc mỡ/lotion/vật thể/thuốc làm mềm/thực thể/hiện vật/đơn vị/vật thể vật lý"
+    },
+    {
+        "source_eng": "sweater",
+        "target_eng": "clothes/garment/clothing/article of clothing/vesture/wear/wearable/habiliment/consumer goods/covering/commodity/trade good/good/artifact/artefact/unit/object/physical object/physical entity/entity/",
+        "source_vnm": "áo len",
+        "target_vnm": "quần áo/đối tượng vật lý/áo choàng/thực thể vật lý/hàng hóa thương mại/mặt hàng quần áo/trang phục/đồ dùng/thực thể/hàng hóa/hiện vật/đối tượng/đơn vị/che phủ/đồ mặc/hàng tiêu dùng"
+    },
+    {
+        "source_eng": "toaster",
+        "target_eng": "appliance/entity/unit/object/physical object/kitchen appliance/home appliance/household appliance/durables/durable goods/consumer durables/consumer goods/commodity/trade good/good/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "máy nướng bánh mì",
+        "target_vnm": "thiết bị gia dụng/đối tượng vật lý/hàng hóa bền/thực thể vật lý/hàng hóa thương mại/thiết bị nhà bếp/thực thể/đồ dùng bền/đối tượng/hàng hóa tiêu dùng bền/đơn vị/hàng hóa/hiện vật/thiết bị/hàng hóa tiêu dùng"
+    },
+    {
+        "source_eng": "toothbrush",
+        "target_eng": "brush/toiletry/toilet articles/implement/artifact/artefact/unit/object/physical object/physical entity/entity/mustache/moustache/facial hair/hair/body covering/covering/natural covering/cover/natural object/unit/object/physical object/physical entity/entity",
+        "source_vnm": "bàn chải đánh răng",
+        "target_vnm": "bàn chải/đối tượng vật lý/đồ dùng vệ sinh/dụng cụ/thực thể vật lý/vật tự nhiên/hiện vật/đối tượng/thực thể/ria mép/đơn vị/tóc/vật vật lý/vật che phủ cơ thể/lông mặt/vật che phủ/vật che phủ tự nhiên"
+    },
+    {
+        "source_eng": "tub",
+        "target_eng": "container/vessel/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "bồn tắm",
+        "target_vnm": "bồn chứa/đối tượng vật lý/thực thể vật lý/thực thể/hiện vật/container/đối tượng/tàu/đơn vị"
+    },
+    {
+        "source_eng": "tv",
+        "target_eng": "device/machine/receiver/receiving system/set/electronic equipment/equipment/artifact/artefact/unit/object/physical object/physical entity/entity/broadcasting/telecommunication/telecom/medium/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "tivi",
+        "target_vnm": "thiết bị/đối tượng vật lý/thực thể vật lý/máy móc/máy thu/thiết bị điện tử/phương tiện/thực thể/hiện vật/đối tượng/đơn vị/hệ thống thu/bộ/viễn thông/phát sóng"
+    },
+    {
+        "source_eng": "vase",
+        "target_eng": "jar/vessel/container/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "lọ cắm hoa",
+        "target_vnm": "bình/đối tượng vật lý/thực thể vật lý/thực thể/hiện vật/đối tượng/đơn vị/lọ/thùng chứa"
+    },
+    {
+        "source_eng": "wristband",
+        "target_eng": "band/strip/slip/artifact/artefact/unit/object/physical object/physical entity/entity/band/strip/slip/artifact/artefact/unit/object/physical object/physical entity/entity",
+        "source_vnm": "vòng đeo tay",
+        "target_vnm": "vòng/đối tượng vật lý/thực thể vật lý/thực thể/hiện vật/đối tượng/dải/trượt/đơn vị"
+    }
+]

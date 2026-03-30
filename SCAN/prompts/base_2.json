@@ -1,0 +1,4943 @@
+[
+    {
+        "id": 1,
+        "analogy": "Nếu hệ mặt trời tương ứng với nguyên tử, thì mặt trời tương ứng với ...?.",
+        "true_preds": [
+            "mặt trời"
+        ],
+        "src_word": "hạt nhân",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu hệ mặt trời tương ứng với nguyên tử, thì mặt trời tương ứng với ...?."
+    },
+    {
+        "id": 2,
+        "analogy": "Nếu hệ mặt trời tương ứng với nguyên tử, thì hành tinh tương ứng với ...?.",
+        "true_preds": [
+            "hành tinh"
+        ],
+        "src_word": "hạt electron",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu hệ mặt trời tương ứng với nguyên tử, thì hành tinh tương ứng với ...?."
+    },
+    {
+        "id": 3,
+        "analogy": "Nếu hệ mặt trời tương ứng với nguyên tử, thì khối lượng tương ứng với ...?.",
+        "true_preds": [
+            "khối lượng"
+        ],
+        "src_word": "điện tích",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu hệ mặt trời tương ứng với nguyên tử, thì khối lượng tương ứng với ...?."
+    },
+    {
+        "id": 4,
+        "analogy": "Nếu hệ mặt trời tương ứng với nguyên tử, thì trọng lực tương ứng với ...?.",
+        "true_preds": [
+            "trọng lực"
+        ],
+        "src_word": "điện từ học",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu hệ mặt trời tương ứng với nguyên tử, thì trọng lực tương ứng với ...?."
+    },
+    {
+        "id": 5,
+        "analogy": "Nếu dòng nước chảy tương ứng với truyền nhiệt, thì sự chảy tương ứng với ...?.",
+        "true_preds": [
+            "sự chảy"
+        ],
+        "src_word": "sự truyền",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu dòng nước chảy tương ứng với truyền nhiệt, thì sự chảy tương ứng với ...?."
+    },
+    {
+        "id": 6,
+        "analogy": "Nếu dòng nước chảy tương ứng với truyền nhiệt, thì áp lực tương ứng với ...?.",
+        "true_preds": [
+            "áp lực",
+            "áp suất"
+        ],
+        "src_word": "nhiệt độ",
+        "alternative_preds": "áp suất",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu dòng nước chảy tương ứng với truyền nhiệt, thì áp lực tương ứng với ...?."
+    },
+    {
+        "id": 7,
+        "analogy": "Nếu dòng nước chảy tương ứng với truyền nhiệt, thì tháp nước tương ứng với ...?.",
+        "true_preds": [
+            "tháp nước"
+        ],
+        "src_word": "lò đốt",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu dòng nước chảy tương ứng với truyền nhiệt, thì tháp nước tương ứng với ...?."
+    },
+    {
+        "id": 8,
+        "analogy": "Nếu dòng nước chảy tương ứng với truyền nhiệt, thì cái xô tương ứng với ...?.",
+        "true_preds": [
+            "cái xô"
+        ],
+        "src_word": "ấm đun nước",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu dòng nước chảy tương ứng với truyền nhiệt, thì cái xô tương ứng với ...?."
+    },
+    {
+        "id": 9,
+        "analogy": "Nếu dòng nước chảy tương ứng với truyền nhiệt, thì làm đầy tương ứng với ...?.",
+        "true_preds": [
+            "làm đầy"
+        ],
+        "src_word": "làm nóng",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu dòng nước chảy tương ứng với truyền nhiệt, thì làm đầy tương ứng với ...?."
+    },
+    {
+        "id": 10,
+        "analogy": "Nếu dòng nước chảy tương ứng với truyền nhiệt, thì làm rỗng tương ứng với ...?.",
+        "true_preds": [
+            "làm rỗng"
+        ],
+        "src_word": "làm mát",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu dòng nước chảy tương ứng với truyền nhiệt, thì làm rỗng tương ứng với ...?."
+    },
+    {
+        "id": 11,
+        "analogy": "Nếu dòng nước chảy tương ứng với truyền nhiệt, thì thủy động lực học tương ứng với ...?.",
+        "true_preds": [
+            "thủy động lực học"
+        ],
+        "src_word": "nhiệt động lực học",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu dòng nước chảy tương ứng với truyền nhiệt, thì thủy động lực học tương ứng với ...?."
+    },
+    {
+        "id": 12,
+        "analogy": "Nếu sóng tương ứng với âm thanh, thì bờ biển tương ứng với ...?.",
+        "true_preds": [
+            "bờ biển"
+        ],
+        "src_word": "bức tường",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sóng tương ứng với âm thanh, thì bờ biển tương ứng với ...?."
+    },
+    {
+        "id": 13,
+        "analogy": "Nếu sóng tương ứng với âm thanh, thì sự phản xạ tương ứng với ...?.",
+        "true_preds": [
+            "sự phản xạ"
+        ],
+        "src_word": "sự vang",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sóng tương ứng với âm thanh, thì sự phản xạ tương ứng với ...?."
+    },
+    {
+        "id": 14,
+        "analogy": "Nếu sóng tương ứng với âm thanh, thì nước tương ứng với ...?.",
+        "true_preds": [
+            "nước"
+        ],
+        "src_word": "không khí",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sóng tương ứng với âm thanh, thì nước tương ứng với ...?."
+    },
+    {
+        "id": 15,
+        "analogy": "Nếu sóng tương ứng với âm thanh, thì đê chắn sóng tương ứng với ...?.",
+        "true_preds": [
+            "đê chắn sóng",
+            "sự chắn sóng"
+        ],
+        "src_word": "sự cách âm",
+        "alternative_preds": "sự chắn sóng",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sóng tương ứng với âm thanh, thì đê chắn sóng tương ứng với ...?."
+    },
+    {
+        "id": 16,
+        "analogy": "Nếu sóng tương ứng với âm thanh, thì mạnh tương ứng với ...?.",
+        "true_preds": [
+            "mạnh",
+            "dữ dội"
+        ],
+        "src_word": "to",
+        "alternative_preds": "dữ dội",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sóng tương ứng với âm thanh, thì mạnh tương ứng với ...?."
+    },
+    {
+        "id": 17,
+        "analogy": "Nếu sóng tương ứng với âm thanh, thì điềm tĩnh tương ứng với ...?.",
+        "true_preds": [
+            "điềm tĩnh"
+        ],
+        "src_word": "im lặng",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sóng tương ứng với âm thanh, thì điềm tĩnh tương ứng với ...?."
+    },
+    {
+        "id": 18,
+        "analogy": "Nếu sóng tương ứng với âm thanh, thì sự vỗ tương ứng với ...?.",
+        "true_preds": [
+            "sự vỗ",
+            "sự đập"
+        ],
+        "src_word": "sự dao động",
+        "alternative_preds": "sự đập",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sóng tương ứng với âm thanh, thì sự vỗ tương ứng với ...?."
+    },
+    {
+        "id": 19,
+        "analogy": "Nếu sự đốt cháy tương ứng với sự hô hấp, thì ngọn lửa tương ứng với ...?.",
+        "true_preds": [
+            "ngọn lửa",
+            "lửa"
+        ],
+        "src_word": "động vật",
+        "alternative_preds": "lửa",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sự đốt cháy tương ứng với sự hô hấp, thì ngọn lửa tương ứng với ...?."
+    },
+    {
+        "id": 20,
+        "analogy": "Nếu sự đốt cháy tương ứng với sự hô hấp, thì nhiên liệu tương ứng với ...?.",
+        "true_preds": [
+            "nhiên liệu"
+        ],
+        "src_word": "đồ ăn",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sự đốt cháy tương ứng với sự hô hấp, thì nhiên liệu tương ứng với ...?."
+    },
+    {
+        "id": 21,
+        "analogy": "Nếu sự đốt cháy tương ứng với sự hô hấp, thì sự đốt tương ứng với ...?.",
+        "true_preds": [
+            "sự đốt",
+            "đốt cháy",
+            "sự đốt cháy"
+        ],
+        "src_word": "sự thở",
+        "alternative_preds": "đốt cháy,sự đốt cháy",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sự đốt cháy tương ứng với sự hô hấp, thì sự đốt tương ứng với ...?."
+    },
+    {
+        "id": 22,
+        "analogy": "Nếu sự đốt cháy tương ứng với sự hô hấp, thì nóng tương ứng với ...?.",
+        "true_preds": [
+            "nóng",
+            "hừng hực"
+        ],
+        "src_word": "đang sống",
+        "alternative_preds": "hừng hực",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sự đốt cháy tương ứng với sự hô hấp, thì nóng tương ứng với ...?."
+    },
+    {
+        "id": 23,
+        "analogy": "Nếu sự đốt cháy tương ứng với sự hô hấp, thì mãnh liệt tương ứng với ...?.",
+        "true_preds": [
+            "mãnh liệt"
+        ],
+        "src_word": "mạnh mẽ",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sự đốt cháy tương ứng với sự hô hấp, thì mãnh liệt tương ứng với ...?."
+    },
+    {
+        "id": 24,
+        "analogy": "Nếu âm thanh tương ứng với ánh sáng, thì thấp tương ứng với ...?.",
+        "true_preds": [
+            "thấp"
+        ],
+        "src_word": "màu đỏ",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu âm thanh tương ứng với ánh sáng, thì thấp tương ứng với ...?."
+    },
+    {
+        "id": 25,
+        "analogy": "Nếu âm thanh tương ứng với ánh sáng, thì cao tương ứng với ...?.",
+        "true_preds": [
+            "cao"
+        ],
+        "src_word": "màu tím",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu âm thanh tương ứng với ánh sáng, thì cao tương ứng với ...?."
+    },
+    {
+        "id": 26,
+        "analogy": "Nếu âm thanh tương ứng với ánh sáng, thì sự vang tương ứng với ...?.",
+        "true_preds": [
+            "sự vang",
+            "tiếng vang"
+        ],
+        "src_word": "sự phản xạ",
+        "alternative_preds": "tiếng vang",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu âm thanh tương ứng với ánh sáng, thì sự vang tương ứng với ...?."
+    },
+    {
+        "id": 27,
+        "analogy": "Nếu âm thanh tương ứng với ánh sáng, thì ồn ào tương ứng với ...?.",
+        "true_preds": [
+            "ồn ào"
+        ],
+        "src_word": "sáng",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu âm thanh tương ứng với ánh sáng, thì ồn ào tương ứng với ...?."
+    },
+    {
+        "id": 28,
+        "analogy": "Nếu âm thanh tương ứng với ánh sáng, thì im lặng tương ứng với ...?.",
+        "true_preds": [
+            "im lặng",
+            "yên lặng",
+            "yên tĩnh"
+        ],
+        "src_word": "mờ",
+        "alternative_preds": "yên lặng,yên tĩnh",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu âm thanh tương ứng với ánh sáng, thì im lặng tương ứng với ...?."
+    },
+    {
+        "id": 29,
+        "analogy": "Nếu âm thanh tương ứng với ánh sáng, thì còi tương ứng với ...?.",
+        "true_preds": [
+            "còi",
+            "cái còi"
+        ],
+        "src_word": "ống kính",
+        "alternative_preds": "cái còi",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu âm thanh tương ứng với ánh sáng, thì còi tương ứng với ...?."
+    },
+    {
+        "id": 30,
+        "analogy": "Nếu vật phóng đi tương ứng với hành tinh, thì đường đi tương ứng với ...?.",
+        "true_preds": [
+            "đường đi",
+            "quỹ đạo"
+        ],
+        "src_word": "quỹ đạo",
+        "alternative_preds": "quỹ đạo",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu vật phóng đi tương ứng với hành tinh, thì đường đi tương ứng với ...?."
+    },
+    {
+        "id": 31,
+        "analogy": "Nếu vật phóng đi tương ứng với hành tinh, thì trái đất tương ứng với ...?.",
+        "true_preds": [
+            "trái đất"
+        ],
+        "src_word": "mặt trời",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu vật phóng đi tương ứng với hành tinh, thì trái đất tương ứng với ...?."
+    },
+    {
+        "id": 32,
+        "analogy": "Nếu vật phóng đi tương ứng với hành tinh, thì hình parabol tương ứng với ...?.",
+        "true_preds": [
+            "hình parabol"
+        ],
+        "src_word": "hình elip",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu vật phóng đi tương ứng với hành tinh, thì hình parabol tương ứng với ...?."
+    },
+    {
+        "id": 33,
+        "analogy": "Nếu vật phóng đi tương ứng với hành tinh, thì không trung tương ứng với ...?.",
+        "true_preds": [
+            "không trung"
+        ],
+        "src_word": "không gian",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu vật phóng đi tương ứng với hành tinh, thì không trung tương ứng với ...?."
+    },
+    {
+        "id": 34,
+        "analogy": "Nếu sự chọn lọc nhân tạo tương ứng với sự chọn lọc tự nhiên, thì giống loài tương ứng với ...?.",
+        "true_preds": [
+            "giống loài",
+            "giống"
+        ],
+        "src_word": "giống loài",
+        "alternative_preds": "giống",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sự chọn lọc nhân tạo tương ứng với sự chọn lọc tự nhiên, thì giống loài tương ứng với ...?."
+    },
+    {
+        "id": 35,
+        "analogy": "Nếu sự chọn lọc nhân tạo tương ứng với sự chọn lọc tự nhiên, thì lựa chọn tương ứng với ...?.",
+        "true_preds": [
+            "lựa chọn",
+            "lựa chọn nhân tạo",
+            "chọn lựa",
+            "sự chọn lựa"
+        ],
+        "src_word": "cạnh tranh trong tự nhiên",
+        "alternative_preds": "lựa chọn nhân tạo,chọn lựa,sự chọn lựa",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sự chọn lọc nhân tạo tương ứng với sự chọn lọc tự nhiên, thì lựa chọn tương ứng với ...?."
+    },
+    {
+        "id": 36,
+        "analogy": "Nếu sự chọn lọc nhân tạo tương ứng với sự chọn lọc tự nhiên, thì sự phù hợp tương ứng với ...?.",
+        "true_preds": [
+            "sự phù hợp"
+        ],
+        "src_word": "sự thích nghi",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sự chọn lọc nhân tạo tương ứng với sự chọn lọc tự nhiên, thì sự phù hợp tương ứng với ...?."
+    },
+    {
+        "id": 37,
+        "analogy": "Nếu sự chọn lọc nhân tạo tương ứng với sự chọn lọc tự nhiên, thì nhân tạo tương ứng với ...?.",
+        "true_preds": [
+            "nhân tạo"
+        ],
+        "src_word": "tự nhiên",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sự chọn lọc nhân tạo tương ứng với sự chọn lọc tự nhiên, thì nhân tạo tương ứng với ...?."
+    },
+    {
+        "id": 38,
+        "analogy": "Nếu sự chọn lọc nhân tạo tương ứng với sự chọn lọc tự nhiên, thì sự phổ biến tương ứng với ...?.",
+        "true_preds": [
+            "sự phổ biến"
+        ],
+        "src_word": "sự thích hợp",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sự chọn lọc nhân tạo tương ứng với sự chọn lọc tự nhiên, thì sự phổ biến tương ứng với ...?."
+    },
+    {
+        "id": 39,
+        "analogy": "Nếu sự chọn lọc nhân tạo tương ứng với sự chọn lọc tự nhiên, thì gây giống tương ứng với ...?.",
+        "true_preds": [
+            "gây giống",
+            "sự gây giống"
+        ],
+        "src_word": "giao phối",
+        "alternative_preds": "sự gây giống",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sự chọn lọc nhân tạo tương ứng với sự chọn lọc tự nhiên, thì gây giống tương ứng với ...?."
+    },
+    {
+        "id": 40,
+        "analogy": "Nếu sự chọn lọc nhân tạo tương ứng với sự chọn lọc tự nhiên, thì đã thuần hóa tương ứng với ...?.",
+        "true_preds": [
+            "đã thuần hóa",
+            "thuần hoá"
+        ],
+        "src_word": "hoang dã",
+        "alternative_preds": "thuần hoá",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu sự chọn lọc nhân tạo tương ứng với sự chọn lọc tự nhiên, thì đã thuần hóa tương ứng với ...?."
+    },
+    {
+        "id": 41,
+        "analogy": "Nếu quả bóng bi-a tương ứng với phân tử khí, thì quả bóng tương ứng với ...?.",
+        "true_preds": [
+            "quả bóng"
+        ],
+        "src_word": "phân tử",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu quả bóng bi-a tương ứng với phân tử khí, thì quả bóng tương ứng với ...?."
+    },
+    {
+        "id": 42,
+        "analogy": "Nếu quả bóng bi-a tương ứng với phân tử khí, thì bi-a tương ứng với ...?.",
+        "true_preds": [
+            "bi-a"
+        ],
+        "src_word": "khí",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu quả bóng bi-a tương ứng với phân tử khí, thì bi-a tương ứng với ...?."
+    },
+    {
+        "id": 43,
+        "analogy": "Nếu quả bóng bi-a tương ứng với phân tử khí, thì tốc độ tương ứng với ...?.",
+        "true_preds": [
+            "tốc độ"
+        ],
+        "src_word": "nhiệt độ",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu quả bóng bi-a tương ứng với phân tử khí, thì tốc độ tương ứng với ...?."
+    },
+    {
+        "id": 44,
+        "analogy": "Nếu quả bóng bi-a tương ứng với phân tử khí, thì bàn tương ứng với ...?.",
+        "true_preds": [
+            "bàn",
+            "cái bàn"
+        ],
+        "src_word": "bình chứa",
+        "alternative_preds": "cái bàn",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu quả bóng bi-a tương ứng với phân tử khí, thì bàn tương ứng với ...?."
+    },
+    {
+        "id": 45,
+        "analogy": "Nếu quả bóng bi-a tương ứng với phân tử khí, thì sự nảy tương ứng với ...?.",
+        "true_preds": [
+            "sự nảy",
+            "nảy",
+            "sự nảy lên"
+        ],
+        "src_word": "sự ép",
+        "alternative_preds": "nảy,sự nảy lên",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu quả bóng bi-a tương ứng với phân tử khí, thì sự nảy tương ứng với ...?."
+    },
+    {
+        "id": 46,
+        "analogy": "Nếu quả bóng bi-a tương ứng với phân tử khí, thì chậm tương ứng với ...?.",
+        "true_preds": [
+            "chậm"
+        ],
+        "src_word": "lạnh",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu quả bóng bi-a tương ứng với phân tử khí, thì chậm tương ứng với ...?."
+    },
+    {
+        "id": 47,
+        "analogy": "Nếu quả bóng bi-a tương ứng với phân tử khí, thì nhanh tương ứng với ...?.",
+        "true_preds": [
+            "nhanh"
+        ],
+        "src_word": "nóng",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu quả bóng bi-a tương ứng với phân tử khí, thì nhanh tương ứng với ...?."
+    },
+    {
+        "id": 48,
+        "analogy": "Nếu máy tính tương ứng với tâm trí, thì xử lý tương ứng với ...?.",
+        "true_preds": [
+            "xử lý"
+        ],
+        "src_word": "suy nghĩ",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy tính tương ứng với tâm trí, thì xử lý tương ứng với ...?."
+    },
+    {
+        "id": 49,
+        "analogy": "Nếu máy tính tương ứng với tâm trí, thì sự xoá tương ứng với ...?.",
+        "true_preds": [
+            "sự xoá"
+        ],
+        "src_word": "sự quên",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy tính tương ứng với tâm trí, thì sự xoá tương ứng với ...?."
+    },
+    {
+        "id": 50,
+        "analogy": "Nếu máy tính tương ứng với tâm trí, thì viết tương ứng với ...?.",
+        "true_preds": [
+            "viết"
+        ],
+        "src_word": "ghi nhớ",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy tính tương ứng với tâm trí, thì viết tương ứng với ...?."
+    },
+    {
+        "id": 51,
+        "analogy": "Nếu máy tính tương ứng với tâm trí, thì đọc tương ứng với ...?.",
+        "true_preds": [
+            "đọc"
+        ],
+        "src_word": "nhớ",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy tính tương ứng với tâm trí, thì đọc tương ứng với ...?."
+    },
+    {
+        "id": 52,
+        "analogy": "Nếu máy tính tương ứng với tâm trí, thì bộ nhớ tương ứng với ...?.",
+        "true_preds": [
+            "bộ nhớ",
+            "dữ liệu"
+        ],
+        "src_word": "ký ức",
+        "alternative_preds": "dữ liệu",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy tính tương ứng với tâm trí, thì bộ nhớ tương ứng với ...?."
+    },
+    {
+        "id": 53,
+        "analogy": "Nếu máy tính tương ứng với tâm trí, thì đầu ra tương ứng với ...?.",
+        "true_preds": [
+            "đầu ra"
+        ],
+        "src_word": "cơ bắp",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy tính tương ứng với tâm trí, thì đầu ra tương ứng với ...?."
+    },
+    {
+        "id": 54,
+        "analogy": "Nếu máy tính tương ứng với tâm trí, thì đầu vào tương ứng với ...?.",
+        "true_preds": [
+            "đầu vào"
+        ],
+        "src_word": "giác quan",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy tính tương ứng với tâm trí, thì đầu vào tương ứng với ...?."
+    },
+    {
+        "id": 55,
+        "analogy": "Nếu máy tính tương ứng với tâm trí, thì lỗi tương ứng với ...?.",
+        "true_preds": [
+            "lỗi"
+        ],
+        "src_word": "sai lầm",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy tính tương ứng với tâm trí, thì lỗi tương ứng với ...?."
+    },
+    {
+        "id": 56,
+        "analogy": "Nếu máy đánh bạc tương ứng với sự đột biến vi khuẩn, thì máy đánh bạc tương ứng với ...?.",
+        "true_preds": [
+            "máy đánh bạc"
+        ],
+        "src_word": "vi khuẩn",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy đánh bạc tương ứng với sự đột biến vi khuẩn, thì máy đánh bạc tương ứng với ...?."
+    },
+    {
+        "id": 57,
+        "analogy": "Nếu máy đánh bạc tương ứng với sự đột biến vi khuẩn, thì cuộn tương ứng với ...?.",
+        "true_preds": [
+            "cuộn",
+            "guồng",
+            "ống"
+        ],
+        "src_word": "gen",
+        "alternative_preds": "guồng,ống",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy đánh bạc tương ứng với sự đột biến vi khuẩn, thì cuộn tương ứng với ...?."
+    },
+    {
+        "id": 58,
+        "analogy": "Nếu máy đánh bạc tương ứng với sự đột biến vi khuẩn, thì sự quay tương ứng với ...?.",
+        "true_preds": [
+            "sự quay"
+        ],
+        "src_word": "sự đột biến",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy đánh bạc tương ứng với sự đột biến vi khuẩn, thì sự quay tương ứng với ...?."
+    },
+    {
+        "id": 59,
+        "analogy": "Nếu máy đánh bạc tương ứng với sự đột biến vi khuẩn, thì chiến thắng tương ứng với ...?.",
+        "true_preds": [
+            "chiến thắng"
+        ],
+        "src_word": "sinh sản",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy đánh bạc tương ứng với sự đột biến vi khuẩn, thì chiến thắng tương ứng với ...?."
+    },
+    {
+        "id": 60,
+        "analogy": "Nếu máy đánh bạc tương ứng với sự đột biến vi khuẩn, thì thua tương ứng với ...?.",
+        "true_preds": [
+            "thua",
+            "sự thua",
+            "thua cuộc",
+            "sự thua cuộc"
+        ],
+        "src_word": "chết",
+        "alternative_preds": "sự thua,thua cuộc,sự thua cuộc",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy đánh bạc tương ứng với sự đột biến vi khuẩn, thì thua tương ứng với ...?."
+    },
+    {
+        "id": 61,
+        "analogy": "Nếu chiến tranh tương ứng với lý lẽ, thì lính tương ứng với ...?.",
+        "true_preds": [
+            "lính"
+        ],
+        "src_word": "người tranh luận",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với lý lẽ, thì lính tương ứng với ...?."
+    },
+    {
+        "id": 62,
+        "analogy": "Nếu chiến tranh tương ứng với lý lẽ, thì sự hủy hoại tương ứng với ...?.",
+        "true_preds": [
+            "sự hủy hoại",
+            "sự phá huỷ"
+        ],
+        "src_word": "sự bác bỏ",
+        "alternative_preds": "sự phá huỷ",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với lý lẽ, thì sự hủy hoại tương ứng với ...?."
+    },
+    {
+        "id": 63,
+        "analogy": "Nếu chiến tranh tương ứng với lý lẽ, thì sự chiến đấu tương ứng với ...?.",
+        "true_preds": [
+            "sự chiến đấu",
+            "sự đấu tranh"
+        ],
+        "src_word": "sự lập luận",
+        "alternative_preds": "sự đấu tranh",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với lý lẽ, thì sự chiến đấu tương ứng với ...?."
+    },
+    {
+        "id": 64,
+        "analogy": "Nếu chiến tranh tương ứng với lý lẽ, thì thất bại tương ứng với ...?.",
+        "true_preds": [
+            "thất bại",
+            "sự thất bại"
+        ],
+        "src_word": "sự chấp nhận",
+        "alternative_preds": "sự thất bại",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với lý lẽ, thì thất bại tương ứng với ...?."
+    },
+    {
+        "id": 65,
+        "analogy": "Nếu chiến tranh tương ứng với lý lẽ, thì tấn công tương ứng với ...?.",
+        "true_preds": [
+            "tấn công",
+            "sự tấn công"
+        ],
+        "src_word": "sự chỉ trích",
+        "alternative_preds": "sự tấn công",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với lý lẽ, thì tấn công tương ứng với ...?."
+    },
+    {
+        "id": 66,
+        "analogy": "Nếu chiến tranh tương ứng với lý lẽ, thì vũ khí tương ứng với ...?.",
+        "true_preds": [
+            "vũ khí"
+        ],
+        "src_word": "lý luận",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với lý lẽ, thì vũ khí tương ứng với ...?."
+    },
+    {
+        "id": 67,
+        "analogy": "Nếu việc mua một mặt hàng tương ứng với việc chấp nhận một niềm tin, thì người mua tương ứng với ...?.",
+        "true_preds": [
+            "người mua"
+        ],
+        "src_word": "người tin tưởng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu việc mua một mặt hàng tương ứng với việc chấp nhận một niềm tin, thì người mua tương ứng với ...?."
+    },
+    {
+        "id": 68,
+        "analogy": "Nếu việc mua một mặt hàng tương ứng với việc chấp nhận một niềm tin, thì hàng hóa tương ứng với ...?.",
+        "true_preds": [
+            "hàng hóa"
+        ],
+        "src_word": "niềm tin",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu việc mua một mặt hàng tương ứng với việc chấp nhận một niềm tin, thì hàng hóa tương ứng với ...?."
+    },
+    {
+        "id": 69,
+        "analogy": "Nếu việc mua một mặt hàng tương ứng với việc chấp nhận một niềm tin, thì mua tương ứng với ...?.",
+        "true_preds": [
+            "mua"
+        ],
+        "src_word": "chấp nhận",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu việc mua một mặt hàng tương ứng với việc chấp nhận một niềm tin, thì mua tương ứng với ...?."
+    },
+    {
+        "id": 70,
+        "analogy": "Nếu việc mua một mặt hàng tương ứng với việc chấp nhận một niềm tin, thì sự bán tương ứng với ...?.",
+        "true_preds": [
+            "sự bán"
+        ],
+        "src_word": "sự tán thành",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu việc mua một mặt hàng tương ứng với việc chấp nhận một niềm tin, thì sự bán tương ứng với ...?."
+    },
+    {
+        "id": 71,
+        "analogy": "Nếu việc mua một mặt hàng tương ứng với việc chấp nhận một niềm tin, thì sự trả tương ứng với ...?.",
+        "true_preds": [
+            "sự trả",
+            "sự trả lại"
+        ],
+        "src_word": "sự từ chối",
+        "alternative_preds": "sự trả lại",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu việc mua một mặt hàng tương ứng với việc chấp nhận một niềm tin, thì sự trả tương ứng với ...?."
+    },
+    {
+        "id": 72,
+        "analogy": "Nếu việc mua một mặt hàng tương ứng với việc chấp nhận một niềm tin, thì có giá tương ứng với ...?.",
+        "true_preds": [
+            "có giá",
+            "đáng giá",
+            "có giá trị"
+        ],
+        "src_word": "đúng đắn",
+        "alternative_preds": "đáng giá,có giá trị",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu việc mua một mặt hàng tương ứng với việc chấp nhận một niềm tin, thì có giá tương ứng với ...?."
+    },
+    {
+        "id": 73,
+        "analogy": "Nếu việc mua một mặt hàng tương ứng với việc chấp nhận một niềm tin, thì vô giá trị tương ứng với ...?.",
+        "true_preds": [
+            "vô giá trị",
+            "không có giá trị"
+        ],
+        "src_word": "sai",
+        "alternative_preds": "không có giá trị",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu việc mua một mặt hàng tương ứng với việc chấp nhận một niềm tin, thì vô giá trị tương ứng với ...?."
+    },
+    {
+        "id": 74,
+        "analogy": "Nếu nền móng cho một tòa nhà tương ứng với lý do cho một lý thuyết, thì nền móng tương ứng với ...?.",
+        "true_preds": [
+            "nền móng",
+            "nền tảng",
+            "bệ đỡ",
+            "móng"
+        ],
+        "src_word": "lý do",
+        "alternative_preds": "nền tảng,bệ đỡ,móng",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nền móng cho một tòa nhà tương ứng với lý do cho một lý thuyết, thì nền móng tương ứng với ...?."
+    },
+    {
+        "id": 75,
+        "analogy": "Nếu nền móng cho một tòa nhà tương ứng với lý do cho một lý thuyết, thì các tòa nhà tương ứng với ...?.",
+        "true_preds": [
+            "các tòa nhà"
+        ],
+        "src_word": "các lý thuyết",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nền móng cho một tòa nhà tương ứng với lý do cho một lý thuyết, thì các tòa nhà tương ứng với ...?."
+    },
+    {
+        "id": 76,
+        "analogy": "Nếu nền móng cho một tòa nhà tương ứng với lý do cho một lý thuyết, thì hỗ trợ tương ứng với ...?.",
+        "true_preds": [
+            "hỗ trợ"
+        ],
+        "src_word": "xác nhận",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nền móng cho một tòa nhà tương ứng với lý do cho một lý thuyết, thì hỗ trợ tương ứng với ...?."
+    },
+    {
+        "id": 77,
+        "analogy": "Nếu nền móng cho một tòa nhà tương ứng với lý do cho một lý thuyết, thì vững chắc tương ứng với ...?.",
+        "true_preds": [
+            "vững chắc",
+            "vững chãi"
+        ],
+        "src_word": "hợp lý",
+        "alternative_preds": "vững chãi",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nền móng cho một tòa nhà tương ứng với lý do cho một lý thuyết, thì vững chắc tương ứng với ...?."
+    },
+    {
+        "id": 78,
+        "analogy": "Nếu nền móng cho một tòa nhà tương ứng với lý do cho một lý thuyết, thì yếu tương ứng với ...?.",
+        "true_preds": [
+            "yếu"
+        ],
+        "src_word": "không đáng tin",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nền móng cho một tòa nhà tương ứng với lý do cho một lý thuyết, thì yếu tương ứng với ...?."
+    },
+    {
+        "id": 79,
+        "analogy": "Nếu nền móng cho một tòa nhà tương ứng với lý do cho một lý thuyết, thì nứt tương ứng với ...?.",
+        "true_preds": [
+            "nứt",
+            "vết nứt"
+        ],
+        "src_word": "khuyết điểm",
+        "alternative_preds": "vết nứt",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nền móng cho một tòa nhà tương ứng với lý do cho một lý thuyết, thì nứt tương ứng với ...?."
+    },
+    {
+        "id": 80,
+        "analogy": "Nếu những trở ngại trong việc đi lại tương ứng với những khó khăn, thì những cản trở tương ứng với ...?.",
+        "true_preds": [
+            "những cản trở",
+            "cản trở"
+        ],
+        "src_word": "những khó khăn",
+        "alternative_preds": "cản trở",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu những trở ngại trong việc đi lại tương ứng với những khó khăn, thì những cản trở tương ứng với ...?."
+    },
+    {
+        "id": 81,
+        "analogy": "Nếu những trở ngại trong việc đi lại tương ứng với những khó khăn, thì điểm đến tương ứng với ...?.",
+        "true_preds": [
+            "điểm đến"
+        ],
+        "src_word": "mục tiêu",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu những trở ngại trong việc đi lại tương ứng với những khó khăn, thì điểm đến tương ứng với ...?."
+    },
+    {
+        "id": 82,
+        "analogy": "Nếu những trở ngại trong việc đi lại tương ứng với những khó khăn, thì tuyến đường tương ứng với ...?.",
+        "true_preds": [
+            "tuyến đường",
+            "lối",
+            "lối đi"
+        ],
+        "src_word": "kế hoạch",
+        "alternative_preds": "lối,lối đi",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu những trở ngại trong việc đi lại tương ứng với những khó khăn, thì tuyến đường tương ứng với ...?."
+    },
+    {
+        "id": 83,
+        "analogy": "Nếu những trở ngại trong việc đi lại tương ứng với những khó khăn, thì người du lịch tương ứng với ...?.",
+        "true_preds": [
+            "người du lịch"
+        ],
+        "src_word": "con người",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu những trở ngại trong việc đi lại tương ứng với những khó khăn, thì người du lịch tương ứng với ...?."
+    },
+    {
+        "id": 84,
+        "analogy": "Nếu những trở ngại trong việc đi lại tương ứng với những khó khăn, thì du lịch tương ứng với ...?.",
+        "true_preds": [
+            "du lịch"
+        ],
+        "src_word": "giải quyết vấn đề",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu những trở ngại trong việc đi lại tương ứng với những khó khăn, thì du lịch tương ứng với ...?."
+    },
+    {
+        "id": 85,
+        "analogy": "Nếu những trở ngại trong việc đi lại tương ứng với những khó khăn, thì bạn đồng hành tương ứng với ...?.",
+        "true_preds": [
+            "bạn đồng hành",
+            "người đồng hành"
+        ],
+        "src_word": "cộng sự",
+        "alternative_preds": "người đồng hành",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu những trở ngại trong việc đi lại tương ứng với những khó khăn, thì bạn đồng hành tương ứng với ...?."
+    },
+    {
+        "id": 86,
+        "analogy": "Nếu những trở ngại trong việc đi lại tương ứng với những khó khăn, thì việc đến đích tương ứng với ...?.",
+        "true_preds": [
+            "việc đến đích",
+            "việc tới đích",
+            "việc về đích",
+            "việc tới nơi"
+        ],
+        "src_word": "việc vượt qua khó khăn",
+        "alternative_preds": "việc tới đích,việc về đích,việc tới nơi",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu những trở ngại trong việc đi lại tương ứng với những khó khăn, thì việc đến đích tương ứng với ...?."
+    },
+    {
+        "id": 87,
+        "analogy": "Nếu tiền bạc tương ứng với thời gian, thì phân bổ tương ứng với ...?.",
+        "true_preds": [
+            "phân bổ"
+        ],
+        "src_word": "đầu tư",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với thời gian, thì phân bổ tương ứng với ...?."
+    },
+    {
+        "id": 88,
+        "analogy": "Nếu tiền bạc tương ứng với thời gian, thì ngân sách tương ứng với ...?.",
+        "true_preds": [
+            "ngân sách"
+        ],
+        "src_word": "kế hoạch",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với thời gian, thì ngân sách tương ứng với ...?."
+    },
+    {
+        "id": 89,
+        "analogy": "Nếu tiền bạc tương ứng với thời gian, thì hiệu quả tương ứng với ...?.",
+        "true_preds": [
+            "hiệu quả"
+        ],
+        "src_word": "có hiệu quả",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với thời gian, thì hiệu quả tương ứng với ...?."
+    },
+    {
+        "id": 90,
+        "analogy": "Nếu tiền bạc tương ứng với thời gian, thì rẻ tương ứng với ...?.",
+        "true_preds": [
+            "rẻ"
+        ],
+        "src_word": "nhanh",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với thời gian, thì rẻ tương ứng với ...?."
+    },
+    {
+        "id": 91,
+        "analogy": "Nếu tiền bạc tương ứng với thời gian, thì đắt tương ứng với ...?.",
+        "true_preds": [
+            "đắt"
+        ],
+        "src_word": "chậm",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với thời gian, thì đắt tương ứng với ...?."
+    },
+    {
+        "id": 92,
+        "analogy": "Nếu hạt giống tương ứng với ý tưởng, thì sự trồng tương ứng với ...?.",
+        "true_preds": [
+            "sự trồng",
+            "sự gieo trồng",
+            "sự gieo hạt"
+        ],
+        "src_word": "sự khơi gợi cảm hứng",
+        "alternative_preds": "sự gieo trồng,sự gieo hạt",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hạt giống tương ứng với ý tưởng, thì sự trồng tương ứng với ...?."
+    },
+    {
+        "id": 93,
+        "analogy": "Nếu hạt giống tương ứng với ý tưởng, thì có kết quả tương ứng với ...?.",
+        "true_preds": [
+            "có kết quả"
+        ],
+        "src_word": "có năng suất",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hạt giống tương ứng với ý tưởng, thì có kết quả tương ứng với ...?."
+    },
+    {
+        "id": 94,
+        "analogy": "Nếu hạt giống tương ứng với ý tưởng, thì hoa quả tương ứng với ...?.",
+        "true_preds": [
+            "hoa quả",
+            "quả"
+        ],
+        "src_word": "sản phẩm",
+        "alternative_preds": "quả",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hạt giống tương ứng với ý tưởng, thì hoa quả tương ứng với ...?."
+    },
+    {
+        "id": 95,
+        "analogy": "Nếu hạt giống tương ứng với ý tưởng, thì phát triển tương ứng với ...?.",
+        "true_preds": [
+            "phát triển",
+            "lớn lên",
+            "trồng"
+        ],
+        "src_word": "phát triển",
+        "alternative_preds": "lớn lên,trồng",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hạt giống tương ứng với ý tưởng, thì phát triển tương ứng với ...?."
+    },
+    {
+        "id": 96,
+        "analogy": "Nếu hạt giống tương ứng với ý tưởng, thì héo úa tương ứng với ...?.",
+        "true_preds": [
+            "héo úa"
+        ],
+        "src_word": "thất bại",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hạt giống tương ứng với ý tưởng, thì héo úa tương ứng với ...?."
+    },
+    {
+        "id": 97,
+        "analogy": "Nếu hạt giống tương ứng với ý tưởng, thì nở hoa tương ứng với ...?.",
+        "true_preds": [
+            "nở hoa",
+            "nở"
+        ],
+        "src_word": "thành công",
+        "alternative_preds": "nở",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hạt giống tương ứng với ý tưởng, thì nở hoa tương ứng với ...?."
+    },
+    {
+        "id": 98,
+        "analogy": "Nếu máy móc tương ứng với tâm trí, thì đang làm việc tương ứng với ...?.",
+        "true_preds": [
+            "đang làm việc"
+        ],
+        "src_word": "suy nghĩ",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu máy móc tương ứng với tâm trí, thì đang làm việc tương ứng với ...?."
+    },
+    {
+        "id": 99,
+        "analogy": "Nếu máy móc tương ứng với tâm trí, thì đã bật tương ứng với ...?.",
+        "true_preds": [
+            "đã bật",
+            "bật",
+            "đang chaỵ"
+        ],
+        "src_word": "tỉnh táo",
+        "alternative_preds": "bật,đang chaỵ",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu máy móc tương ứng với tâm trí, thì đã bật tương ứng với ...?."
+    },
+    {
+        "id": 100,
+        "analogy": "Nếu máy móc tương ứng với tâm trí, thì đã tắt tương ứng với ...?.",
+        "true_preds": [
+            "đã tắt",
+            "tắt"
+        ],
+        "src_word": "buồn ngủ",
+        "alternative_preds": "tắt",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu máy móc tương ứng với tâm trí, thì đã tắt tương ứng với ...?."
+    },
+    {
+        "id": 101,
+        "analogy": "Nếu máy móc tương ứng với tâm trí, thì hỏng tương ứng với ...?.",
+        "true_preds": [
+            "hỏng",
+            "hỏng hóc"
+        ],
+        "src_word": "bối rối",
+        "alternative_preds": "hỏng hóc",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu máy móc tương ứng với tâm trí, thì hỏng tương ứng với ...?."
+    },
+    {
+        "id": 102,
+        "analogy": "Nếu máy móc tương ứng với tâm trí, thì năng lượng tương ứng với ...?.",
+        "true_preds": [
+            "năng lượng"
+        ],
+        "src_word": "trí thông minh",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu máy móc tương ứng với tâm trí, thì năng lượng tương ứng với ...?."
+    },
+    {
+        "id": 103,
+        "analogy": "Nếu máy móc tương ứng với tâm trí, thì sửa chữa tương ứng với ...?.",
+        "true_preds": [
+            "sửa chữa",
+            "sửa"
+        ],
+        "src_word": "tâm lý trị liệu",
+        "alternative_preds": "sửa",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu máy móc tương ứng với tâm trí, thì sửa chữa tương ứng với ...?."
+    },
+    {
+        "id": 104,
+        "analogy": "Nếu một vật tương ứng với ý tưởng, thì cầm tương ứng với ...?.",
+        "true_preds": [
+            "cầm",
+            "cầm nắm",
+            "nắm"
+        ],
+        "src_word": "hiểu",
+        "alternative_preds": "cầm nắm,nắm",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu một vật tương ứng với ý tưởng, thì cầm tương ứng với ...?."
+    },
+    {
+        "id": 105,
+        "analogy": "Nếu một vật tương ứng với ý tưởng, thì cân tương ứng với ...?.",
+        "true_preds": [
+            "cân"
+        ],
+        "src_word": "cân nhắc",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu một vật tương ứng với ý tưởng, thì cân tương ứng với ...?."
+    },
+    {
+        "id": 106,
+        "analogy": "Nếu một vật tương ứng với ý tưởng, thì nặng tương ứng với ...?.",
+        "true_preds": [
+            "nặng"
+        ],
+        "src_word": "quan trọng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu một vật tương ứng với ý tưởng, thì nặng tương ứng với ...?."
+    },
+    {
+        "id": 107,
+        "analogy": "Nếu một vật tương ứng với ý tưởng, thì nhẹ tương ứng với ...?.",
+        "true_preds": [
+            "nhẹ"
+        ],
+        "src_word": "tầm thường",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu một vật tương ứng với ý tưởng, thì nhẹ tương ứng với ...?."
+    },
+    {
+        "id": 108,
+        "analogy": "Nếu sự dõi theo tương ứng với sự hiểu biết, thì theo tương ứng với ...?.",
+        "true_preds": [
+            "theo"
+        ],
+        "src_word": "hiểu",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự dõi theo tương ứng với sự hiểu biết, thì theo tương ứng với ...?."
+    },
+    {
+        "id": 109,
+        "analogy": "Nếu sự dõi theo tương ứng với sự hiểu biết, thì người lãnh đạo tương ứng với ...?.",
+        "true_preds": [
+            "người lãnh đạo"
+        ],
+        "src_word": "người nói",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự dõi theo tương ứng với sự hiểu biết, thì người lãnh đạo tương ứng với ...?."
+    },
+    {
+        "id": 110,
+        "analogy": "Nếu sự dõi theo tương ứng với sự hiểu biết, thì con đường tương ứng với ...?.",
+        "true_preds": [
+            "con đường"
+        ],
+        "src_word": "lập luận",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự dõi theo tương ứng với sự hiểu biết, thì con đường tương ứng với ...?."
+    },
+    {
+        "id": 111,
+        "analogy": "Nếu sự dõi theo tương ứng với sự hiểu biết, thì người theo dõi tương ứng với ...?.",
+        "true_preds": [
+            "người theo dõi"
+        ],
+        "src_word": "người nghe",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự dõi theo tương ứng với sự hiểu biết, thì người theo dõi tương ứng với ...?."
+    },
+    {
+        "id": 112,
+        "analogy": "Nếu sự dõi theo tương ứng với sự hiểu biết, thì mất tương ứng với ...?.",
+        "true_preds": [
+            "mất",
+            "lạc"
+        ],
+        "src_word": "bị hiểu lầm",
+        "alternative_preds": "lạc",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự dõi theo tương ứng với sự hiểu biết, thì mất tương ứng với ...?."
+    },
+    {
+        "id": 113,
+        "analogy": "Nếu sự dõi theo tương ứng với sự hiểu biết, thì lang thang tương ứng với ...?.",
+        "true_preds": [
+            "lang thang"
+        ],
+        "src_word": "lạc đề",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự dõi theo tương ứng với sự hiểu biết, thì lang thang tương ứng với ...?."
+    },
+    {
+        "id": 114,
+        "analogy": "Nếu sự dõi theo tương ứng với sự hiểu biết, thì xoắn tương ứng với ...?.",
+        "true_preds": [
+            "xoắn"
+        ],
+        "src_word": "phức tap",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự dõi theo tương ứng với sự hiểu biết, thì xoắn tương ứng với ...?."
+    },
+    {
+        "id": 115,
+        "analogy": "Nếu sự dõi theo tương ứng với sự hiểu biết, thì thẳng tương ứng với ...?.",
+        "true_preds": [
+            "thẳng"
+        ],
+        "src_word": "đơn giản",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự dõi theo tương ứng với sự hiểu biết, thì thẳng tương ứng với ...?."
+    },
+    {
+        "id": 116,
+        "analogy": "Nếu sự nhìn thấy tương ứng với sự hiểu biết, thì ánh sáng tương ứng với ...?.",
+        "true_preds": [
+            "ánh sáng"
+        ],
+        "src_word": "kiến thức",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự nhìn thấy tương ứng với sự hiểu biết, thì ánh sáng tương ứng với ...?."
+    },
+    {
+        "id": 117,
+        "analogy": "Nếu sự nhìn thấy tương ứng với sự hiểu biết, thì chiếu sáng tương ứng với ...?.",
+        "true_preds": [
+            "chiếu sáng"
+        ],
+        "src_word": "giải thích",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự nhìn thấy tương ứng với sự hiểu biết, thì chiếu sáng tương ứng với ...?."
+    },
+    {
+        "id": 118,
+        "analogy": "Nếu sự nhìn thấy tương ứng với sự hiểu biết, thì bóng tối tương ứng với ...?.",
+        "true_preds": [
+            "bóng tối"
+        ],
+        "src_word": "lú lẫn",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự nhìn thấy tương ứng với sự hiểu biết, thì bóng tối tương ứng với ...?."
+    },
+    {
+        "id": 119,
+        "analogy": "Nếu sự nhìn thấy tương ứng với sự hiểu biết, thì sự nhìn tương ứng với ...?.",
+        "true_preds": [
+            "sự nhìn",
+            "sự ngắm",
+            "sự ngắm nhìn",
+            "sự nhìn ngắm",
+            "sự xem"
+        ],
+        "src_word": "sự diễn giải",
+        "alternative_preds": "sự ngắm,sự ngắm nhìn,sự nhìn ngắm,sự xem",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự nhìn thấy tương ứng với sự hiểu biết, thì sự nhìn tương ứng với ...?."
+    },
+    {
+        "id": 120,
+        "analogy": "Nếu sự nhìn thấy tương ứng với sự hiểu biết, thì ẩn giấu tương ứng với ...?.",
+        "true_preds": [
+            "ẩn giấu"
+        ],
+        "src_word": "bí mật",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự nhìn thấy tương ứng với sự hiểu biết, thì ẩn giấu tương ứng với ...?."
+    },
+    {
+        "id": 121,
+        "analogy": "Nếu nhà hát tương ứng với cuộc sống, thì sân khấu tương ứng với ...?.",
+        "true_preds": [
+            "sân khấu"
+        ],
+        "src_word": "thế giới",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nhà hát tương ứng với cuộc sống, thì sân khấu tương ứng với ...?."
+    },
+    {
+        "id": 122,
+        "analogy": "Nếu nhà hát tương ứng với cuộc sống, thì diễn viên tương ứng với ...?.",
+        "true_preds": [
+            "diễn viên"
+        ],
+        "src_word": "con người",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nhà hát tương ứng với cuộc sống, thì diễn viên tương ứng với ...?."
+    },
+    {
+        "id": 123,
+        "analogy": "Nếu nhà hát tương ứng với cuộc sống, thì diễn viên tương ứng với ...?.",
+        "true_preds": [
+            "diễn viên"
+        ],
+        "src_word": "một người",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nhà hát tương ứng với cuộc sống, thì diễn viên tương ứng với ...?."
+    },
+    {
+        "id": 124,
+        "analogy": "Nếu nhà hát tương ứng với cuộc sống, thì kịch bản tương ứng với ...?.",
+        "true_preds": [
+            "kịch bản"
+        ],
+        "src_word": "lịch sử",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nhà hát tương ứng với cuộc sống, thì kịch bản tương ứng với ...?."
+    },
+    {
+        "id": 125,
+        "analogy": "Nếu nhà hát tương ứng với cuộc sống, thì hành động tương ứng với ...?.",
+        "true_preds": [
+            "hành động"
+        ],
+        "src_word": "sự kiện",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nhà hát tương ứng với cuộc sống, thì hành động tương ứng với ...?."
+    },
+    {
+        "id": 126,
+        "analogy": "Nếu nhà hát tương ứng với cuộc sống, thì hành động tương ứng với ...?.",
+        "true_preds": [
+            "hành động"
+        ],
+        "src_word": "tuổi",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nhà hát tương ứng với cuộc sống, thì hành động tương ứng với ...?."
+    },
+    {
+        "id": 127,
+        "analogy": "Nếu nhà hát tương ứng với cuộc sống, thì vai trò tương ứng với ...?.",
+        "true_preds": [
+            "vai trò",
+            "kịch bản",
+            "vai diễn"
+        ],
+        "src_word": "số mệnh",
+        "alternative_preds": "kịch bản,vai diễn",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nhà hát tương ứng với cuộc sống, thì vai trò tương ứng với ...?."
+    },
+    {
+        "id": 128,
+        "analogy": "Nếu nhà hát tương ứng với cuộc sống, thì trang trí tương ứng với ...?.",
+        "true_preds": [
+            "trang trí",
+            "vật trang trí"
+        ],
+        "src_word": "môi trường xung quanh",
+        "alternative_preds": "vật trang trí",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nhà hát tương ứng với cuộc sống, thì trang trí tương ứng với ...?."
+    },
+    {
+        "id": 129,
+        "analogy": "Nếu nhà hát tương ứng với cuộc sống, thì sân khấu tương ứng với ...?.",
+        "true_preds": [
+            "sân khấu"
+        ],
+        "src_word": "xã hội",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nhà hát tương ứng với cuộc sống, thì sân khấu tương ứng với ...?."
+    },
+    {
+        "id": 130,
+        "analogy": "Nếu hoa tương ứng với sự đổi mới, thì nước tương ứng với ...?.",
+        "true_preds": [
+            "nước",
+            "phân bón"
+        ],
+        "src_word": "tài trợ",
+        "alternative_preds": "phân bón",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hoa tương ứng với sự đổi mới, thì nước tương ứng với ...?."
+    },
+    {
+        "id": 131,
+        "analogy": "Nếu hoa tương ứng với sự đổi mới, thì thân cây tương ứng với ...?.",
+        "true_preds": [
+            "thân cây"
+        ],
+        "src_word": "nghiên cứu",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hoa tương ứng với sự đổi mới, thì thân cây tương ứng với ...?."
+    },
+    {
+        "id": 132,
+        "analogy": "Nếu hoa tương ứng với sự đổi mới, thì đất tương ứng với ...?.",
+        "true_preds": [
+            "đất"
+        ],
+        "src_word": "phòng thí nghiệm",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hoa tương ứng với sự đổi mới, thì đất tương ứng với ...?."
+    },
+    {
+        "id": 133,
+        "analogy": "Nếu hoa tương ứng với sự đổi mới, thì trồng trọt tương ứng với ...?.",
+        "true_preds": [
+            "trồng trọt",
+            "trồng",
+            "nuôi trồng"
+        ],
+        "src_word": "cuộc thí nghiệm",
+        "alternative_preds": "trồng,nuôi trồng",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hoa tương ứng với sự đổi mới, thì trồng trọt tương ứng với ...?."
+    },
+    {
+        "id": 134,
+        "analogy": "Nếu hoa tương ứng với sự đổi mới, thì nở hoa tương ứng với ...?.",
+        "true_preds": [
+            "nở hoa",
+            "hoa",
+            "bông hoa"
+        ],
+        "src_word": "ý tưởng",
+        "alternative_preds": "hoa,bông hoa",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hoa tương ứng với sự đổi mới, thì nở hoa tương ứng với ...?."
+    },
+    {
+        "id": 135,
+        "analogy": "Nếu hoa tương ứng với sự đổi mới, thì nhà kính tương ứng với ...?.",
+        "true_preds": [
+            "nhà kính"
+        ],
+        "src_word": "hội nghị",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hoa tương ứng với sự đổi mới, thì nhà kính tương ứng với ...?."
+    },
+    {
+        "id": 136,
+        "analogy": "Nếu hoa tương ứng với sự đổi mới, thì sự cộng sinh tương ứng với ...?.",
+        "true_preds": [
+            "sự cộng sinh"
+        ],
+        "src_word": "sự hợp tác",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hoa tương ứng với sự đổi mới, thì sự cộng sinh tương ứng với ...?."
+    },
+    {
+        "id": 137,
+        "analogy": "Nếu ngọn núi tương ứng với sự nghiệp, thì sự leo tương ứng với ...?.",
+        "true_preds": [
+            "sự leo",
+            "sự đi lên",
+            "sự leo lên"
+        ],
+        "src_word": "thành công",
+        "alternative_preds": "sự đi lên,sự leo lên",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu ngọn núi tương ứng với sự nghiệp, thì sự leo tương ứng với ...?."
+    },
+    {
+        "id": 138,
+        "analogy": "Nếu ngọn núi tương ứng với sự nghiệp, thì sự đi xuống tương ứng với ...?.",
+        "true_preds": [
+            "sự đi xuống",
+            "ngã",
+            "vực thẳm"
+        ],
+        "src_word": "sự thất bại",
+        "alternative_preds": "ngã,vực thẳm",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu ngọn núi tương ứng với sự nghiệp, thì sự đi xuống tương ứng với ...?."
+    },
+    {
+        "id": 139,
+        "analogy": "Nếu ngọn núi tương ứng với sự nghiệp, thì leo tương ứng với ...?.",
+        "true_preds": [
+            "leo"
+        ],
+        "src_word": "công việc",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu ngọn núi tương ứng với sự nghiệp, thì leo tương ứng với ...?."
+    },
+    {
+        "id": 140,
+        "analogy": "Nếu ngọn núi tương ứng với sự nghiệp, thì lên xuống tương ứng với ...?.",
+        "true_preds": [
+            "lên xuống",
+            "lên",
+            "leo"
+        ],
+        "src_word": "công việc",
+        "alternative_preds": "lên,leo",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu ngọn núi tương ứng với sự nghiệp, thì lên xuống tương ứng với ...?."
+    },
+    {
+        "id": 141,
+        "analogy": "Nếu ngọn núi tương ứng với sự nghiệp, thì hướng dẫn tương ứng với ...?.",
+        "true_preds": [
+            "hướng dẫn",
+            "người hướng dẫn"
+        ],
+        "src_word": "ông chủ",
+        "alternative_preds": "người hướng dẫn",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu ngọn núi tương ứng với sự nghiệp, thì hướng dẫn tương ứng với ...?."
+    },
+    {
+        "id": 142,
+        "analogy": "Nếu ngọn núi tương ứng với sự nghiệp, thì người leo núi tương ứng với ...?.",
+        "true_preds": [
+            "người leo núi"
+        ],
+        "src_word": "người lao động",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu ngọn núi tương ứng với sự nghiệp, thì người leo núi tương ứng với ...?."
+    },
+    {
+        "id": 143,
+        "analogy": "Nếu ngọn đồi tương ứng với sự nghiệp, thì sự leo tương ứng với ...?.",
+        "true_preds": [
+            "sự leo",
+            "sự đi lên",
+            "sự leo lên"
+        ],
+        "src_word": "thành công",
+        "alternative_preds": "sự đi lên,sự leo lên",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu ngọn đồi tương ứng với sự nghiệp, thì sự leo tương ứng với ...?."
+    },
+    {
+        "id": 144,
+        "analogy": "Nếu ngọn đồi tương ứng với sự nghiệp, thì sự đi xuống tương ứng với ...?.",
+        "true_preds": [
+            "sự đi xuống",
+            "ngã",
+            "vực thẳm"
+        ],
+        "src_word": "sự thất bại",
+        "alternative_preds": "ngã,vực thẳm",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu ngọn đồi tương ứng với sự nghiệp, thì sự đi xuống tương ứng với ...?."
+    },
+    {
+        "id": 145,
+        "analogy": "Nếu ngọn đồi tương ứng với sự nghiệp, thì leo tương ứng với ...?.",
+        "true_preds": [
+            "leo"
+        ],
+        "src_word": "công việc",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu ngọn đồi tương ứng với sự nghiệp, thì leo tương ứng với ...?."
+    },
+    {
+        "id": 146,
+        "analogy": "Nếu ngọn đồi tương ứng với sự nghiệp, thì lên xuống tương ứng với ...?.",
+        "true_preds": [
+            "lên xuống",
+            "lên",
+            "leo"
+        ],
+        "src_word": "công việc",
+        "alternative_preds": "lên,leo",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu ngọn đồi tương ứng với sự nghiệp, thì lên xuống tương ứng với ...?."
+    },
+    {
+        "id": 147,
+        "analogy": "Nếu ngọn đồi tương ứng với sự nghiệp, thì hướng dẫn tương ứng với ...?.",
+        "true_preds": [
+            "hướng dẫn",
+            "người hướng dẫn"
+        ],
+        "src_word": "ông chủ",
+        "alternative_preds": "người hướng dẫn",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu ngọn đồi tương ứng với sự nghiệp, thì hướng dẫn tương ứng với ...?."
+    },
+    {
+        "id": 148,
+        "analogy": "Nếu ngọn đồi tương ứng với sự nghiệp, thì người leo núi tương ứng với ...?.",
+        "true_preds": [
+            "người leo núi"
+        ],
+        "src_word": "người lao động",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu ngọn đồi tương ứng với sự nghiệp, thì người leo núi tương ứng với ...?."
+    },
+    {
+        "id": 149,
+        "analogy": "Nếu con dốc tương ứng với sự nghiệp, thì sự đi lên tương ứng với ...?.",
+        "true_preds": [
+            "sự đi lên",
+            "lên dốc",
+            "sự lên dốc"
+        ],
+        "src_word": "thành công",
+        "alternative_preds": "lên dốc,sự lên dốc",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu con dốc tương ứng với sự nghiệp, thì sự đi lên tương ứng với ...?."
+    },
+    {
+        "id": 150,
+        "analogy": "Nếu con dốc tương ứng với sự nghiệp, thì sự đi xuống xuống tương ứng với ...?.",
+        "true_preds": [
+            "sự đi xuống xuống",
+            "ngã",
+            "trượt"
+        ],
+        "src_word": "sự thất bại",
+        "alternative_preds": "ngã,trượt",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu con dốc tương ứng với sự nghiệp, thì sự đi xuống xuống tương ứng với ...?."
+    },
+    {
+        "id": 151,
+        "analogy": "Nếu con dốc tương ứng với sự nghiệp, thì leo tương ứng với ...?.",
+        "true_preds": [
+            "leo",
+            "lên",
+            "lên dốc"
+        ],
+        "src_word": "công việc",
+        "alternative_preds": "lên,lên dốc",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu con dốc tương ứng với sự nghiệp, thì leo tương ứng với ...?."
+    },
+    {
+        "id": 152,
+        "analogy": "Nếu sinh vật tương ứng với xã hội, thì tế bào tương ứng với ...?.",
+        "true_preds": [
+            "tế bào"
+        ],
+        "src_word": "con người",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sinh vật tương ứng với xã hội, thì tế bào tương ứng với ...?."
+    },
+    {
+        "id": 153,
+        "analogy": "Nếu sinh vật tương ứng với xã hội, thì tế bào tương ứng với ...?.",
+        "true_preds": [
+            "tế bào"
+        ],
+        "src_word": "công dân",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sinh vật tương ứng với xã hội, thì tế bào tương ứng với ...?."
+    },
+    {
+        "id": 154,
+        "analogy": "Nếu sinh vật tương ứng với xã hội, thì cơ quan tương ứng với ...?.",
+        "true_preds": [
+            "cơ quan"
+        ],
+        "src_word": "tổ chức",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sinh vật tương ứng với xã hội, thì cơ quan tương ứng với ...?."
+    },
+    {
+        "id": 155,
+        "analogy": "Nếu sinh vật tương ứng với xã hội, thì mô tương ứng với ...?.",
+        "true_preds": [
+            "mô"
+        ],
+        "src_word": "con người",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sinh vật tương ứng với xã hội, thì mô tương ứng với ...?."
+    },
+    {
+        "id": 156,
+        "analogy": "Nếu sinh vật tương ứng với xã hội, thì tĩnh mạch tương ứng với ...?.",
+        "true_preds": [
+            "tĩnh mạch"
+        ],
+        "src_word": "giao tiếp",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sinh vật tương ứng với xã hội, thì tĩnh mạch tương ứng với ...?."
+    },
+    {
+        "id": 157,
+        "analogy": "Nếu hộ gia đình tương ứng với chính phủ, thì căn nhà tương ứng với ...?.",
+        "true_preds": [
+            "căn nhà"
+        ],
+        "src_word": "quốc hội",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hộ gia đình tương ứng với chính phủ, thì căn nhà tương ứng với ...?."
+    },
+    {
+        "id": 158,
+        "analogy": "Nếu hộ gia đình tương ứng với chính phủ, thì bố tương ứng với ...?.",
+        "true_preds": [
+            "bố"
+        ],
+        "src_word": "chủ tịch",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hộ gia đình tương ứng với chính phủ, thì bố tương ứng với ...?."
+    },
+    {
+        "id": 159,
+        "analogy": "Nếu hộ gia đình tương ứng với chính phủ, thì người ở tương ứng với ...?.",
+        "true_preds": [
+            "người ở",
+            "người hầu",
+            "người phục vụ"
+        ],
+        "src_word": "chính trị gia",
+        "alternative_preds": "người hầu,người phục vụ",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hộ gia đình tương ứng với chính phủ, thì người ở tương ứng với ...?."
+    },
+    {
+        "id": 160,
+        "analogy": "Nếu hộ gia đình tương ứng với chính phủ, thì bố tương ứng với ...?.",
+        "true_preds": [
+            "bố"
+        ],
+        "src_word": "thống đốc",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hộ gia đình tương ứng với chính phủ, thì bố tương ứng với ...?."
+    },
+    {
+        "id": 161,
+        "analogy": "Nếu hộ gia đình tương ứng với chính phủ, thì bố tương ứng với ...?.",
+        "true_preds": [
+            "bố"
+        ],
+        "src_word": "thị trưởng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hộ gia đình tương ứng với chính phủ, thì bố tương ứng với ...?."
+    },
+    {
+        "id": 162,
+        "analogy": "Nếu hộ gia đình tương ứng với chính phủ, thì người quản gia tương ứng với ...?.",
+        "true_preds": [
+            "người quản gia"
+        ],
+        "src_word": "thư ký",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hộ gia đình tương ứng với chính phủ, thì người quản gia tương ứng với ...?."
+    },
+    {
+        "id": 163,
+        "analogy": "Nếu căn bệnh tương ứng với sự nghèo đói, thì bác sĩ tương ứng với ...?.",
+        "true_preds": [
+            "bác sĩ"
+        ],
+        "src_word": "chính trị gia",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu căn bệnh tương ứng với sự nghèo đói, thì bác sĩ tương ứng với ...?."
+    },
+    {
+        "id": 164,
+        "analogy": "Nếu căn bệnh tương ứng với sự nghèo đói, thì bác sĩ tương ứng với ...?.",
+        "true_preds": [
+            "bác sĩ"
+        ],
+        "src_word": "người làm ơn",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu căn bệnh tương ứng với sự nghèo đói, thì bác sĩ tương ứng với ...?."
+    },
+    {
+        "id": 165,
+        "analogy": "Nếu căn bệnh tương ứng với sự nghèo đói, thì bệnh nhân tương ứng với ...?.",
+        "true_preds": [
+            "bệnh nhân"
+        ],
+        "src_word": "công dân",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu căn bệnh tương ứng với sự nghèo đói, thì bệnh nhân tương ứng với ...?."
+    },
+    {
+        "id": 166,
+        "analogy": "Nếu căn bệnh tương ứng với sự nghèo đói, thì bệnh viện tương ứng với ...?.",
+        "true_preds": [
+            "bệnh viện"
+        ],
+        "src_word": "nhà nước",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu căn bệnh tương ứng với sự nghèo đói, thì bệnh viện tương ứng với ...?."
+    },
+    {
+        "id": 167,
+        "analogy": "Nếu căn bệnh tương ứng với sự nghèo đói, thì thuốc tương ứng với ...?.",
+        "true_preds": [
+            "thuốc",
+            "thuốc thang",
+            "chữa trị",
+            "sự chữa trị"
+        ],
+        "src_word": "sự trợ cấp",
+        "alternative_preds": "thuốc thang,chữa trị,sự chữa trị",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu căn bệnh tương ứng với sự nghèo đói, thì thuốc tương ứng với ...?."
+    },
+    {
+        "id": 168,
+        "analogy": "Nếu căn bệnh tương ứng với sự nghèo đói, thì thuốc tương ứng với ...?.",
+        "true_preds": [
+            "thuốc",
+            "thuốc thang",
+            "chữa trị",
+            "sự chữa trị"
+        ],
+        "src_word": "sự chi trả",
+        "alternative_preds": "thuốc thang,chữa trị,sự chữa trị",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu căn bệnh tương ứng với sự nghèo đói, thì thuốc tương ứng với ...?."
+    },
+    {
+        "id": 169,
+        "analogy": "Nếu căn bệnh tương ứng với sự nghèo đói, thì sự chữa bệnh tương ứng với ...?.",
+        "true_preds": [
+            "sự chữa bệnh"
+        ],
+        "src_word": "tiền",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu căn bệnh tương ứng với sự nghèo đói, thì sự chữa bệnh tương ứng với ...?."
+    },
+    {
+        "id": 170,
+        "analogy": "Nếu hành trình tương ứng với giáo dục, thì trạm dừng tương ứng với ...?.",
+        "true_preds": [
+            "trạm dừng",
+            "trạm nghỉ"
+        ],
+        "src_word": "bài thi",
+        "alternative_preds": "trạm nghỉ",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với giáo dục, thì trạm dừng tương ứng với ...?."
+    },
+    {
+        "id": 171,
+        "analogy": "Nếu hành trình tương ứng với giáo dục, thì nhà ga tương ứng với ...?.",
+        "true_preds": [
+            "nhà ga",
+            "chuyến đi"
+        ],
+        "src_word": "lớp học",
+        "alternative_preds": "chuyến đi",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với giáo dục, thì nhà ga tương ứng với ...?."
+    },
+    {
+        "id": 172,
+        "analogy": "Nếu hành trình tương ứng với giáo dục, thì phương tiện tương ứng với ...?.",
+        "true_preds": [
+            "phương tiện"
+        ],
+        "src_word": "bài giảng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với giáo dục, thì phương tiện tương ứng với ...?."
+    },
+    {
+        "id": 173,
+        "analogy": "Nếu hành trình tương ứng với giáo dục, thì phương tiện tương ứng với ...?.",
+        "true_preds": [
+            "phương tiện"
+        ],
+        "src_word": "đọc",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với giáo dục, thì phương tiện tương ứng với ...?."
+    },
+    {
+        "id": 174,
+        "analogy": "Nếu hành trình tương ứng với giáo dục, thì phương tiện tương ứng với ...?.",
+        "true_preds": [
+            "phương tiện"
+        ],
+        "src_word": "sách giáo khoa",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với giáo dục, thì phương tiện tương ứng với ...?."
+    },
+    {
+        "id": 175,
+        "analogy": "Nếu hành trình tương ứng với giáo dục, thì phương tiện tương ứng với ...?.",
+        "true_preds": [
+            "phương tiện"
+        ],
+        "src_word": "sách",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với giáo dục, thì phương tiện tương ứng với ...?."
+    },
+    {
+        "id": 176,
+        "analogy": "Nếu hành trình tương ứng với giáo dục, thì phong cảnh tương ứng với ...?.",
+        "true_preds": [
+            "phong cảnh",
+            "điểm đến"
+        ],
+        "src_word": "kiến thức",
+        "alternative_preds": "điểm đến",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với giáo dục, thì phong cảnh tương ứng với ...?."
+    },
+    {
+        "id": 177,
+        "analogy": "Nếu hành trình tương ứng với giáo dục, thì điểm đến tương ứng với ...?.",
+        "true_preds": [
+            "điểm đến"
+        ],
+        "src_word": "kỹ năng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với giáo dục, thì điểm đến tương ứng với ...?."
+    },
+    {
+        "id": 178,
+        "analogy": "Nếu hành trình tương ứng với giáo dục, thì người du lịch tương ứng với ...?.",
+        "true_preds": [
+            "người du lịch",
+            "hành khách",
+            "lữ khách"
+        ],
+        "src_word": "học sinh",
+        "alternative_preds": "hành khách,lữ khách",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với giáo dục, thì người du lịch tương ứng với ...?."
+    },
+    {
+        "id": 179,
+        "analogy": "Nếu hành trình tương ứng với giáo dục, thì người hướng dẫn tương ứng với ...?.",
+        "true_preds": [
+            "người hướng dẫn",
+            "hướng dẫn viên",
+            "tài xế"
+        ],
+        "src_word": "giáo viên",
+        "alternative_preds": "hướng dẫn viên,tài xế",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với giáo dục, thì người hướng dẫn tương ứng với ...?."
+    },
+    {
+        "id": 180,
+        "analogy": "Nếu hành trình tương ứng với giáo dục, thì tài xế tương ứng với ...?.",
+        "true_preds": [
+            "tài xế"
+        ],
+        "src_word": "giáo sư",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với giáo dục, thì tài xế tương ứng với ...?."
+    },
+    {
+        "id": 181,
+        "analogy": "Nếu hành trình tương ứng với giáo dục, thì nhiên liệu tương ứng với ...?.",
+        "true_preds": [
+            "nhiên liệu"
+        ],
+        "src_word": "học bổng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với giáo dục, thì nhiên liệu tương ứng với ...?."
+    },
+    {
+        "id": 182,
+        "analogy": "Nếu hành trình tương ứng với giáo dục, thì người chỉ huy tương ứng với ...?.",
+        "true_preds": [
+            "người chỉ huy"
+        ],
+        "src_word": "giám khảo",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với giáo dục, thì người chỉ huy tương ứng với ...?."
+    },
+    {
+        "id": 183,
+        "analogy": "Nếu đồ ăn tương ứng với ý tưởng, thì sự ăn uống tương ứng với ...?.",
+        "true_preds": [
+            "sự ăn uống",
+            "sự tiêu thụ",
+            "sự tiêu hóa"
+        ],
+        "src_word": "sự hiểu biết",
+        "alternative_preds": "sự tiêu thụ,sự tiêu hóa",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu đồ ăn tương ứng với ý tưởng, thì sự ăn uống tương ứng với ...?."
+    },
+    {
+        "id": 184,
+        "analogy": "Nếu đồ ăn tương ứng với ý tưởng, thì sự tiêu hóa tương ứng với ...?.",
+        "true_preds": [
+            "sự tiêu hóa",
+            "sự tiêu thụ"
+        ],
+        "src_word": "sự thông hiểu",
+        "alternative_preds": "sự tiêu thụ",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu đồ ăn tương ứng với ý tưởng, thì sự tiêu hóa tương ứng với ...?."
+    },
+    {
+        "id": 185,
+        "analogy": "Nếu đồ ăn tương ứng với ý tưởng, thì sự cho ăn tương ứng với ...?.",
+        "true_preds": [
+            "sự cho ăn"
+        ],
+        "src_word": "sự giảng dạy",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu đồ ăn tương ứng với ý tưởng, thì sự cho ăn tương ứng với ...?."
+    },
+    {
+        "id": 186,
+        "analogy": "Nếu đồ ăn tương ứng với ý tưởng, thì sự cho ăn tương ứng với ...?.",
+        "true_preds": [
+            "sự cho ăn"
+        ],
+        "src_word": "sự thuyết phục",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu đồ ăn tương ứng với ý tưởng, thì sự cho ăn tương ứng với ...?."
+    },
+    {
+        "id": 187,
+        "analogy": "Nếu đồ ăn tương ứng với ý tưởng, thì đồ ăn tương ứng với ...?.",
+        "true_preds": [
+            "đồ ăn"
+        ],
+        "src_word": "lý thuyết",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu đồ ăn tương ứng với ý tưởng, thì đồ ăn tương ứng với ...?."
+    },
+    {
+        "id": 188,
+        "analogy": "Nếu đồ ăn tương ứng với ý tưởng, thì nấu ăn tương ứng với ...?.",
+        "true_preds": [
+            "nấu ăn",
+            "sự nấu ăn"
+        ],
+        "src_word": "sự sáng tạo",
+        "alternative_preds": "sự nấu ăn",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu đồ ăn tương ứng với ý tưởng, thì nấu ăn tương ứng với ...?."
+    },
+    {
+        "id": 189,
+        "analogy": "Nếu toà nhà tương ứng với lý thuyết, thì sự thi công tương ứng với ...?.",
+        "true_preds": [
+            "sự thi công"
+        ],
+        "src_word": "phỏng đoán",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu toà nhà tương ứng với lý thuyết, thì sự thi công tương ứng với ...?."
+    },
+    {
+        "id": 190,
+        "analogy": "Nếu toà nhà tương ứng với lý thuyết, thì sự thi công tương ứng với ...?.",
+        "true_preds": [
+            "sự thi công",
+            "trụ cột",
+            "nền tảng"
+        ],
+        "src_word": "ý tưởng",
+        "alternative_preds": "trụ cột,nền tảng",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu toà nhà tương ứng với lý thuyết, thì sự thi công tương ứng với ...?."
+    },
+    {
+        "id": 191,
+        "analogy": "Nếu toà nhà tương ứng với lý thuyết, thì nền móng tương ứng với ...?.",
+        "true_preds": [
+            "nền móng",
+            "nền tảng"
+        ],
+        "src_word": "dữ liệu",
+        "alternative_preds": "nền tảng",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu toà nhà tương ứng với lý thuyết, thì nền móng tương ứng với ...?."
+    },
+    {
+        "id": 192,
+        "analogy": "Nếu toà nhà tương ứng với lý thuyết, thì nền móng tương ứng với ...?.",
+        "true_preds": [
+            "nền móng",
+            "ủng hộ",
+            "hỗ trợ"
+        ],
+        "src_word": "chứng cớ",
+        "alternative_preds": "ủng hộ,hỗ trợ",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu toà nhà tương ứng với lý thuyết, thì nền móng tương ứng với ...?."
+    },
+    {
+        "id": 193,
+        "analogy": "Nếu toà nhà tương ứng với lý thuyết, thì xi măng tương ứng với ...?.",
+        "true_preds": [
+            "xi măng"
+        ],
+        "src_word": "mối quan hệ",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu toà nhà tương ứng với lý thuyết, thì xi măng tương ứng với ...?."
+    },
+    {
+        "id": 194,
+        "analogy": "Nếu toà nhà tương ứng với lý thuyết, thì khối tương ứng với ...?.",
+        "true_preds": [
+            "khối"
+        ],
+        "src_word": "ý tưởng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu toà nhà tương ứng với lý thuyết, thì khối tương ứng với ...?."
+    },
+    {
+        "id": 195,
+        "analogy": "Nếu toà nhà tương ứng với gia đình, thì nền móng tương ứng với ...?.",
+        "true_preds": [
+            "nền móng",
+            "trụ",
+            "xi măng",
+            "nền tảng"
+        ],
+        "src_word": "tình yêu",
+        "alternative_preds": "trụ,xi măng,nền tảng",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu toà nhà tương ứng với gia đình, thì nền móng tương ứng với ...?."
+    },
+    {
+        "id": 196,
+        "analogy": "Nếu toà nhà tương ứng với gia đình, thì xi măng tương ứng với ...?.",
+        "true_preds": [
+            "xi măng",
+            "gạch vữa"
+        ],
+        "src_word": "sự thấu hiểu",
+        "alternative_preds": "gạch vữa",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu toà nhà tương ứng với gia đình, thì xi măng tương ứng với ...?."
+    },
+    {
+        "id": 197,
+        "analogy": "Nếu trận đánh tương ứng với tranh luận, thì quân lính tương ứng với ...?.",
+        "true_preds": [
+            "quân lính",
+            "chiến binh",
+            "kẻ thù"
+        ],
+        "src_word": "người phản bác",
+        "alternative_preds": "chiến binh,kẻ thù",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trận đánh tương ứng với tranh luận, thì quân lính tương ứng với ...?."
+    },
+    {
+        "id": 198,
+        "analogy": "Nếu trận đánh tương ứng với tranh luận, thì chiến trường tương ứng với ...?.",
+        "true_preds": [
+            "chiến trường"
+        ],
+        "src_word": "ý kiến",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trận đánh tương ứng với tranh luận, thì chiến trường tương ứng với ...?."
+    },
+    {
+        "id": 199,
+        "analogy": "Nếu trận đánh tương ứng với tranh luận, thì chiến trường tương ứng với ...?.",
+        "true_preds": [
+            "chiến trường"
+        ],
+        "src_word": "lập trường",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trận đánh tương ứng với tranh luận, thì chiến trường tương ứng với ...?."
+    },
+    {
+        "id": 200,
+        "analogy": "Nếu trận đánh tương ứng với tranh luận, thì vũ khí tương ứng với ...?.",
+        "true_preds": [
+            "vũ khí"
+        ],
+        "src_word": "lý lẽ",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trận đánh tương ứng với tranh luận, thì vũ khí tương ứng với ...?."
+    },
+    {
+        "id": 201,
+        "analogy": "Nếu trận đánh tương ứng với tranh luận, thì vũ khí tương ứng với ...?.",
+        "true_preds": [
+            "vũ khí"
+        ],
+        "src_word": "kiến thức",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trận đánh tương ứng với tranh luận, thì vũ khí tương ứng với ...?."
+    },
+    {
+        "id": 202,
+        "analogy": "Nếu trận đánh tương ứng với tranh luận, thì vũ khí tương ứng với ...?.",
+        "true_preds": [
+            "vũ khí"
+        ],
+        "src_word": "trí tuệ",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trận đánh tương ứng với tranh luận, thì vũ khí tương ứng với ...?."
+    },
+    {
+        "id": 203,
+        "analogy": "Nếu trận đánh tương ứng với tranh luận, thì chiến trường tương ứng với ...?.",
+        "true_preds": [
+            "chiến trường"
+        ],
+        "src_word": "đề tài",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trận đánh tương ứng với tranh luận, thì chiến trường tương ứng với ...?."
+    },
+    {
+        "id": 204,
+        "analogy": "Nếu trận đánh tương ứng với tranh luận, thì chiến trường tương ứng với ...?.",
+        "true_preds": [
+            "chiến trường"
+        ],
+        "src_word": "vấn đề",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trận đánh tương ứng với tranh luận, thì chiến trường tương ứng với ...?."
+    },
+    {
+        "id": 205,
+        "analogy": "Nếu trận đánh tương ứng với tranh luận, thì chiến thắng tương ứng với ...?.",
+        "true_preds": [
+            "chiến thắng"
+        ],
+        "src_word": "thuyết phục",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trận đánh tương ứng với tranh luận, thì chiến thắng tương ứng với ...?."
+    },
+    {
+        "id": 206,
+        "analogy": "Nếu trận đánh tương ứng với tranh luận, thì chiến thuật tương ứng với ...?.",
+        "true_preds": [
+            "chiến thuật",
+            "chiến lược"
+        ],
+        "src_word": "sự tranh luận",
+        "alternative_preds": "chiến lược",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trận đánh tương ứng với tranh luận, thì chiến thuật tương ứng với ...?."
+    },
+    {
+        "id": 207,
+        "analogy": "Nếu vũ khí tương ứng với tiền bạc, thì chiến sĩ tương ứng với ...?.",
+        "true_preds": [
+            "chiến sĩ",
+            "chiến binh",
+            "người chiến đấu"
+        ],
+        "src_word": "con người",
+        "alternative_preds": "chiến binh,người chiến đấu",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu vũ khí tương ứng với tiền bạc, thì chiến sĩ tương ứng với ...?."
+    },
+    {
+        "id": 208,
+        "analogy": "Nếu vũ khí tương ứng với tiền bạc, thì chiến sĩ tương ứng với ...?.",
+        "true_preds": [
+            "chiến sĩ",
+            "chiến binh",
+            "người chiến đấu"
+        ],
+        "src_word": "doanh nhân",
+        "alternative_preds": "chiến binh,người chiến đấu",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu vũ khí tương ứng với tiền bạc, thì chiến sĩ tương ứng với ...?."
+    },
+    {
+        "id": 209,
+        "analogy": "Nếu vũ khí tương ứng với tiền bạc, thì chiến tranh tương ứng với ...?.",
+        "true_preds": [
+            "chiến tranh"
+        ],
+        "src_word": "buôn bán",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu vũ khí tương ứng với tiền bạc, thì chiến tranh tương ứng với ...?."
+    },
+    {
+        "id": 210,
+        "analogy": "Nếu vũ khí tương ứng với tiền bạc, thì chiến tranh tương ứng với ...?.",
+        "true_preds": [
+            "chiến tranh"
+        ],
+        "src_word": "kinh doanh",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu vũ khí tương ứng với tiền bạc, thì chiến tranh tương ứng với ...?."
+    },
+    {
+        "id": 211,
+        "analogy": "Nếu chiếm hữu tương ứng với kỹ năng, thì người sở hữu tương ứng với ...?.",
+        "true_preds": [
+            "người sở hữu"
+        ],
+        "src_word": "con người",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiếm hữu tương ứng với kỹ năng, thì người sở hữu tương ứng với ...?."
+    },
+    {
+        "id": 212,
+        "analogy": "Nếu chiếm hữu tương ứng với kỹ năng, thì sự thu nạp tương ứng với ...?.",
+        "true_preds": [
+            "sự thu nạp"
+        ],
+        "src_word": "giáo dục",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiếm hữu tương ứng với kỹ năng, thì sự thu nạp tương ứng với ...?."
+    },
+    {
+        "id": 213,
+        "analogy": "Nếu chiếm hữu tương ứng với kỹ năng, thì sự thu nạp tương ứng với ...?.",
+        "true_preds": [
+            "sự thu nạp"
+        ],
+        "src_word": "giáo dục",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiếm hữu tương ứng với kỹ năng, thì sự thu nạp tương ứng với ...?."
+    },
+    {
+        "id": 214,
+        "analogy": "Nếu chiếm hữu tương ứng với kỹ năng, thì sự thu nạp tương ứng với ...?.",
+        "true_preds": [
+            "sự thu nạp"
+        ],
+        "src_word": "luyện tập",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiếm hữu tương ứng với kỹ năng, thì sự thu nạp tương ứng với ...?."
+    },
+    {
+        "id": 215,
+        "analogy": "Nếu cuộc đua tương ứng với cuộc thi, thì tay đua tương ứng với ...?.",
+        "true_preds": [
+            "tay đua",
+            "người đua"
+        ],
+        "src_word": "đối thủ",
+        "alternative_preds": "người đua",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu cuộc đua tương ứng với cuộc thi, thì tay đua tương ứng với ...?."
+    },
+    {
+        "id": 216,
+        "analogy": "Nếu cuộc đua tương ứng với cuộc thi, thì tay đua tương ứng với ...?.",
+        "true_preds": [
+            "tay đua",
+            "người đua"
+        ],
+        "src_word": "việc kinh doanh",
+        "alternative_preds": "người đua",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu cuộc đua tương ứng với cuộc thi, thì tay đua tương ứng với ...?."
+    },
+    {
+        "id": 217,
+        "analogy": "Nếu cuộc đua tương ứng với cuộc thi, thì đường đua tương ứng với ...?.",
+        "true_preds": [
+            "đường đua"
+        ],
+        "src_word": "thị trường",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu cuộc đua tương ứng với cuộc thi, thì đường đua tương ứng với ...?."
+    },
+    {
+        "id": 218,
+        "analogy": "Nếu cuộc đua tương ứng với cuộc thi, thì tốc độ tương ứng với ...?.",
+        "true_preds": [
+            "tốc độ",
+            "hoàn thành"
+        ],
+        "src_word": "thành công",
+        "alternative_preds": "hoàn thành",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu cuộc đua tương ứng với cuộc thi, thì tốc độ tương ứng với ...?."
+    },
+    {
+        "id": 219,
+        "analogy": "Nếu cuộc đua tương ứng với cuộc thi, thì sự thụt lùi tương ứng với ...?.",
+        "true_preds": [
+            "sự thụt lùi",
+            "trễ",
+            "chậm",
+            "thụt lùi"
+        ],
+        "src_word": "thất bại",
+        "alternative_preds": "trễ,chậm,thụt lùi",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu cuộc đua tương ứng với cuộc thi, thì sự thụt lùi tương ứng với ...?."
+    },
+    {
+        "id": 220,
+        "analogy": "Nếu chiến tranh tương ứng với thể thao, thì quân đội tương ứng với ...?.",
+        "true_preds": [
+            "quân đội"
+        ],
+        "src_word": "đội tuyển",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với thể thao, thì quân đội tương ứng với ...?."
+    },
+    {
+        "id": 221,
+        "analogy": "Nếu chiến tranh tương ứng với thể thao, thì tướng tương ứng với ...?.",
+        "true_preds": [
+            "tướng",
+            "chỉ huy",
+            "người chỉ huy"
+        ],
+        "src_word": "huấn luyện viên",
+        "alternative_preds": "chỉ huy,người chỉ huy",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với thể thao, thì tướng tương ứng với ...?."
+    },
+    {
+        "id": 222,
+        "analogy": "Nếu chiến tranh tương ứng với thể thao, thì trận đánh tương ứng với ...?.",
+        "true_preds": [
+            "trận đánh"
+        ],
+        "src_word": "cuộc thi đấu",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với thể thao, thì trận đánh tương ứng với ...?."
+    },
+    {
+        "id": 223,
+        "analogy": "Nếu chiến tranh tương ứng với thể thao, thì trận đánh tương ứng với ...?.",
+        "true_preds": [
+            "trận đánh"
+        ],
+        "src_word": "trò chơi",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với thể thao, thì trận đánh tương ứng với ...?."
+    },
+    {
+        "id": 224,
+        "analogy": "Nếu chiến tranh tương ứng với thể thao, thì trận đánh tương ứng với ...?.",
+        "true_preds": [
+            "trận đánh"
+        ],
+        "src_word": "cuộc đua",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với thể thao, thì trận đánh tương ứng với ...?."
+    },
+    {
+        "id": 225,
+        "analogy": "Nếu chiến tranh tương ứng với thể thao, thì lính tương ứng với ...?.",
+        "true_preds": [
+            "lính"
+        ],
+        "src_word": "vận động viên",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với thể thao, thì lính tương ứng với ...?."
+    },
+    {
+        "id": 226,
+        "analogy": "Nếu chiến tranh tương ứng với thể thao, thì lính tương ứng với ...?.",
+        "true_preds": [
+            "lính"
+        ],
+        "src_word": "cầu thủ bóng đá",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với thể thao, thì lính tương ứng với ...?."
+    },
+    {
+        "id": 227,
+        "analogy": "Nếu chiến tranh tương ứng với thể thao, thì lính tương ứng với ...?.",
+        "true_preds": [
+            "lính"
+        ],
+        "src_word": "người chơi",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với thể thao, thì lính tương ứng với ...?."
+    },
+    {
+        "id": 228,
+        "analogy": "Nếu chiến tranh tương ứng với thể thao, thì tiền tuyến tương ứng với ...?.",
+        "true_preds": [
+            "tiền tuyến"
+        ],
+        "src_word": "sân bóng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với thể thao, thì tiền tuyến tương ứng với ...?."
+    },
+    {
+        "id": 229,
+        "analogy": "Nếu chiến tranh tương ứng với thể thao, thì vũ khí tương ứng với ...?.",
+        "true_preds": [
+            "vũ khí"
+        ],
+        "src_word": "quả bóng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với thể thao, thì vũ khí tương ứng với ...?."
+    },
+    {
+        "id": 230,
+        "analogy": "Nếu chất lỏng tương ứng với tiền bạc, thì đổ tương ứng với ...?.",
+        "true_preds": [
+            "đổ"
+        ],
+        "src_word": "đầu tư",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chất lỏng tương ứng với tiền bạc, thì đổ tương ứng với ...?."
+    },
+    {
+        "id": 231,
+        "analogy": "Nếu chất lỏng tương ứng với tiền bạc, thì chảy tương ứng với ...?.",
+        "true_preds": [
+            "chảy"
+        ],
+        "src_word": "chuyển khoản",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chất lỏng tương ứng với tiền bạc, thì chảy tương ứng với ...?."
+    },
+    {
+        "id": 232,
+        "analogy": "Nếu chất lỏng tương ứng với tiền bạc, thì dòng chảy tương ứng với ...?.",
+        "true_preds": [
+            "dòng chảy",
+            "chảy vào",
+            "dòng chảy vào"
+        ],
+        "src_word": "thu nhập",
+        "alternative_preds": "chảy vào,dòng chảy vào",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chất lỏng tương ứng với tiền bạc, thì dòng chảy tương ứng với ...?."
+    },
+    {
+        "id": 233,
+        "analogy": "Nếu chất lỏng tương ứng với tiền bạc, thì dòng chảy tương ứng với ...?.",
+        "true_preds": [
+            "dòng chảy",
+            "chảy vào",
+            "dòng chảy vào"
+        ],
+        "src_word": "lợi nhuận",
+        "alternative_preds": "chảy vào,dòng chảy vào",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chất lỏng tương ứng với tiền bạc, thì dòng chảy tương ứng với ...?."
+    },
+    {
+        "id": 234,
+        "analogy": "Nếu chất lỏng tương ứng với tiền bạc, thì chảy ra tương ứng với ...?.",
+        "true_preds": [
+            "chảy ra",
+            "dòng chảy ra",
+            "sự mất",
+            "sự thoát"
+        ],
+        "src_word": "sự lỗ",
+        "alternative_preds": "dòng chảy ra,sự mất,sự thoát",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chất lỏng tương ứng với tiền bạc, thì chảy ra tương ứng với ...?."
+    },
+    {
+        "id": 235,
+        "analogy": "Nếu chất lỏng tương ứng với tiền bạc, thì chảy ra tương ứng với ...?.",
+        "true_preds": [
+            "chảy ra",
+            "dòng chảy ra",
+            "sự mất",
+            "sự thoát"
+        ],
+        "src_word": "chi tiêu",
+        "alternative_preds": "dòng chảy ra,sự mất,sự thoát",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chất lỏng tương ứng với tiền bạc, thì chảy ra tương ứng với ...?."
+    },
+    {
+        "id": 236,
+        "analogy": "Nếu chất lỏng tương ứng với tiền bạc, thì thùng chứa tương ứng với ...?.",
+        "true_preds": [
+            "thùng chứa"
+        ],
+        "src_word": "ngân hàng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chất lỏng tương ứng với tiền bạc, thì thùng chứa tương ứng với ...?."
+    },
+    {
+        "id": 237,
+        "analogy": "Nếu chất lỏng tương ứng với tiền bạc, thì thùng chứa tương ứng với ...?.",
+        "true_preds": [
+            "thùng chứa"
+        ],
+        "src_word": "tài khoản",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chất lỏng tương ứng với tiền bạc, thì thùng chứa tương ứng với ...?."
+    },
+    {
+        "id": 238,
+        "analogy": "Nếu chất lỏng tương ứng với tiền bạc, thì biển tương ứng với ...?.",
+        "true_preds": [
+            "biển"
+        ],
+        "src_word": "sự giàu có",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chất lỏng tương ứng với tiền bạc, thì biển tương ứng với ...?."
+    },
+    {
+        "id": 239,
+        "analogy": "Nếu chất lỏng tương ứng với tiền bạc, thì nguồn tương ứng với ...?.",
+        "true_preds": [
+            "nguồn"
+        ],
+        "src_word": "lương",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chất lỏng tương ứng với tiền bạc, thì nguồn tương ứng với ...?."
+    },
+    {
+        "id": 240,
+        "analogy": "Nếu chất lỏng tương ứng với tiền bạc, thì hồ bơi tương ứng với ...?.",
+        "true_preds": [
+            "hồ bơi",
+            "bể bơi"
+        ],
+        "src_word": "vốn tư bản",
+        "alternative_preds": "bể bơi",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chất lỏng tương ứng với tiền bạc, thì hồ bơi tương ứng với ...?."
+    },
+    {
+        "id": 241,
+        "analogy": "Nếu chất lỏng tương ứng với kiến thức, thì thùng chứa tương ứng với ...?.",
+        "true_preds": [
+            "thùng chứa"
+        ],
+        "src_word": "tâm trí",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chất lỏng tương ứng với kiến thức, thì thùng chứa tương ứng với ...?."
+    },
+    {
+        "id": 242,
+        "analogy": "Nếu chất lỏng tương ứng với kiến thức, thì thùng chứa tương ứng với ...?.",
+        "true_preds": [
+            "thùng chứa",
+            "ly",
+            "cốc"
+        ],
+        "src_word": "ký ức",
+        "alternative_preds": "ly,cốc",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chất lỏng tương ứng với kiến thức, thì thùng chứa tương ứng với ...?."
+    },
+    {
+        "id": 243,
+        "analogy": "Nếu chất lỏng tương ứng với kiến thức, thì dòng sông tương ứng với ...?.",
+        "true_preds": [
+            "dòng sông"
+        ],
+        "src_word": "cuộc hội thoại",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chất lỏng tương ứng với kiến thức, thì dòng sông tương ứng với ...?."
+    },
+    {
+        "id": 244,
+        "analogy": "Nếu chất lỏng tương ứng với kiến thức, thì sự làm rỗng tương ứng với ...?.",
+        "true_preds": [
+            "sự làm rỗng",
+            "sa mạc",
+            "hoang mạc",
+            "làm rỗng",
+            "đổ ra"
+        ],
+        "src_word": "sự quên lãng",
+        "alternative_preds": "sa mạc,hoang mạc,làm rỗng,đổ ra",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chất lỏng tương ứng với kiến thức, thì sự làm rỗng tương ứng với ...?."
+    },
+    {
+        "id": 245,
+        "analogy": "Nếu chất lỏng tương ứng với kiến thức, thì hồ bơi tương ứng với ...?.",
+        "true_preds": [
+            "hồ bơi",
+            "bể chứa"
+        ],
+        "src_word": "kho lưu trữ",
+        "alternative_preds": "bể chứa",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chất lỏng tương ứng với kiến thức, thì hồ bơi tương ứng với ...?."
+    },
+    {
+        "id": 246,
+        "analogy": "Nếu chất lỏng tương ứng với kiến thức, thì hồ bơi tương ứng với ...?.",
+        "true_preds": [
+            "hồ bơi",
+            "bể chứa"
+        ],
+        "src_word": "sách",
+        "alternative_preds": "bể chứa",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chất lỏng tương ứng với kiến thức, thì hồ bơi tương ứng với ...?."
+    },
+    {
+        "id": 247,
+        "analogy": "Nếu săn bắt tương ứng với nghiên cứu, thì con mồi tương ứng với ...?.",
+        "true_preds": [
+            "con mồi",
+            "động vật"
+        ],
+        "src_word": "ý tưởng",
+        "alternative_preds": "động vật",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu săn bắt tương ứng với nghiên cứu, thì con mồi tương ứng với ...?."
+    },
+    {
+        "id": 248,
+        "analogy": "Nếu săn bắt tương ứng với nghiên cứu, thì con mồi tương ứng với ...?.",
+        "true_preds": [
+            "con mồi",
+            "động vật"
+        ],
+        "src_word": "thông tin",
+        "alternative_preds": "động vật",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu săn bắt tương ứng với nghiên cứu, thì con mồi tương ứng với ...?."
+    },
+    {
+        "id": 249,
+        "analogy": "Nếu săn bắt tương ứng với nghiên cứu, thì săn giết tương ứng với ...?.",
+        "true_preds": [
+            "săn giết",
+            "giết chết"
+        ],
+        "src_word": "tìm thấy",
+        "alternative_preds": "giết chết",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu săn bắt tương ứng với nghiên cứu, thì săn giết tương ứng với ...?."
+    },
+    {
+        "id": 250,
+        "analogy": "Nếu săn bắt tương ứng với nghiên cứu, thì cánh đồng tương ứng với ...?.",
+        "true_preds": [
+            "cánh đồng"
+        ],
+        "src_word": "phòng thí nghiệm",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu săn bắt tương ứng với nghiên cứu, thì cánh đồng tương ứng với ...?."
+    },
+    {
+        "id": 251,
+        "analogy": "Nếu săn bắt tương ứng với nghiên cứu, thì thợ săn tương ứng với ...?.",
+        "true_preds": [
+            "thợ săn"
+        ],
+        "src_word": "nhà nghiên cứu",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu săn bắt tương ứng với nghiên cứu, thì thợ săn tương ứng với ...?."
+    },
+    {
+        "id": 252,
+        "analogy": "Nếu săn bắt tương ứng với nghiên cứu, thì vũ khí tương ứng với ...?.",
+        "true_preds": [
+            "vũ khí"
+        ],
+        "src_word": "dụng cụ",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu săn bắt tương ứng với nghiên cứu, thì vũ khí tương ứng với ...?."
+    },
+    {
+        "id": 253,
+        "analogy": "Nếu săn bắt tương ứng với việc kinh doanh, thì con mồi tương ứng với ...?.",
+        "true_preds": [
+            "con mồi"
+        ],
+        "src_word": "khách hàng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu săn bắt tương ứng với việc kinh doanh, thì con mồi tương ứng với ...?."
+    },
+    {
+        "id": 254,
+        "analogy": "Nếu săn bắt tương ứng với việc kinh doanh, thì con mồi tương ứng với ...?.",
+        "true_preds": [
+            "con mồi"
+        ],
+        "src_word": "tiền bạc",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu săn bắt tương ứng với việc kinh doanh, thì con mồi tương ứng với ...?."
+    },
+    {
+        "id": 255,
+        "analogy": "Nếu săn bắt tương ứng với việc kinh doanh, thì con mồi tương ứng với ...?.",
+        "true_preds": [
+            "con mồi"
+        ],
+        "src_word": "lợi nhuận",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu săn bắt tương ứng với việc kinh doanh, thì con mồi tương ứng với ...?."
+    },
+    {
+        "id": 256,
+        "analogy": "Nếu săn bắt tương ứng với việc kinh doanh, thì cánh đồng tương ứng với ...?.",
+        "true_preds": [
+            "cánh đồng"
+        ],
+        "src_word": "thị trường",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu săn bắt tương ứng với việc kinh doanh, thì cánh đồng tương ứng với ...?."
+    },
+    {
+        "id": 257,
+        "analogy": "Nếu săn bắt tương ứng với việc kinh doanh, thì thợ săn tương ứng với ...?.",
+        "true_preds": [
+            "thợ săn"
+        ],
+        "src_word": "doanh nhân",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu săn bắt tương ứng với việc kinh doanh, thì thợ săn tương ứng với ...?."
+    },
+    {
+        "id": 258,
+        "analogy": "Nếu săn bắt tương ứng với việc kinh doanh, thì vũ khí tương ứng với ...?.",
+        "true_preds": [
+            "vũ khí"
+        ],
+        "src_word": "sản phẩm",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu săn bắt tương ứng với việc kinh doanh, thì vũ khí tương ứng với ...?."
+    },
+    {
+        "id": 259,
+        "analogy": "Nếu thuyền tương ứng với kết hôn, thì hành khách tương ứng với ...?.",
+        "true_preds": [
+            "hành khách",
+            "thủy thủ",
+            "thuyền trưởng"
+        ],
+        "src_word": "vợ chồng",
+        "alternative_preds": "thủy thủ,thuyền trưởng",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu thuyền tương ứng với kết hôn, thì hành khách tương ứng với ...?."
+    },
+    {
+        "id": 260,
+        "analogy": "Nếu thuyền tương ứng với kết hôn, thì đắm tàu tương ứng với ...?.",
+        "true_preds": [
+            "đắm tàu"
+        ],
+        "src_word": "ly hôn",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu thuyền tương ứng với kết hôn, thì đắm tàu tương ứng với ...?."
+    },
+    {
+        "id": 261,
+        "analogy": "Nếu thuyền tương ứng với kết hôn, thì bão tương ứng với ...?.",
+        "true_preds": [
+            "bão"
+        ],
+        "src_word": "cãi nhau",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu thuyền tương ứng với kết hôn, thì bão tương ứng với ...?."
+    },
+    {
+        "id": 262,
+        "analogy": "Nếu thuyền tương ứng với kết hôn, thì cơn bão tương ứng với ...?.",
+        "true_preds": [
+            "cơn bão"
+        ],
+        "src_word": "sự tức giận",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu thuyền tương ứng với kết hôn, thì cơn bão tương ứng với ...?."
+    },
+    {
+        "id": 263,
+        "analogy": "Nếu thuyền tương ứng với kết hôn, thì cánh buồm tương ứng với ...?.",
+        "true_preds": [
+            "cánh buồm",
+            "gió"
+        ],
+        "src_word": "niềm hạnh phúc",
+        "alternative_preds": "gió",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu thuyền tương ứng với kết hôn, thì cánh buồm tương ứng với ...?."
+    },
+    {
+        "id": 264,
+        "analogy": "Nếu thuyền tương ứng với kết hôn, thì cánh buồm tương ứng với ...?.",
+        "true_preds": [
+            "cánh buồm",
+            "gió"
+        ],
+        "src_word": "yêu",
+        "alternative_preds": "gió",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu thuyền tương ứng với kết hôn, thì cánh buồm tương ứng với ...?."
+    },
+    {
+        "id": 265,
+        "analogy": "Nếu thuyền tương ứng với kết hôn, thì tảng đá tương ứng với ...?.",
+        "true_preds": [
+            "tảng đá",
+            "cản trở"
+        ],
+        "src_word": "ngoại tình",
+        "alternative_preds": "cản trở",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu thuyền tương ứng với kết hôn, thì tảng đá tương ứng với ...?."
+    },
+    {
+        "id": 266,
+        "analogy": "Nếu thuyền tương ứng với kết hôn, thì đá tương ứng với ...?.",
+        "true_preds": [
+            "đá"
+        ],
+        "src_word": "vấn đề",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu thuyền tương ứng với kết hôn, thì đá tương ứng với ...?."
+    },
+    {
+        "id": 267,
+        "analogy": "Nếu thuyền tương ứng với kết hôn, thì bến neo tương ứng với ...?.",
+        "true_preds": [
+            "bến neo",
+            "bến tàu",
+            "bến cảng",
+            "nơi đỗ"
+        ],
+        "src_word": "ngôi nhà",
+        "alternative_preds": "bến tàu,bến cảng,nơi đỗ",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu thuyền tương ứng với kết hôn, thì bến neo tương ứng với ...?."
+    },
+    {
+        "id": 268,
+        "analogy": "Nếu chiến tranh tương ứng với lý lẽ, thì chiến trường tương ứng với ...?.",
+        "true_preds": [
+            "chiến trường"
+        ],
+        "src_word": "đề tài",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với lý lẽ, thì chiến trường tương ứng với ...?."
+    },
+    {
+        "id": 269,
+        "analogy": "Nếu chiến tranh tương ứng với lý lẽ, thì chiến binh tương ứng với ...?.",
+        "true_preds": [
+            "chiến binh"
+        ],
+        "src_word": "người tranh luận",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với lý lẽ, thì chiến binh tương ứng với ...?."
+    },
+    {
+        "id": 270,
+        "analogy": "Nếu chiến tranh tương ứng với lý lẽ, thì vị trí tương ứng với ...?.",
+        "true_preds": [
+            "vị trí"
+        ],
+        "src_word": "lời tuyên bố",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với lý lẽ, thì vị trí tương ứng với ...?."
+    },
+    {
+        "id": 271,
+        "analogy": "Nếu chiến tranh tương ứng với lý lẽ, thì tấn công tương ứng với ...?.",
+        "true_preds": [
+            "tấn công"
+        ],
+        "src_word": "chỉ trích",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với lý lẽ, thì tấn công tương ứng với ...?."
+    },
+    {
+        "id": 272,
+        "analogy": "Nếu chiến tranh tương ứng với lý lẽ, thì điều động tương ứng với ...?.",
+        "true_preds": [
+            "điều động"
+        ],
+        "src_word": "tu từ học",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với lý lẽ, thì điều động tương ứng với ...?."
+    },
+    {
+        "id": 273,
+        "analogy": "Nếu chiến tranh tương ứng với lý lẽ, thì rút lui tương ứng với ...?.",
+        "true_preds": [
+            "rút lui"
+        ],
+        "src_word": "sự rút lại",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với lý lẽ, thì rút lui tương ứng với ...?."
+    },
+    {
+        "id": 274,
+        "analogy": "Nếu chiến tranh tương ứng với lý lẽ, thì đầu hàng tương ứng với ...?.",
+        "true_preds": [
+            "đầu hàng"
+        ],
+        "src_word": "sự mất mát",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với lý lẽ, thì đầu hàng tương ứng với ...?."
+    },
+    {
+        "id": 275,
+        "analogy": "Nếu chiến tranh tương ứng với lý lẽ, thì chiến thắng tương ứng với ...?.",
+        "true_preds": [
+            "chiến thắng"
+        ],
+        "src_word": "thắng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với lý lẽ, thì chiến thắng tương ứng với ...?."
+    },
+    {
+        "id": 276,
+        "analogy": "Nếu tàu thủy tương ứng với quốc gia, thì thuyền trưởng tương ứng với ...?.",
+        "true_preds": [
+            "thuyền trưởng"
+        ],
+        "src_word": "chủ tịch",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu tàu thủy tương ứng với quốc gia, thì thuyền trưởng tương ứng với ...?."
+    },
+    {
+        "id": 277,
+        "analogy": "Nếu tàu thủy tương ứng với quốc gia, thì phi hành đoàn tương ứng với ...?.",
+        "true_preds": [
+            "phi hành đoàn"
+        ],
+        "src_word": "đại hội",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu tàu thủy tương ứng với quốc gia, thì phi hành đoàn tương ứng với ...?."
+    },
+    {
+        "id": 278,
+        "analogy": "Nếu tàu thủy tương ứng với quốc gia, thì hành khách tương ứng với ...?.",
+        "true_preds": [
+            "hành khách"
+        ],
+        "src_word": "công dân",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu tàu thủy tương ứng với quốc gia, thì hành khách tương ứng với ...?."
+    },
+    {
+        "id": 279,
+        "analogy": "Nếu tàu thủy tương ứng với quốc gia, thì cơn bão tương ứng với ...?.",
+        "true_preds": [
+            "cơn bão",
+            "bão"
+        ],
+        "src_word": "vấn đề",
+        "alternative_preds": "bão",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu tàu thủy tương ứng với quốc gia, thì cơn bão tương ứng với ...?."
+    },
+    {
+        "id": 280,
+        "analogy": "Nếu tàu thủy tương ứng với quốc gia, thì dự báo tương ứng với ...?.",
+        "true_preds": [
+            "dự báo"
+        ],
+        "src_word": "triển vọng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu tàu thủy tương ứng với quốc gia, thì dự báo tương ứng với ...?."
+    },
+    {
+        "id": 281,
+        "analogy": "Nếu gia đình tương ứng với quốc gia, thì bố tương ứng với ...?.",
+        "true_preds": [
+            "bố",
+            "luật lệ"
+        ],
+        "src_word": "pháp luật",
+        "alternative_preds": "luật lệ",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu gia đình tương ứng với quốc gia, thì bố tương ứng với ...?."
+    },
+    {
+        "id": 282,
+        "analogy": "Nếu gia đình tương ứng với quốc gia, thì những đứa trẻ tương ứng với ...?.",
+        "true_preds": [
+            "những đứa trẻ",
+            "đứa trẻ",
+            "thành viên"
+        ],
+        "src_word": "công chúng",
+        "alternative_preds": "đứa trẻ,thành viên",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu gia đình tương ứng với quốc gia, thì những đứa trẻ tương ứng với ...?."
+    },
+    {
+        "id": 283,
+        "analogy": "Nếu gia đình tương ứng với quốc gia, thì sự bất tuân tương ứng với ...?.",
+        "true_preds": [
+            "sự bất tuân"
+        ],
+        "src_word": "tội phạm",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu gia đình tương ứng với quốc gia, thì sự bất tuân tương ứng với ...?."
+    },
+    {
+        "id": 284,
+        "analogy": "Nếu gia đình tương ứng với quốc gia, thì hình phạt tương ứng với ...?.",
+        "true_preds": [
+            "hình phạt",
+            "trừng trị"
+        ],
+        "src_word": "sự giam cầm",
+        "alternative_preds": "trừng trị",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu gia đình tương ứng với quốc gia, thì hình phạt tương ứng với ...?."
+    },
+    {
+        "id": 285,
+        "analogy": "Nếu gia đình tương ứng với quốc gia, thì nuôi dưỡng tương ứng với ...?.",
+        "true_preds": [
+            "nuôi dưỡng"
+        ],
+        "src_word": "sự giúp đỡ",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu gia đình tương ứng với quốc gia, thì nuôi dưỡng tương ứng với ...?."
+    },
+    {
+        "id": 286,
+        "analogy": "Nếu nghề nông tương ứng với đức tin, thì người chăn nuôi tương ứng với ...?.",
+        "true_preds": [
+            "người chăn nuôi",
+            "người nông dân",
+            "nông dân"
+        ],
+        "src_word": "giáo hoàng",
+        "alternative_preds": "người nông dân,nông dân",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nghề nông tương ứng với đức tin, thì người chăn nuôi tương ứng với ...?."
+    },
+    {
+        "id": 287,
+        "analogy": "Nếu nghề nông tương ứng với đức tin, thì con cừu tương ứng với ...?.",
+        "true_preds": [
+            "con cừu"
+        ],
+        "src_word": "tín đồ",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nghề nông tương ứng với đức tin, thì con cừu tương ứng với ...?."
+    },
+    {
+        "id": 288,
+        "analogy": "Nếu nghề nông tương ứng với đức tin, thì sự thành thạo tương ứng với ...?.",
+        "true_preds": [
+            "sự thành thạo"
+        ],
+        "src_word": "sự thông suốt",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nghề nông tương ứng với đức tin, thì sự thành thạo tương ứng với ...?."
+    },
+    {
+        "id": 289,
+        "analogy": "Nếu nghề nông tương ứng với đức tin, thì giết mổ tương ứng với ...?.",
+        "true_preds": [
+            "giết mổ"
+        ],
+        "src_word": "sự chuộc tội",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nghề nông tương ứng với đức tin, thì giết mổ tương ứng với ...?."
+    },
+    {
+        "id": 290,
+        "analogy": "Nếu nghề nông tương ứng với đức tin, thì bầy đàn tương ứng với ...?.",
+        "true_preds": [
+            "bầy đàn"
+        ],
+        "src_word": "giáo đoàn",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nghề nông tương ứng với đức tin, thì bầy đàn tương ứng với ...?."
+    },
+    {
+        "id": 291,
+        "analogy": "Nếu thú vật tương ứng với tội phạm, thì thú vật tương ứng với ...?.",
+        "true_preds": [
+            "thú vật"
+        ],
+        "src_word": "người phạm tội",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu thú vật tương ứng với tội phạm, thì thú vật tương ứng với ...?."
+    },
+    {
+        "id": 292,
+        "analogy": "Nếu thú vật tương ứng với tội phạm, thì con mồi tương ứng với ...?.",
+        "true_preds": [
+            "con mồi"
+        ],
+        "src_word": "nạn nhân",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu thú vật tương ứng với tội phạm, thì con mồi tương ứng với ...?."
+    },
+    {
+        "id": 293,
+        "analogy": "Nếu thú vật tương ứng với tội phạm, thì chiếm đoạt tương ứng với ...?.",
+        "true_preds": [
+            "chiếm đoạt",
+            "chiếm lấy"
+        ],
+        "src_word": "bắt giữ",
+        "alternative_preds": "chiếm lấy",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu thú vật tương ứng với tội phạm, thì chiếm đoạt tương ứng với ...?."
+    },
+    {
+        "id": 294,
+        "analogy": "Nếu thú vật tương ứng với tội phạm, thì lồng tương ứng với ...?.",
+        "true_preds": [
+            "lồng",
+            "lồng nhốt"
+        ],
+        "src_word": "nhà giam",
+        "alternative_preds": "lồng nhốt",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu thú vật tương ứng với tội phạm, thì lồng tương ứng với ...?."
+    },
+    {
+        "id": 295,
+        "analogy": "Nếu thú vật tương ứng với tội phạm, thì cuộc săn bắt tương ứng với ...?.",
+        "true_preds": [
+            "cuộc săn bắt",
+            "săn lùng"
+        ],
+        "src_word": "cuộc điều tra",
+        "alternative_preds": "săn lùng",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu thú vật tương ứng với tội phạm, thì cuộc săn bắt tương ứng với ...?."
+    },
+    {
+        "id": 296,
+        "analogy": "Nếu thú vật tương ứng với tội phạm, thì sự giết tương ứng với ...?.",
+        "true_preds": [
+            "sự giết",
+            "giết chết"
+        ],
+        "src_word": "sự hành quyết",
+        "alternative_preds": "giết chết",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu thú vật tương ứng với tội phạm, thì sự giết tương ứng với ...?."
+    },
+    {
+        "id": 297,
+        "analogy": "Nếu vi-rút tương ứng với tội phạm, thì sự bùng phát tương ứng với ...?.",
+        "true_preds": [
+            "sự bùng phát",
+            "sự nhiễm trùng"
+        ],
+        "src_word": "chuỗi phạm tội",
+        "alternative_preds": "sự nhiễm trùng",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu vi-rút tương ứng với tội phạm, thì sự bùng phát tương ứng với ...?."
+    },
+    {
+        "id": 298,
+        "analogy": "Nếu vi-rút tương ứng với tội phạm, thì bệnh dịch tương ứng với ...?.",
+        "true_preds": [
+            "bệnh dịch"
+        ],
+        "src_word": "lây lan",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu vi-rút tương ứng với tội phạm, thì bệnh dịch tương ứng với ...?."
+    },
+    {
+        "id": 299,
+        "analogy": "Nếu vi-rút tương ứng với tội phạm, thì tiêm chủng tương ứng với ...?.",
+        "true_preds": [
+            "tiêm chủng"
+        ],
+        "src_word": "thông tin",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu vi-rút tương ứng với tội phạm, thì tiêm chủng tương ứng với ...?."
+    },
+    {
+        "id": 300,
+        "analogy": "Nếu vi-rút tương ứng với tội phạm, thì phòng ngừa tương ứng với ...?.",
+        "true_preds": [
+            "phòng ngừa"
+        ],
+        "src_word": "giáo dục",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu vi-rút tương ứng với tội phạm, thì phòng ngừa tương ứng với ...?."
+    },
+    {
+        "id": 301,
+        "analogy": "Nếu vi-rút tương ứng với tội phạm, thì dấu hiệu tương ứng với ...?.",
+        "true_preds": [
+            "dấu hiệu",
+            "chỉ dấu",
+            "tiền thân"
+        ],
+        "src_word": "nghèo",
+        "alternative_preds": "chỉ dấu,tiền thân",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu vi-rút tương ứng với tội phạm, thì dấu hiệu tương ứng với ...?."
+    },
+    {
+        "id": 302,
+        "analogy": "Nếu trận đánh tương ứng với sự ốm yếu, thì chiến binh tương ứng với ...?.",
+        "true_preds": [
+            "chiến binh"
+        ],
+        "src_word": "bệnh nhân",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trận đánh tương ứng với sự ốm yếu, thì chiến binh tương ứng với ...?."
+    },
+    {
+        "id": 303,
+        "analogy": "Nếu trận đánh tương ứng với sự ốm yếu, thì kẻ thù tương ứng với ...?.",
+        "true_preds": [
+            "kẻ thù"
+        ],
+        "src_word": "bệnh tật",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trận đánh tương ứng với sự ốm yếu, thì kẻ thù tương ứng với ...?."
+    },
+    {
+        "id": 304,
+        "analogy": "Nếu trận đánh tương ứng với sự ốm yếu, thì vũ khí tương ứng với ...?.",
+        "true_preds": [
+            "vũ khí"
+        ],
+        "src_word": "thuốc",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trận đánh tương ứng với sự ốm yếu, thì vũ khí tương ứng với ...?."
+    },
+    {
+        "id": 305,
+        "analogy": "Nếu trận đánh tương ứng với sự ốm yếu, thì chiến thắng tương ứng với ...?.",
+        "true_preds": [
+            "chiến thắng"
+        ],
+        "src_word": "khoẻ mạnh",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trận đánh tương ứng với sự ốm yếu, thì chiến thắng tương ứng với ...?."
+    },
+    {
+        "id": 306,
+        "analogy": "Nếu trận đánh tương ứng với sự ốm yếu, thì đầu hàng tương ứng với ...?.",
+        "true_preds": [
+            "đầu hàng"
+        ],
+        "src_word": "cái chết",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trận đánh tương ứng với sự ốm yếu, thì đầu hàng tương ứng với ...?."
+    },
+    {
+        "id": 307,
+        "analogy": "Nếu hành trình tương ứng với sự ốm yếu, thì lữ khách tương ứng với ...?.",
+        "true_preds": [
+            "lữ khách",
+            "người du lịch"
+        ],
+        "src_word": "kiên nhẫn",
+        "alternative_preds": "người du lịch",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự ốm yếu, thì lữ khách tương ứng với ...?."
+    },
+    {
+        "id": 308,
+        "analogy": "Nếu hành trình tương ứng với sự ốm yếu, thì phương tiện tương ứng với ...?.",
+        "true_preds": [
+            "phương tiện"
+        ],
+        "src_word": "vi-rút",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự ốm yếu, thì phương tiện tương ứng với ...?."
+    },
+    {
+        "id": 309,
+        "analogy": "Nếu hành trình tương ứng với sự ốm yếu, thì phương tiện tương ứng với ...?.",
+        "true_preds": [
+            "phương tiện"
+        ],
+        "src_word": "bệnh dịch",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự ốm yếu, thì phương tiện tương ứng với ...?."
+    },
+    {
+        "id": 310,
+        "analogy": "Nếu hành trình tương ứng với sự ốm yếu, thì trạm dừng tương ứng với ...?.",
+        "true_preds": [
+            "trạm dừng"
+        ],
+        "src_word": "chẩn đoán",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự ốm yếu, thì trạm dừng tương ứng với ...?."
+    },
+    {
+        "id": 311,
+        "analogy": "Nếu hành trình tương ứng với sự ốm yếu, thì trạm dừng tương ứng với ...?.",
+        "true_preds": [
+            "trạm dừng",
+            "dừng lại"
+        ],
+        "src_word": "sự thuyên giảm",
+        "alternative_preds": "dừng lại",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự ốm yếu, thì trạm dừng tương ứng với ...?."
+    },
+    {
+        "id": 312,
+        "analogy": "Nếu hành trình tương ứng với sự ốm yếu, thì con đường tương ứng với ...?.",
+        "true_preds": [
+            "con đường"
+        ],
+        "src_word": "diễn tiến",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự ốm yếu, thì con đường tương ứng với ...?."
+    },
+    {
+        "id": 313,
+        "analogy": "Nếu hành trình tương ứng với sự ốm yếu, thì cột mốc tương ứng với ...?.",
+        "true_preds": [
+            "cột mốc"
+        ],
+        "src_word": "tình trạng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự ốm yếu, thì cột mốc tương ứng với ...?."
+    },
+    {
+        "id": 314,
+        "analogy": "Nếu hành trình tương ứng với sự ốm yếu, thì điểm đến tương ứng với ...?.",
+        "true_preds": [
+            "điểm đến"
+        ],
+        "src_word": "cái chết",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự ốm yếu, thì điểm đến tương ứng với ...?."
+    },
+    {
+        "id": 315,
+        "analogy": "Nếu hành trình tương ứng với sự ốm yếu, thì điểm đến tương ứng với ...?.",
+        "true_preds": [
+            "điểm đến"
+        ],
+        "src_word": "khỏe mạnh",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự ốm yếu, thì điểm đến tương ứng với ...?."
+    },
+    {
+        "id": 316,
+        "analogy": "Nếu hành trình tương ứng với sự ốm yếu, thì nhiên liệu tương ứng với ...?.",
+        "true_preds": [
+            "nhiên liệu"
+        ],
+        "src_word": "sự nhiễm trùng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự ốm yếu, thì nhiên liệu tương ứng với ...?."
+    },
+    {
+        "id": 317,
+        "analogy": "Nếu toà nhà tương ứng với lý thuyết, thì nền móng tương ứng với ...?.",
+        "true_preds": [
+            "nền móng",
+            "nền tảng",
+            "móng"
+        ],
+        "src_word": "tiên đề",
+        "alternative_preds": "nền tảng,móng",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu toà nhà tương ứng với lý thuyết, thì nền móng tương ứng với ...?."
+    },
+    {
+        "id": 318,
+        "analogy": "Nếu toà nhà tương ứng với lý thuyết, thì khung tương ứng với ...?.",
+        "true_preds": [
+            "khung",
+            "bộ khung"
+        ],
+        "src_word": "định đề",
+        "alternative_preds": "bộ khung",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu toà nhà tương ứng với lý thuyết, thì khung tương ứng với ...?."
+    },
+    {
+        "id": 319,
+        "analogy": "Nếu toà nhà tương ứng với lý thuyết, thì khung tương ứng với ...?.",
+        "true_preds": [
+            "khung",
+            "trụ chống đỡ",
+            "cột trụ"
+        ],
+        "src_word": "lập luận logic",
+        "alternative_preds": "trụ chống đỡ,cột trụ",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu toà nhà tương ứng với lý thuyết, thì khung tương ứng với ...?."
+    },
+    {
+        "id": 320,
+        "analogy": "Nếu toà nhà tương ứng với lý thuyết, thì kiến trúc sư tương ứng với ...?.",
+        "true_preds": [
+            "kiến trúc sư"
+        ],
+        "src_word": "nhà khoa học",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu toà nhà tương ứng với lý thuyết, thì kiến trúc sư tương ứng với ...?."
+    },
+    {
+        "id": 321,
+        "analogy": "Nếu hành trình tương ứng với tình yêu, thì lữ khách tương ứng với ...?.",
+        "true_preds": [
+            "lữ khách",
+            "người du lịch"
+        ],
+        "src_word": "người yêu",
+        "alternative_preds": "người du lịch",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với tình yêu, thì lữ khách tương ứng với ...?."
+    },
+    {
+        "id": 322,
+        "analogy": "Nếu hành trình tương ứng với tình yêu, thì con đường tương ứng với ...?.",
+        "true_preds": [
+            "con đường",
+            "phương tiện"
+        ],
+        "src_word": "mối quan hệ",
+        "alternative_preds": "phương tiện",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với tình yêu, thì con đường tương ứng với ...?."
+    },
+    {
+        "id": 323,
+        "analogy": "Nếu hành trình tương ứng với tình yêu, thì điểm đến tương ứng với ...?.",
+        "true_preds": [
+            "điểm đến"
+        ],
+        "src_word": "sự hạnh phúc",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với tình yêu, thì điểm đến tương ứng với ...?."
+    },
+    {
+        "id": 324,
+        "analogy": "Nếu hành trình tương ứng với tình yêu, thì điểm đến tương ứng với ...?.",
+        "true_preds": [
+            "điểm đến",
+            "trạm dừng"
+        ],
+        "src_word": "sự chia ly",
+        "alternative_preds": "trạm dừng",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với tình yêu, thì điểm đến tương ứng với ...?."
+    },
+    {
+        "id": 325,
+        "analogy": "Nếu hành trình tương ứng với tình yêu, thì tiến triển tương ứng với ...?.",
+        "true_preds": [
+            "tiến triển"
+        ],
+        "src_word": "sự phát triển",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với tình yêu, thì tiến triển tương ứng với ...?."
+    },
+    {
+        "id": 326,
+        "analogy": "Nếu hành trình tương ứng với tình yêu, thì cột mốc tương ứng với ...?.",
+        "true_preds": [
+            "cột mốc"
+        ],
+        "src_word": "tình trạng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với tình yêu, thì cột mốc tương ứng với ...?."
+    },
+    {
+        "id": 327,
+        "analogy": "Nếu hành trình tương ứng với tình yêu, thì trở ngại tương ứng với ...?.",
+        "true_preds": [
+            "trở ngại"
+        ],
+        "src_word": "khó khăn",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với tình yêu, thì trở ngại tương ứng với ...?."
+    },
+    {
+        "id": 328,
+        "analogy": "Nếu máy tính tương ứng với tâm trí, thì phần cứng tương ứng với ...?.",
+        "true_preds": [
+            "phần cứng"
+        ],
+        "src_word": "não",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy tính tương ứng với tâm trí, thì phần cứng tương ứng với ...?."
+    },
+    {
+        "id": 329,
+        "analogy": "Nếu máy tính tương ứng với tâm trí, thì phần cứng tương ứng với ...?.",
+        "true_preds": [
+            "phần cứng",
+            "dây điện"
+        ],
+        "src_word": "tế bào thần kinh",
+        "alternative_preds": "dây điện",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy tính tương ứng với tâm trí, thì phần cứng tương ứng với ...?."
+    },
+    {
+        "id": 330,
+        "analogy": "Nếu máy tính tương ứng với tâm trí, thì phần mềm tương ứng với ...?.",
+        "true_preds": [
+            "phần mềm"
+        ],
+        "src_word": "chức năng",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy tính tương ứng với tâm trí, thì phần mềm tương ứng với ...?."
+    },
+    {
+        "id": 331,
+        "analogy": "Nếu máy tính tương ứng với tâm trí, thì vi xử lý tương ứng với ...?.",
+        "true_preds": [
+            "vi xử lý",
+            "CPU",
+            "bộ xử lý"
+        ],
+        "src_word": "suy nghĩ ý thức",
+        "alternative_preds": "CPU,bộ xử lý",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy tính tương ứng với tâm trí, thì vi xử lý tương ứng với ...?."
+    },
+    {
+        "id": 332,
+        "analogy": "Nếu máy tính tương ứng với tâm trí, thì RAM tương ứng với ...?.",
+        "true_preds": [
+            "RAM",
+            "bộ nhớ truy xuất",
+            "bộ nhớ tạm",
+            "bộ nhớ"
+        ],
+        "src_word": "ký ức",
+        "alternative_preds": "bộ nhớ truy xuất,bộ nhớ tạm,bộ nhớ",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy tính tương ứng với tâm trí, thì RAM tương ứng với ...?."
+    },
+    {
+        "id": 333,
+        "analogy": "Nếu máy tính tương ứng với tâm trí, thì dữ liệu tương ứng với ...?.",
+        "true_preds": [
+            "dữ liệu"
+        ],
+        "src_word": "đầu vào",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu máy tính tương ứng với tâm trí, thì dữ liệu tương ứng với ...?."
+    },
+    {
+        "id": 334,
+        "analogy": "Nếu đồ ăn tương ứng với ý tưởng, thì sự thèm ăn tương ứng với ...?.",
+        "true_preds": [
+            "sự thèm ăn",
+            "sự đói"
+        ],
+        "src_word": "sự tò mò",
+        "alternative_preds": "sự đói",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu đồ ăn tương ứng với ý tưởng, thì sự thèm ăn tương ứng với ...?."
+    },
+    {
+        "id": 335,
+        "analogy": "Nếu đồ ăn tương ứng với ý tưởng, thì hương vị tương ứng với ...?.",
+        "true_preds": [
+            "hương vị"
+        ],
+        "src_word": "sự thú vị",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu đồ ăn tương ứng với ý tưởng, thì hương vị tương ứng với ...?."
+    },
+    {
+        "id": 336,
+        "analogy": "Nếu đồ ăn tương ứng với ý tưởng, thì sự nấu tương ứng với ...?.",
+        "true_preds": [
+            "sự nấu"
+        ],
+        "src_word": "sự suy nghĩ",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu đồ ăn tương ứng với ý tưởng, thì sự nấu tương ứng với ...?."
+    },
+    {
+        "id": 337,
+        "analogy": "Nếu đồ ăn tương ứng với ý tưởng, thì sự tươi tương ứng với ...?.",
+        "true_preds": [
+            "sự tươi"
+        ],
+        "src_word": "tính nguyên bản",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu đồ ăn tương ứng với ý tưởng, thì sự tươi tương ứng với ...?."
+    },
+    {
+        "id": 338,
+        "analogy": "Nếu đồ ăn tương ứng với ý tưởng, thì sự cũ tương ứng với ...?.",
+        "true_preds": [
+            "sự cũ",
+            "sự hỏng",
+            "sự ôi thiu"
+        ],
+        "src_word": "sự không thích hợp",
+        "alternative_preds": "sự hỏng,sự ôi thiu",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu đồ ăn tương ứng với ý tưởng, thì sự cũ tương ứng với ...?."
+    },
+    {
+        "id": 339,
+        "analogy": "Nếu đồ ăn tương ứng với ý tưởng, thì sự nêm nếm gia vị tương ứng với ...?.",
+        "true_preds": [
+            "sự nêm nếm gia vị",
+            "sự nêm nếm"
+        ],
+        "src_word": "sự khiêu khích",
+        "alternative_preds": "sự nêm nếm",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu đồ ăn tương ứng với ý tưởng, thì sự nêm nếm gia vị tương ứng với ...?."
+    },
+    {
+        "id": 340,
+        "analogy": "Nếu đồ ăn tương ứng với ý tưởng, thì dinh dưỡng tương ứng với ...?.",
+        "true_preds": [
+            "dinh dưỡng"
+        ],
+        "src_word": "học hỏi",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu đồ ăn tương ứng với ý tưởng, thì dinh dưỡng tương ứng với ...?."
+    },
+    {
+        "id": 341,
+        "analogy": "Nếu sự đói tương ứng với tham vọng, thì đồ ăn tương ứng với ...?.",
+        "true_preds": [
+            "đồ ăn",
+            "dinh dưỡng"
+        ],
+        "src_word": "sự công nhận",
+        "alternative_preds": "dinh dưỡng",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự đói tương ứng với tham vọng, thì đồ ăn tương ứng với ...?."
+    },
+    {
+        "id": 342,
+        "analogy": "Nếu sự đói tương ứng với tham vọng, thì đồ ăn tương ứng với ...?.",
+        "true_preds": [
+            "đồ ăn"
+        ],
+        "src_word": "sự nuôi dưỡng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự đói tương ứng với tham vọng, thì đồ ăn tương ứng với ...?."
+    },
+    {
+        "id": 343,
+        "analogy": "Nếu sự đói tương ứng với tham vọng, thì sự no đủ tương ứng với ...?.",
+        "true_preds": [
+            "sự no đủ"
+        ],
+        "src_word": "thành tựu",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự đói tương ứng với tham vọng, thì sự no đủ tương ứng với ...?."
+    },
+    {
+        "id": 344,
+        "analogy": "Nếu sự đói tương ứng với tham vọng, thì sự no đủ tương ứng với ...?.",
+        "true_preds": [
+            "sự no đủ"
+        ],
+        "src_word": "sự tự mãn",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự đói tương ứng với tham vọng, thì sự no đủ tương ứng với ...?."
+    },
+    {
+        "id": 345,
+        "analogy": "Nếu sự đói tương ứng với tham vọng, thì sự khan hiếm tương ứng với ...?.",
+        "true_preds": [
+            "sự khan hiếm"
+        ],
+        "src_word": "sự cạnh tranh",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự đói tương ứng với tham vọng, thì sự khan hiếm tương ứng với ...?."
+    },
+    {
+        "id": 346,
+        "analogy": "Nếu sự đói tương ứng với tham vọng, thì nạn đói tương ứng với ...?.",
+        "true_preds": [
+            "nạn đói"
+        ],
+        "src_word": "sự thất bại",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự đói tương ứng với tham vọng, thì nạn đói tương ứng với ...?."
+    },
+    {
+        "id": 347,
+        "analogy": "Nếu sự tán tỉnh tương ứng với chính trị, thì người cầu hôn tương ứng với ...?.",
+        "true_preds": [
+            "người cầu hôn"
+        ],
+        "src_word": "đương nhiệm",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự tán tỉnh tương ứng với chính trị, thì người cầu hôn tương ứng với ...?."
+    },
+    {
+        "id": 348,
+        "analogy": "Nếu sự tán tỉnh tương ứng với chính trị, thì người cầu hôn tương ứng với ...?.",
+        "true_preds": [
+            "người cầu hôn"
+        ],
+        "src_word": "chính trị gia",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự tán tỉnh tương ứng với chính trị, thì người cầu hôn tương ứng với ...?."
+    },
+    {
+        "id": 349,
+        "analogy": "Nếu sự tán tỉnh tương ứng với chính trị, thì đàn bà tương ứng với ...?.",
+        "true_preds": [
+            "đàn bà"
+        ],
+        "src_word": "công chúng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự tán tỉnh tương ứng với chính trị, thì đàn bà tương ứng với ...?."
+    },
+    {
+        "id": 350,
+        "analogy": "Nếu sự tán tỉnh tương ứng với chính trị, thì đối thủ tương ứng với ...?.",
+        "true_preds": [
+            "đối thủ"
+        ],
+        "src_word": "người thách đấu",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự tán tỉnh tương ứng với chính trị, thì đối thủ tương ứng với ...?."
+    },
+    {
+        "id": 351,
+        "analogy": "Nếu sự tán tỉnh tương ứng với chính trị, thì đang ve vãn tương ứng với ...?.",
+        "true_preds": [
+            "đang ve vãn"
+        ],
+        "src_word": "vận động",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự tán tỉnh tương ứng với chính trị, thì đang ve vãn tương ứng với ...?."
+    },
+    {
+        "id": 352,
+        "analogy": "Nếu vi-rút tương ứng với dòng code, thì vi-rút tương ứng với ...?.",
+        "true_preds": [
+            "vi-rút"
+        ],
+        "src_word": "phần mềm độc hại",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu vi-rút tương ứng với dòng code, thì vi-rút tương ứng với ...?."
+    },
+    {
+        "id": 353,
+        "analogy": "Nếu vi-rút tương ứng với dòng code, thì sự sinh sản tương ứng với ...?.",
+        "true_preds": [
+            "sự sinh sản"
+        ],
+        "src_word": "sự sao chép",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu vi-rút tương ứng với dòng code, thì sự sinh sản tương ứng với ...?."
+    },
+    {
+        "id": 354,
+        "analogy": "Nếu vi-rút tương ứng với dòng code, thì sự nhiễm trùng tương ứng với ...?.",
+        "true_preds": [
+            "sự nhiễm trùng"
+        ],
+        "src_word": "sự cài đặt",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu vi-rút tương ứng với dòng code, thì sự nhiễm trùng tương ứng với ...?."
+    },
+    {
+        "id": 355,
+        "analogy": "Nếu vi-rút tương ứng với dòng code, thì sự diệt trừ tương ứng với ...?.",
+        "true_preds": [
+            "sự diệt trừ"
+        ],
+        "src_word": "sự xoá bỏ",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu vi-rút tương ứng với dòng code, thì sự diệt trừ tương ứng với ...?."
+    },
+    {
+        "id": 356,
+        "analogy": "Nếu vi-rút tương ứng với dòng code, thì vắc-xin tương ứng với ...?.",
+        "true_preds": [
+            "vắc-xin"
+        ],
+        "src_word": "phần mềm diệt vi-rút",
+        "alternative_preds": "",
+        "analogy_category": "science",
+        "prompt": "Trả lời câu hỏi: Nếu vi-rút tương ứng với dòng code, thì vắc-xin tương ứng với ...?."
+    },
+    {
+        "id": 357,
+        "analogy": "Nếu sự buôn bán tương ứng với tình yêu, thì người mua tương ứng với ...?.",
+        "true_preds": [
+            "người mua",
+            "người bán"
+        ],
+        "src_word": "con người",
+        "alternative_preds": "người bán",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự buôn bán tương ứng với tình yêu, thì người mua tương ứng với ...?."
+    },
+    {
+        "id": 358,
+        "analogy": "Nếu sự buôn bán tương ứng với tình yêu, thì hàng hóa tương ứng với ...?.",
+        "true_preds": [
+            "hàng hóa",
+            "tiền tệ",
+            "đồng tiền"
+        ],
+        "src_word": "thuộc tính",
+        "alternative_preds": "tiền tệ,đồng tiền",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự buôn bán tương ứng với tình yêu, thì hàng hóa tương ứng với ...?."
+    },
+    {
+        "id": 359,
+        "analogy": "Nếu sự buôn bán tương ứng với tình yêu, thì điều khoản tương ứng với ...?.",
+        "true_preds": [
+            "điều khoản"
+        ],
+        "src_word": "sự cam kết",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu sự buôn bán tương ứng với tình yêu, thì điều khoản tương ứng với ...?."
+    },
+    {
+        "id": 360,
+        "analogy": "Nếu xe lửa tương ứng với xã hội, thì hành khách tương ứng với ...?.",
+        "true_preds": [
+            "hành khách"
+        ],
+        "src_word": "công dân",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu xe lửa tương ứng với xã hội, thì hành khách tương ứng với ...?."
+    },
+    {
+        "id": 361,
+        "analogy": "Nếu xe lửa tương ứng với xã hội, thì hành khách tương ứng với ...?.",
+        "true_preds": [
+            "hành khách"
+        ],
+        "src_word": "mọi người",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu xe lửa tương ứng với xã hội, thì hành khách tương ứng với ...?."
+    },
+    {
+        "id": 362,
+        "analogy": "Nếu xe lửa tương ứng với xã hội, thì đường ray tương ứng với ...?.",
+        "true_preds": [
+            "đường ray"
+        ],
+        "src_word": "pháp luật",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu xe lửa tương ứng với xã hội, thì đường ray tương ứng với ...?."
+    },
+    {
+        "id": 363,
+        "analogy": "Nếu xe lửa tương ứng với xã hội, thì đường ray tương ứng với ...?.",
+        "true_preds": [
+            "đường ray"
+        ],
+        "src_word": "hiến pháp",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu xe lửa tương ứng với xã hội, thì đường ray tương ứng với ...?."
+    },
+    {
+        "id": 364,
+        "analogy": "Nếu xe lửa tương ứng với xã hội, thì tuyến đường tương ứng với ...?.",
+        "true_preds": [
+            "tuyến đường",
+            "hành trình"
+        ],
+        "src_word": "lịch sử",
+        "alternative_preds": "hành trình",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu xe lửa tương ứng với xã hội, thì tuyến đường tương ứng với ...?."
+    },
+    {
+        "id": 365,
+        "analogy": "Nếu xe lửa tương ứng với xã hội, thì toa tàu tương ứng với ...?.",
+        "true_preds": [
+            "toa tàu",
+            "toa xe",
+            "toa"
+        ],
+        "src_word": "giai cấp",
+        "alternative_preds": "toa xe,toa",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu xe lửa tương ứng với xã hội, thì toa tàu tương ứng với ...?."
+    },
+    {
+        "id": 366,
+        "analogy": "Nếu xe lửa tương ứng với xã hội, thì người lái tương ứng với ...?.",
+        "true_preds": [
+            "người lái",
+            "người lái tàu",
+            "lái tàu",
+            "tài xế"
+        ],
+        "src_word": "nhà lãnh đạo",
+        "alternative_preds": "người lái tàu,lái tàu,tài xế",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu xe lửa tương ứng với xã hội, thì người lái tương ứng với ...?."
+    },
+    {
+        "id": 367,
+        "analogy": "Nếu xe lửa tương ứng với xã hội, thì vé tương ứng với ...?.",
+        "true_preds": [
+            "vé",
+            "giấy thông hành"
+        ],
+        "src_word": "hộ chiếu",
+        "alternative_preds": "giấy thông hành",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu xe lửa tương ứng với xã hội, thì vé tương ứng với ...?."
+    },
+    {
+        "id": 368,
+        "analogy": "Nếu xe lửa tương ứng với xã hội, thì điểm đến tương ứng với ...?.",
+        "true_preds": [
+            "điểm đến"
+        ],
+        "src_word": "tương lai",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu xe lửa tương ứng với xã hội, thì điểm đến tương ứng với ...?."
+    },
+    {
+        "id": 369,
+        "analogy": "Nếu xe lửa tương ứng với xã hội, thì nhiên liệu tương ứng với ...?.",
+        "true_preds": [
+            "nhiên liệu"
+        ],
+        "src_word": "ngân sách",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu xe lửa tương ứng với xã hội, thì nhiên liệu tương ứng với ...?."
+    },
+    {
+        "id": 370,
+        "analogy": "Nếu hành trình tương ứng với sự nghiệp, thì nhiên liệu tương ứng với ...?.",
+        "true_preds": [
+            "nhiên liệu"
+        ],
+        "src_word": "giáo dục",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự nghiệp, thì nhiên liệu tương ứng với ...?."
+    },
+    {
+        "id": 371,
+        "analogy": "Nếu hành trình tương ứng với sự nghiệp, thì nhiên liệu tương ứng với ...?.",
+        "true_preds": [
+            "nhiên liệu"
+        ],
+        "src_word": "kỹ năng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự nghiệp, thì nhiên liệu tương ứng với ...?."
+    },
+    {
+        "id": 372,
+        "analogy": "Nếu hành trình tương ứng với sự nghiệp, thì chuyên chở tương ứng với ...?.",
+        "true_preds": [
+            "chuyên chở",
+            "nhà ga"
+        ],
+        "src_word": "công việc",
+        "alternative_preds": "nhà ga",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự nghiệp, thì chuyên chở tương ứng với ...?."
+    },
+    {
+        "id": 373,
+        "analogy": "Nếu hành trình tương ứng với sự nghiệp, thì hành lý tương ứng với ...?.",
+        "true_preds": [
+            "hành lý"
+        ],
+        "src_word": "kinh nghiệm",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự nghiệp, thì hành lý tương ứng với ...?."
+    },
+    {
+        "id": 374,
+        "analogy": "Nếu hành trình tương ứng với sự nghiệp, thì lữ khách tương ứng với ...?.",
+        "true_preds": [
+            "lữ khách",
+            "người du lịch"
+        ],
+        "src_word": "đồng nghiệp",
+        "alternative_preds": "người du lịch",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự nghiệp, thì lữ khách tương ứng với ...?."
+    },
+    {
+        "id": 375,
+        "analogy": "Nếu hành trình tương ứng với sự nghiệp, thì lữ khách tương ứng với ...?.",
+        "true_preds": [
+            "lữ khách",
+            "người du lịch"
+        ],
+        "src_word": "người lao động",
+        "alternative_preds": "người du lịch",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự nghiệp, thì lữ khách tương ứng với ...?."
+    },
+    {
+        "id": 376,
+        "analogy": "Nếu hành trình tương ứng với sự nghiệp, thì điểm đến tương ứng với ...?.",
+        "true_preds": [
+            "điểm đến",
+            "đích đến"
+        ],
+        "src_word": "nghỉ hưu",
+        "alternative_preds": "đích đến",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự nghiệp, thì điểm đến tương ứng với ...?."
+    },
+    {
+        "id": 377,
+        "analogy": "Nếu hành trình tương ứng với sự nghiệp, thì toa xe tương ứng với ...?.",
+        "true_preds": [
+            "toa xe"
+        ],
+        "src_word": "văn phòng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự nghiệp, thì toa xe tương ứng với ...?."
+    },
+    {
+        "id": 378,
+        "analogy": "Nếu hành trình tương ứng với sự nghiệp, thì người hướng dẫn tương ứng với ...?.",
+        "true_preds": [
+            "người hướng dẫn"
+        ],
+        "src_word": "ông chủ",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự nghiệp, thì người hướng dẫn tương ứng với ...?."
+    },
+    {
+        "id": 379,
+        "analogy": "Nếu hành trình tương ứng với sự nghiệp, thì tấm vé tương ứng với ...?.",
+        "true_preds": [
+            "tấm vé",
+            "thông hành"
+        ],
+        "src_word": "sự tài trợ vốn",
+        "alternative_preds": "thông hành",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu hành trình tương ứng với sự nghiệp, thì tấm vé tương ứng với ...?."
+    },
+    {
+        "id": 380,
+        "analogy": "Nếu gia đình tương ứng với nhà nước, thì bố tương ứng với ...?.",
+        "true_preds": [
+            "bố"
+        ],
+        "src_word": "chủ tịch",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu gia đình tương ứng với nhà nước, thì bố tương ứng với ...?."
+    },
+    {
+        "id": 381,
+        "analogy": "Nếu gia đình tương ứng với nhà nước, thì bố tương ứng với ...?.",
+        "true_preds": [
+            "bố"
+        ],
+        "src_word": "thống đốc",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu gia đình tương ứng với nhà nước, thì bố tương ứng với ...?."
+    },
+    {
+        "id": 382,
+        "analogy": "Nếu gia đình tương ứng với nhà nước, thì đứa trẻ tương ứng với ...?.",
+        "true_preds": [
+            "đứa trẻ",
+            "anh em",
+            "họ hàng"
+        ],
+        "src_word": "công dân",
+        "alternative_preds": "anh em,họ hàng",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu gia đình tương ứng với nhà nước, thì đứa trẻ tương ứng với ...?."
+    },
+    {
+        "id": 383,
+        "analogy": "Nếu gia đình tương ứng với nhà nước, thì quy tắc tương ứng với ...?.",
+        "true_preds": [
+            "quy tắc",
+            "luật lệ"
+        ],
+        "src_word": "pháp luật",
+        "alternative_preds": "luật lệ",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu gia đình tương ứng với nhà nước, thì quy tắc tương ứng với ...?."
+    },
+    {
+        "id": 384,
+        "analogy": "Nếu gia đình tương ứng với nhà nước, thì cha mẹ tương ứng với ...?.",
+        "true_preds": [
+            "cha mẹ"
+        ],
+        "src_word": "chính phủ",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu gia đình tương ứng với nhà nước, thì cha mẹ tương ứng với ...?."
+    },
+    {
+        "id": 385,
+        "analogy": "Nếu gia đình tương ứng với nhà nước, thì đồ ăn tương ứng với ...?.",
+        "true_preds": [
+            "đồ ăn",
+            "dinh dưỡng"
+        ],
+        "src_word": "trợ cấp",
+        "alternative_preds": "dinh dưỡng",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu gia đình tương ứng với nhà nước, thì đồ ăn tương ứng với ...?."
+    },
+    {
+        "id": 386,
+        "analogy": "Nếu gia đình tương ứng với nhà nước, thì nhà tương ứng với ...?.",
+        "true_preds": [
+            "nhà"
+        ],
+        "src_word": "đất nước",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu gia đình tương ứng với nhà nước, thì nhà tương ứng với ...?."
+    },
+    {
+        "id": 387,
+        "analogy": "Nếu trò chơi tương ứng với chính trị, thì người chơi tương ứng với ...?.",
+        "true_preds": [
+            "người chơi"
+        ],
+        "src_word": "chính trị gia",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trò chơi tương ứng với chính trị, thì người chơi tương ứng với ...?."
+    },
+    {
+        "id": 388,
+        "analogy": "Nếu trò chơi tương ứng với chính trị, thì cược tương ứng với ...?.",
+        "true_preds": [
+            "cược",
+            "cá cược"
+        ],
+        "src_word": "cuộc bầu cử",
+        "alternative_preds": "cá cược",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trò chơi tương ứng với chính trị, thì cược tương ứng với ...?."
+    },
+    {
+        "id": 389,
+        "analogy": "Nếu trò chơi tương ứng với chính trị, thì quy tắc tương ứng với ...?.",
+        "true_preds": [
+            "quy tắc"
+        ],
+        "src_word": "pháp luật",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trò chơi tương ứng với chính trị, thì quy tắc tương ứng với ...?."
+    },
+    {
+        "id": 390,
+        "analogy": "Nếu trò chơi tương ứng với chính trị, thì sân chơi tương ứng với ...?.",
+        "true_preds": [
+            "sân chơi"
+        ],
+        "src_word": "quốc hội",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trò chơi tương ứng với chính trị, thì sân chơi tương ứng với ...?."
+    },
+    {
+        "id": 391,
+        "analogy": "Nếu trò chơi tương ứng với chính trị, thì quả bóng tương ứng với ...?.",
+        "true_preds": [
+            "quả bóng"
+        ],
+        "src_word": "báo chí truyền thông",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trò chơi tương ứng với chính trị, thì quả bóng tương ứng với ...?."
+    },
+    {
+        "id": 392,
+        "analogy": "Nếu trò chơi tương ứng với chính trị, thì món đồ chơi tương ứng với ...?.",
+        "true_preds": [
+            "món đồ chơi"
+        ],
+        "src_word": "công dân",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trò chơi tương ứng với chính trị, thì món đồ chơi tương ứng với ...?."
+    },
+    {
+        "id": 393,
+        "analogy": "Nếu nhà hát tương ứng với chính trị, thì diễn viên tương ứng với ...?.",
+        "true_preds": [
+            "diễn viên"
+        ],
+        "src_word": "chính trị gia",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nhà hát tương ứng với chính trị, thì diễn viên tương ứng với ...?."
+    },
+    {
+        "id": 394,
+        "analogy": "Nếu nhà hát tương ứng với chính trị, thì hiệu suất tương ứng với ...?.",
+        "true_preds": [
+            "hiệu suất",
+            "trình diễn"
+        ],
+        "src_word": "chiến dịch",
+        "alternative_preds": "trình diễn",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nhà hát tương ứng với chính trị, thì hiệu suất tương ứng với ...?."
+    },
+    {
+        "id": 395,
+        "analogy": "Nếu nhà hát tương ứng với chính trị, thì sân khấu tương ứng với ...?.",
+        "true_preds": [
+            "sân khấu"
+        ],
+        "src_word": "quốc hội",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nhà hát tương ứng với chính trị, thì sân khấu tương ứng với ...?."
+    },
+    {
+        "id": 396,
+        "analogy": "Nếu nhà hát tương ứng với chính trị, thì nhà phê bình tương ứng với ...?.",
+        "true_preds": [
+            "nhà phê bình",
+            "tờ quảng cáo"
+        ],
+        "src_word": "báo chí truyền thông",
+        "alternative_preds": "tờ quảng cáo",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nhà hát tương ứng với chính trị, thì nhà phê bình tương ứng với ...?."
+    },
+    {
+        "id": 397,
+        "analogy": "Nếu nhà hát tương ứng với chính trị, thì khán giả tương ứng với ...?.",
+        "true_preds": [
+            "khán giả"
+        ],
+        "src_word": "quần chúng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nhà hát tương ứng với chính trị, thì khán giả tương ứng với ...?."
+    },
+    {
+        "id": 398,
+        "analogy": "Nếu nhà hát tương ứng với chính trị, thì khán giả tương ứng với ...?.",
+        "true_preds": [
+            "khán giả"
+        ],
+        "src_word": "công dân",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu nhà hát tương ứng với chính trị, thì khán giả tương ứng với ...?."
+    },
+    {
+        "id": 399,
+        "analogy": "Nếu máy móc tương ứng với chính trị, thì thuật toán tương ứng với ...?.",
+        "true_preds": [
+            "thuật toán",
+            "thủ tục",
+            "hướng dẫn",
+            "quy trình"
+        ],
+        "src_word": "pháp luật",
+        "alternative_preds": "thủ tục,hướng dẫn,quy trình",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu máy móc tương ứng với chính trị, thì thuật toán tương ứng với ...?."
+    },
+    {
+        "id": 400,
+        "analogy": "Nếu máy móc tương ứng với chính trị, thì người điều hành tương ứng với ...?.",
+        "true_preds": [
+            "người điều hành"
+        ],
+        "src_word": "chủ tịch",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu máy móc tương ứng với chính trị, thì người điều hành tương ứng với ...?."
+    },
+    {
+        "id": 401,
+        "analogy": "Nếu máy móc tương ứng với chính trị, thì dầu tương ứng với ...?.",
+        "true_preds": [
+            "dầu",
+            "nhiên liệu"
+        ],
+        "src_word": "báo chí truyền thông",
+        "alternative_preds": "nhiên liệu",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu máy móc tương ứng với chính trị, thì dầu tương ứng với ...?."
+    },
+    {
+        "id": 402,
+        "analogy": "Nếu máy móc tương ứng với chính trị, thì dầu tương ứng với ...?.",
+        "true_preds": [
+            "dầu",
+            "nhiên liệu"
+        ],
+        "src_word": "chiến dịch",
+        "alternative_preds": "nhiên liệu",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu máy móc tương ứng với chính trị, thì dầu tương ứng với ...?."
+    },
+    {
+        "id": 403,
+        "analogy": "Nếu máy móc tương ứng với chính trị, thì dầu tương ứng với ...?.",
+        "true_preds": [
+            "dầu",
+            "nhiên liệu"
+        ],
+        "src_word": "tiền bạc",
+        "alternative_preds": "nhiên liệu",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu máy móc tương ứng với chính trị, thì dầu tương ứng với ...?."
+    },
+    {
+        "id": 404,
+        "analogy": "Nếu máy móc tương ứng với chính trị, thì sự cố tương ứng với ...?.",
+        "true_preds": [
+            "sự cố"
+        ],
+        "src_word": "khủng hoảng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu máy móc tương ứng với chính trị, thì sự cố tương ứng với ...?."
+    },
+    {
+        "id": 405,
+        "analogy": "Nếu máy móc tương ứng với chính trị, thì rỉ sét tương ứng với ...?.",
+        "true_preds": [
+            "rỉ sét"
+        ],
+        "src_word": "tham nhũng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu máy móc tương ứng với chính trị, thì rỉ sét tương ứng với ...?."
+    },
+    {
+        "id": 406,
+        "analogy": "Nếu trò chơi tương ứng với kết hôn, thì người chơi tương ứng với ...?.",
+        "true_preds": [
+            "người chơi"
+        ],
+        "src_word": "vợ chồng",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trò chơi tương ứng với kết hôn, thì người chơi tương ứng với ...?."
+    },
+    {
+        "id": 407,
+        "analogy": "Nếu trò chơi tương ứng với kết hôn, thì sân chơi tương ứng với ...?.",
+        "true_preds": [
+            "sân chơi"
+        ],
+        "src_word": "nhà",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trò chơi tương ứng với kết hôn, thì sân chơi tương ứng với ...?."
+    },
+    {
+        "id": 408,
+        "analogy": "Nếu trò chơi tương ứng với kết hôn, thì cuộc thi đấu tương ứng với ...?.",
+        "true_preds": [
+            "cuộc thi đấu"
+        ],
+        "src_word": "cuộc cãi vã",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trò chơi tương ứng với kết hôn, thì cuộc thi đấu tương ứng với ...?."
+    },
+    {
+        "id": 409,
+        "analogy": "Nếu trò chơi tương ứng với kết hôn, thì sự đánh bại tương ứng với ...?.",
+        "true_preds": [
+            "sự đánh bại",
+            "sự mất mát",
+            "thất bại"
+        ],
+        "src_word": "ly hôn",
+        "alternative_preds": "sự mất mát,thất bại",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu trò chơi tương ứng với kết hôn, thì sự đánh bại tương ứng với ...?."
+    },
+    {
+        "id": 410,
+        "analogy": "Nếu chiến tranh tương ứng với việc kinh doanh, thì kẻ thù tương ứng với ...?.",
+        "true_preds": [
+            "kẻ thù"
+        ],
+        "src_word": "đối thủ cạnh tranh",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với việc kinh doanh, thì kẻ thù tương ứng với ...?."
+    },
+    {
+        "id": 411,
+        "analogy": "Nếu chiến tranh tương ứng với việc kinh doanh, thì chiến trường tương ứng với ...?.",
+        "true_preds": [
+            "chiến trường"
+        ],
+        "src_word": "thị trường",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với việc kinh doanh, thì chiến trường tương ứng với ...?."
+    },
+    {
+        "id": 412,
+        "analogy": "Nếu chiến tranh tương ứng với việc kinh doanh, thì vũ khí tương ứng với ...?.",
+        "true_preds": [
+            "vũ khí"
+        ],
+        "src_word": "tiền bạc",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với việc kinh doanh, thì vũ khí tương ứng với ...?."
+    },
+    {
+        "id": 413,
+        "analogy": "Nếu chiến tranh tương ứng với việc kinh doanh, thì vũ khí tương ứng với ...?.",
+        "true_preds": [
+            "vũ khí"
+        ],
+        "src_word": "sản phẩm",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với việc kinh doanh, thì vũ khí tương ứng với ...?."
+    },
+    {
+        "id": 414,
+        "analogy": "Nếu chiến tranh tương ứng với việc kinh doanh, thì vũ khí tương ứng với ...?.",
+        "true_preds": [
+            "vũ khí",
+            "lính"
+        ],
+        "src_word": "luật sư",
+        "alternative_preds": "lính",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với việc kinh doanh, thì vũ khí tương ứng với ...?."
+    },
+    {
+        "id": 415,
+        "analogy": "Nếu chiến tranh tương ứng với việc kinh doanh, thì lính tương ứng với ...?.",
+        "true_preds": [
+            "lính"
+        ],
+        "src_word": "người lao động",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với việc kinh doanh, thì lính tương ứng với ...?."
+    },
+    {
+        "id": 416,
+        "analogy": "Nếu chiến tranh tương ứng với việc kinh doanh, thì chiến tích tương ứng với ...?.",
+        "true_preds": [
+            "chiến tích",
+            "chiến lợi phẩm"
+        ],
+        "src_word": "thu nhập",
+        "alternative_preds": "chiến lợi phẩm",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với việc kinh doanh, thì chiến tích tương ứng với ...?."
+    },
+    {
+        "id": 417,
+        "analogy": "Nếu chiến tranh tương ứng với việc kinh doanh, thì chiến tích tương ứng với ...?.",
+        "true_preds": [
+            "chiến tích",
+            "chiến lợi phẩm"
+        ],
+        "src_word": "lợi nhuận",
+        "alternative_preds": "chiến lợi phẩm",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với việc kinh doanh, thì chiến tích tương ứng với ...?."
+    },
+    {
+        "id": 418,
+        "analogy": "Nếu chiến tranh tương ứng với việc kinh doanh, thì chiến tích tương ứng với ...?.",
+        "true_preds": [
+            "chiến tích",
+            "chiến lợi phẩm"
+        ],
+        "src_word": "khách hàng",
+        "alternative_preds": "chiến lợi phẩm",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với việc kinh doanh, thì chiến tích tương ứng với ...?."
+    },
+    {
+        "id": 419,
+        "analogy": "Nếu chiến tranh tương ứng với việc kinh doanh, thì tướng tương ứng với ...?.",
+        "true_preds": [
+            "tướng"
+        ],
+        "src_word": "giám đốc điều hành",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với việc kinh doanh, thì tướng tương ứng với ...?."
+    },
+    {
+        "id": 420,
+        "analogy": "Nếu chiến tranh tương ứng với việc kinh doanh, thì quân đội tương ứng với ...?.",
+        "true_preds": [
+            "quân đội"
+        ],
+        "src_word": "công ty",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với việc kinh doanh, thì quân đội tương ứng với ...?."
+    },
+    {
+        "id": 421,
+        "analogy": "Nếu chiến tranh tương ứng với việc kinh doanh, thì quân đội tương ứng với ...?.",
+        "true_preds": [
+            "quân đội",
+            "đội quân"
+        ],
+        "src_word": "người lao động",
+        "alternative_preds": "đội quân",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu chiến tranh tương ứng với việc kinh doanh, thì quân đội tương ứng với ...?."
+    },
+    {
+        "id": 422,
+        "analogy": "Nếu bệnh tật tương ứng với tội phạm, thì vi-rút tương ứng với ...?.",
+        "true_preds": [
+            "vi-rút",
+            "vi khuẩn",
+            "ký sinh trùng",
+            "bệnh tật"
+        ],
+        "src_word": "kẻ phạm tội",
+        "alternative_preds": "vi khuẩn,ký sinh trùng,bệnh tật",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu bệnh tật tương ứng với tội phạm, thì vi-rút tương ứng với ...?."
+    },
+    {
+        "id": 423,
+        "analogy": "Nếu bệnh tật tương ứng với tội phạm, thì sự đánh giá tương ứng với ...?.",
+        "true_preds": [
+            "sự đánh giá"
+        ],
+        "src_word": "việc xét xử",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu bệnh tật tương ứng với tội phạm, thì sự đánh giá tương ứng với ...?."
+    },
+    {
+        "id": 424,
+        "analogy": "Nếu bệnh tật tương ứng với tội phạm, thì cách ly tương ứng với ...?.",
+        "true_preds": [
+            "cách ly",
+            "khu trú"
+        ],
+        "src_word": "nhà tù",
+        "alternative_preds": "khu trú",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu bệnh tật tương ứng với tội phạm, thì cách ly tương ứng với ...?."
+    },
+    {
+        "id": 425,
+        "analogy": "Nếu bệnh tật tương ứng với tội phạm, thì chẩn đoán tương ứng với ...?.",
+        "true_preds": [
+            "chẩn đoán"
+        ],
+        "src_word": "lời tuyên án",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu bệnh tật tương ứng với tội phạm, thì chẩn đoán tương ứng với ...?."
+    },
+    {
+        "id": 426,
+        "analogy": "Nếu bệnh tật tương ứng với tội phạm, thì ca phẫu thuật tương ứng với ...?.",
+        "true_preds": [
+            "ca phẫu thuật",
+            "chữa bệnh",
+            "phương thuốc",
+            "thuốc men"
+        ],
+        "src_word": "hình phạt",
+        "alternative_preds": "chữa bệnh,phương thuốc,thuốc men",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu bệnh tật tương ứng với tội phạm, thì ca phẫu thuật tương ứng với ...?."
+    },
+    {
+        "id": 427,
+        "analogy": "Nếu bệnh tật tương ứng với tội phạm, thì bệnh nhân tương ứng với ...?.",
+        "true_preds": [
+            "bệnh nhân"
+        ],
+        "src_word": "xã hội",
+        "alternative_preds": "",
+        "analogy_category": "metaphor",
+        "prompt": "Trả lời câu hỏi: Nếu bệnh tật tương ứng với tội phạm, thì bệnh nhân tương ứng với ...?."
+    }
+]

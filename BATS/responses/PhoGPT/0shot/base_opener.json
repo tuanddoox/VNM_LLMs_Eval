@@ -1,0 +1,4500 @@
+{
+    "id": 1,
+    "analogy": "Nếu vòng cổ là một loại trang sức, thì nước hoa là một loại ....",
+    "true_preds": [
+        "đồ tạo tác"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu vòng cổ là một loại trang sức, thì nước hoa là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Trang sức là loại đồ vật mà mỗi phụ nữ mang trên người."
+}
+{
+    "id": 2,
+    "analogy": "Nếu tủ lạnh là một loại thiết bị, thì bánh là một loại ....",
+    "true_preds": [
+        "đồ ngọt"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tủ lạnh là một loại thiết bị, thì bánh là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 3,
+    "analogy": "Nếu đầm là một loại quần áo, thì chanh vàng là một loại ....",
+    "true_preds": [
+        "quả họ cam quýt"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đầm là một loại quần áo, thì chanh vàng là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Loại quả"
+}
+{
+    "id": 4,
+    "analogy": "Nếu tủ lạnh là một loại thiết bị, thì bưu thiếp là một loại ....",
+    "true_preds": [
+        "thiệp"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tủ lạnh là một loại thiết bị, thì bưu thiếp là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 5,
+    "analogy": "Nếu nhật ký là một loại ghi chép, thì quả đào là một loại ....",
+    "true_preds": [
+        "đối tượng vật lý"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nhật ký là một loại ghi chép, thì quả đào là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 6,
+    "analogy": "Nếu áo sơ mi là một loại quần áo, thì vòng đeo tay là một loại ....",
+    "true_preds": [
+        "vòng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu áo sơ mi là một loại quần áo, thì vòng đeo tay là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 7,
+    "analogy": "Nếu vải denim là một loại chất liệu, thì máy rửa chén là một loại ....",
+    "true_preds": [
+        "thiết bị gia dụng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu vải denim là một loại chất liệu, thì máy rửa chén là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 8,
+    "analogy": "Nếu máy nướng bánh mì là một loại thiết bị gia dụng, thì bồn tắm là một loại ....",
+    "true_preds": [
+        "bồn chứa"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu máy nướng bánh mì là một loại thiết bị gia dụng, thì bồn tắm là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 9,
+    "analogy": "Nếu bàn làm việc là một loại đồ nội thất, thì bàn chải đánh răng là một loại ....",
+    "true_preds": [
+        "bàn chải"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bàn làm việc là một loại đồ nội thất, thì bàn chải đánh răng là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Đồ đạc trong nhà"
+}
+{
+    "id": 10,
+    "analogy": "Nếu trâm là một loại trang sức, thì nước thơm là một loại ....",
+    "true_preds": [
+        "đồ vệ sinh cơ thể"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu trâm là một loại trang sức, thì nước thơm là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 11,
+    "analogy": "Nếu tách là một loại dụng cụ ăn uống, thì mận là một loại ....",
+    "true_preds": [
+        "quả"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tách là một loại dụng cụ ăn uống, thì mận là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Loại quả"
+}
+{
+    "id": 12,
+    "analogy": "Nếu tủ lạnh là một loại thiết bị, thì máy nướng bánh mì là một loại ....",
+    "true_preds": [
+        "thiết bị gia dụng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tủ lạnh là một loại thiết bị, thì máy nướng bánh mì là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 13,
+    "analogy": "Nếu nước hoa là một loại đồ tạo tác, thì áo len là một loại ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nước hoa là một loại đồ tạo tác, thì áo len là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 14,
+    "analogy": "Nếu ghế bành là một loại ghế, thì bánh là một loại ....",
+    "true_preds": [
+        "đồ ngọt"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ghế bành là một loại ghế, thì bánh là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 15,
+    "analogy": "Nếu lưới trùm tóc là một loại lưới, thì vỉa hè là một loại ....",
+    "true_preds": [
+        "đường đi"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu lưới trùm tóc là một loại lưới, thì vỉa hè là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 16,
+    "analogy": "Nếu trâm là một loại trang sức, thì vải denim là một loại ....",
+    "true_preds": [
+        "chất liệu"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu trâm là một loại trang sức, thì vải denim là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 17,
+    "analogy": "Nếu kẹp tóc là một loại đồ cố định, thì ghế sofa là một loại ....",
+    "true_preds": [
+        "đồ nội thất"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu kẹp tóc là một loại đồ cố định, thì ghế sofa là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 18,
+    "analogy": "Nếu máy xay sinh tố là một loại thiết bị nhà bếp, thì bánh hamburger là một loại ....",
+    "true_preds": [
+        "bánh kẹp"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu máy xay sinh tố là một loại thiết bị nhà bếp, thì bánh hamburger là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 19,
+    "analogy": "Nếu nước hoa là một loại đồ tạo tác, thì bồn tắm là một loại ....",
+    "true_preds": [
+        "bồn chứa"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nước hoa là một loại đồ tạo tác, thì bồn tắm là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 20,
+    "analogy": "Nếu ảnh là một loại hình ảnh, thì cái kệ là một loại ....",
+    "true_preds": [
+        "đồ nội thất"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ảnh là một loại hình ảnh, thì cái kệ là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 21,
+    "analogy": "Nếu bánh ngọt là một loại đồ ăn, thì bưu thiếp là một loại ....",
+    "true_preds": [
+        "thiệp"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bánh ngọt là một loại đồ ăn, thì bưu thiếp là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 22,
+    "analogy": "Nếu vòng cổ là một loại trang sức, thì bánh là một loại ....",
+    "true_preds": [
+        "đồ ngọt"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu vòng cổ là một loại trang sức, thì bánh là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Bánh là một loại thức ăn."
+}
+{
+    "id": 23,
+    "analogy": "Nếu lăn khử mùi là một loại đồ vệ sinh cơ thể, thì nước hoa là một loại ....",
+    "true_preds": [
+        "đồ tạo tác"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu lăn khử mùi là một loại đồ vệ sinh cơ thể, thì nước hoa là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 24,
+    "analogy": "Nếu bàn làm việc là một loại đồ nội thất, thì quần jean là một loại ....",
+    "true_preds": [
+        "quần"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bàn làm việc là một loại đồ nội thất, thì quần jean là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Quần jean là một loại quần áo."
+}
+{
+    "id": 25,
+    "analogy": "Nếu nước thơm là một loại đồ vệ sinh cơ thể, thì mận là một loại ....",
+    "true_preds": [
+        "quả"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nước thơm là một loại đồ vệ sinh cơ thể, thì mận là một loại ....? Diễn giải câu trả lời với suy luận từng bước. đồ ăn"
+}
+{
+    "id": 26,
+    "analogy": "Nếu nhật ký là một loại ghi chép, thì chanh vàng là một loại ....",
+    "true_preds": [
+        "quả họ cam quýt"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nhật ký là một loại ghi chép, thì chanh vàng là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 27,
+    "analogy": "Nếu quần jean là một loại quần, thì áo len là một loại ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu quần jean là một loại quần, thì áo len là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 28,
+    "analogy": "Nếu bưởi là một loại quả họ cam quýt, thì kẹp tóc là một loại ....",
+    "true_preds": [
+        "đồ cố định"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bưởi là một loại quả họ cam quýt, thì kẹp tóc là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Một loại kẹp tóc có thể là một loại quả họ cam quýt."
+}
+{
+    "id": 29,
+    "analogy": "Nếu máy tính là một loại thiết bị, thì tivi là một loại ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu máy tính là một loại thiết bị, thì tivi là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Máy tính và tivi đều là thiết bị."
+}
+{
+    "id": 30,
+    "analogy": "Nếu áo sơ mi là một loại quần áo, thì bồn tắm là một loại ....",
+    "true_preds": [
+        "bồn chứa"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu áo sơ mi là một loại quần áo, thì bồn tắm là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 31,
+    "analogy": "Nếu bánh ngọt là một loại món tráng miệng, thì bồn tắm là một loại ....",
+    "true_preds": [
+        "bồn chứa"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bánh ngọt là một loại món tráng miệng, thì bồn tắm là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 32,
+    "analogy": "Nếu áo len là một loại quần áo, thì lọ cắm hoa là một loại ....",
+    "true_preds": [
+        "bình"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu áo len là một loại quần áo, thì lọ cắm hoa là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 33,
+    "analogy": "Nếu chanh vàng là một loại quả họ cam quýt, thì áo len là một loại ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu chanh vàng là một loại quả họ cam quýt, thì áo len là một loại ....? Diễn giải câu trả lời với suy luận từng bước. vải"
+}
+{
+    "id": 34,
+    "analogy": "Nếu lưới trùm tóc là một loại lưới, thì tivi là một loại ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu lưới trùm tóc là một loại lưới, thì tivi là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 35,
+    "analogy": "Nếu kẹp tóc là một loại đồ cố định, thì mận là một loại ....",
+    "true_preds": [
+        "quả"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu kẹp tóc là một loại đồ cố định, thì mận là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 36,
+    "analogy": "Nếu trâm là một loại trang sức, thì váy ngắn là một loại ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu trâm là một loại trang sức, thì váy ngắn là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Trang phục"
+}
+{
+    "id": 37,
+    "analogy": "Nếu máy nướng bánh mì là một loại thiết bị gia dụng, thì bàn chải đánh răng là một loại ....",
+    "true_preds": [
+        "bàn chải"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu máy nướng bánh mì là một loại thiết bị gia dụng, thì bàn chải đánh răng là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 38,
+    "analogy": "Nếu nước thơm là một loại đồ vệ sinh cơ thể, thì bánh ngọt là một loại ....",
+    "true_preds": [
+        "đồ ăn"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nước thơm là một loại đồ vệ sinh cơ thể, thì bánh ngọt là một loại ....? Diễn giải câu trả lời với suy luận từng bước. đồ ăn"
+}
+{
+    "id": 39,
+    "analogy": "Nếu bánh sừng bò là một loại bánh, thì tập ghi chép là một loại ....",
+    "true_preds": [
+        "tập"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bánh sừng bò là một loại bánh, thì tập ghi chép là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 40,
+    "analogy": "Nếu áo khoác là một loại quần áo, thì vòng cổ là một loại ....",
+    "true_preds": [
+        "trang sức"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu áo khoác là một loại quần áo, thì vòng cổ là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 41,
+    "analogy": "Nếu quần jean là một loại quần, thì vỉa hè là một loại ....",
+    "true_preds": [
+        "đường đi"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu quần jean là một loại quần, thì vỉa hè là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 42,
+    "analogy": "Nếu sổ tay là một loại vở, thì kem chống nắng là một loại ....",
+    "true_preds": [
+        "kem"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sổ tay là một loại vở, thì kem chống nắng là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Kem chống nắng là một loại sổ tay."
+}
+{
+    "id": 43,
+    "analogy": "Nếu chanh vàng là một loại quả họ cam quýt, thì mascara là một loại ....",
+    "true_preds": [
+        "đồ trang điểm"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu chanh vàng là một loại quả họ cam quýt, thì mascara là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 44,
+    "analogy": "Nếu tập ghi chép là một loại tập, thì máy nướng bánh mì là một loại ....",
+    "true_preds": [
+        "thiết bị gia dụng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tập ghi chép là một loại tập, thì máy nướng bánh mì là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 45,
+    "analogy": "Nếu bánh ngọt là một loại món tráng miệng, thì xăng là một loại ....",
+    "true_preds": [
+        "nhiên liệu"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bánh ngọt là một loại món tráng miệng, thì xăng là một loại ....? Diễn giải câu trả lời với suy luận từng bước. xăng là một loại dầu"
+}
+{
+    "id": 46,
+    "analogy": "Nếu quần jean là một loại quần, thì áo sơ mi là một loại ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu quần jean là một loại quần, thì áo sơ mi là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 47,
+    "analogy": "Nếu xăng là một loại nhiên liệu, thì ghế sofa là một loại ....",
+    "true_preds": [
+        "đồ nội thất"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu xăng là một loại nhiên liệu, thì ghế sofa là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 48,
+    "analogy": "Nếu lăn khử mùi là một loại đồ vệ sinh cơ thể, thì ảnh là một loại ....",
+    "true_preds": [
+        "hình ảnh"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu lăn khử mùi là một loại đồ vệ sinh cơ thể, thì ảnh là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 49,
+    "analogy": "Nếu sổ tay là một loại vở, thì lọ cắm hoa là một loại ....",
+    "true_preds": [
+        "bình"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sổ tay là một loại vở, thì lọ cắm hoa là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Một lọ cắm hoa là một loại sổ tay."
+}
+{
+    "id": 50,
+    "analogy": "Nếu máy tính là một loại thiết bị, thì mận là một loại ....",
+    "true_preds": [
+        "quả"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu máy tính là một loại thiết bị, thì mận là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 51,
+    "analogy": "Nếu mận là một loại quả, thì bưu thiếp là một loại ....",
+    "true_preds": [
+        "thiệp"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mận là một loại quả, thì bưu thiếp là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 52,
+    "analogy": "Nếu mận là một loại quả, thì áo len là một loại ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mận là một loại quả, thì áo len là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mận là một loại quả, thì áo len là một loại vải."
+}
+{
+    "id": 53,
+    "analogy": "Nếu nhật ký là một loại ghi chép, thì áo len là một loại ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nhật ký là một loại ghi chép, thì áo len là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 54,
+    "analogy": "Nếu vòng đeo tay là một loại trang sức, thì sổ tay là một loại ....",
+    "true_preds": [
+        "vở"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu vòng đeo tay là một loại trang sức, thì sổ tay là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 55,
+    "analogy": "Nếu bánh hamburger là một loại bánh kẹp, thì quả đào là một loại ....",
+    "true_preds": [
+        "đối tượng vật lý"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bánh hamburger là một loại bánh kẹp, thì quả đào là một loại ....? Diễn giải câu trả lời với suy luận từng bước. quả"
+}
+{
+    "id": 56,
+    "analogy": "Nếu bánh ngọt là một loại món tráng miệng, thì lưới trùm tóc là một loại ....",
+    "true_preds": [
+        "lưới"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bánh ngọt là một loại món tráng miệng, thì lưới trùm tóc là một loại ....? Diễn giải câu trả lời với suy luận từng bước. món tráng miệng"
+}
+{
+    "id": 57,
+    "analogy": "Nếu nhật ký là một loại ghi chép, thì máy ép trái cây là một loại ....",
+    "true_preds": [
+        "dụng cụ nhà bếp"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nhật ký là một loại ghi chép, thì máy ép trái cây là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 58,
+    "analogy": "Nếu sổ tay là một loại vở, thì nước hoa là một loại ....",
+    "true_preds": [
+        "đồ tạo tác"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sổ tay là một loại vở, thì nước hoa là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 59,
+    "analogy": "Nếu nước hoa là một loại đồ tạo tác, thì bưu thiếp là một loại ....",
+    "true_preds": [
+        "thiệp"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nước hoa là một loại đồ tạo tác, thì bưu thiếp là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 60,
+    "analogy": "Nếu ghế sofa là một loại đồ nội thất, thì máy bấm ghim là một loại ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ghế sofa là một loại đồ nội thất, thì máy bấm ghim là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 61,
+    "analogy": "Nếu vòng cổ là một loại trang sức, thì ghế sofa là một loại ....",
+    "true_preds": [
+        "đồ nội thất"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu vòng cổ là một loại trang sức, thì ghế sofa là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 62,
+    "analogy": "Nếu tủ lạnh là một loại thiết bị, thì nước thơm là một loại ....",
+    "true_preds": [
+        "đồ vệ sinh cơ thể"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tủ lạnh là một loại thiết bị, thì nước thơm là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 63,
+    "analogy": "Nếu máy xay sinh tố là một loại thiết bị nhà bếp, thì mận là một loại ....",
+    "true_preds": [
+        "quả"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu máy xay sinh tố là một loại thiết bị nhà bếp, thì mận là một loại ....? Diễn giải câu trả lời với suy luận từng bước. loại quả"
+}
+{
+    "id": 64,
+    "analogy": "Nếu máy ép trái cây là một loại dụng cụ nhà bếp, thì máy nướng bánh mì là một loại ....",
+    "true_preds": [
+        "thiết bị gia dụng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu máy ép trái cây là một loại dụng cụ nhà bếp, thì máy nướng bánh mì là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 65,
+    "analogy": "Nếu váy ngắn là một loại quần áo, thì tivi là một loại ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu váy ngắn là một loại quần áo, thì tivi là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 66,
+    "analogy": "Nếu bưởi là một loại quả họ cam quýt, thì áo len là một loại ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bưởi là một loại quả họ cam quýt, thì áo len là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 67,
+    "analogy": "Nếu máy xay sinh tố là một loại thiết bị nhà bếp, thì vải denim là một loại ....",
+    "true_preds": [
+        "chất liệu"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu máy xay sinh tố là một loại thiết bị nhà bếp, thì vải denim là một loại ....? Diễn giải câu trả lời với suy luận từng bước. loại vải"
+}
+{
+    "id": 68,
+    "analogy": "Nếu ghế bành là một loại ghế, thì máy rửa chén là một loại ....",
+    "true_preds": [
+        "thiết bị gia dụng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ghế bành là một loại ghế, thì máy rửa chén là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 69,
+    "analogy": "Nếu bưởi là một loại quả họ cam quýt, thì mận là một loại ....",
+    "true_preds": [
+        "quả"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bưởi là một loại quả họ cam quýt, thì mận là một loại ....? Diễn giải câu trả lời với suy luận từng bước. quả họ Prunus"
+}
+{
+    "id": 70,
+    "analogy": "Nếu vải denim là một loại chất liệu, thì nước thơm là một loại ....",
+    "true_preds": [
+        "đồ vệ sinh cơ thể"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu vải denim là một loại chất liệu, thì nước thơm là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 71,
+    "analogy": "Nếu bánh là một loại đồ ngọt, thì máy bấm ghim là một loại ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bánh là một loại đồ ngọt, thì máy bấm ghim là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 72,
+    "analogy": "Nếu sổ tay là một loại vở, thì cái kệ là một loại ....",
+    "true_preds": [
+        "đồ nội thất"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sổ tay là một loại vở, thì cái kệ là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 73,
+    "analogy": "Nếu tập ghi chép là một loại tập, thì ảnh là một loại ....",
+    "true_preds": [
+        "hình ảnh"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tập ghi chép là một loại tập, thì ảnh là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 74,
+    "analogy": "Nếu tách là một loại dụng cụ ăn uống, thì tivi là một loại ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tách là một loại dụng cụ ăn uống, thì tivi là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 75,
+    "analogy": "Nếu bàn làm việc là một loại đồ nội thất, thì bánh ngọt là một loại ....",
+    "true_preds": [
+        "đồ ăn"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bàn làm việc là một loại đồ nội thất, thì bánh ngọt là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 76,
+    "analogy": "Nếu nước thơm là một loại đồ vệ sinh cơ thể, thì mascara là một loại ....",
+    "true_preds": [
+        "đồ trang điểm"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nước thơm là một loại đồ vệ sinh cơ thể, thì mascara là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 77,
+    "analogy": "Nếu vòng đeo tay là một loại trang sức, thì đầm là một loại ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu vòng đeo tay là một loại trang sức, thì đầm là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Trang phục"
+}
+{
+    "id": 78,
+    "analogy": "Nếu bàn làm việc là một loại đồ nội thất, thì sổ tay là một loại ....",
+    "true_preds": [
+        "vở"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bàn làm việc là một loại đồ nội thất, thì sổ tay là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 79,
+    "analogy": "Nếu vải denim là một loại chất liệu, thì kem chống nắng là một loại ....",
+    "true_preds": [
+        "kem"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu vải denim là một loại chất liệu, thì kem chống nắng là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 80,
+    "analogy": "Nếu vỉa hè là một loại đường đi, thì kem chống nắng là một loại ....",
+    "true_preds": [
+        "kem"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu vỉa hè là một loại đường đi, thì kem chống nắng là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Kem chống nắng là một loại đường đi."
+}
+{
+    "id": 81,
+    "analogy": "Nếu nước hoa là một loại đồ tạo tác, thì bàn chải đánh răng là một loại ....",
+    "true_preds": [
+        "bàn chải"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nước hoa là một loại đồ tạo tác, thì bàn chải đánh răng là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 82,
+    "analogy": "Nếu ảnh là một loại hình ảnh, thì máy bấm ghim là một loại ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ảnh là một loại hình ảnh, thì máy bấm ghim là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 83,
+    "analogy": "Nếu bàn làm việc là một loại đồ nội thất, thì vòng đeo tay là một loại ....",
+    "true_preds": [
+        "vòng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bàn làm việc là một loại đồ nội thất, thì vòng đeo tay là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 84,
+    "analogy": "Nếu lưới trùm tóc là một loại lưới, thì quần jean là một loại ....",
+    "true_preds": [
+        "quần"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu lưới trùm tóc là một loại lưới, thì quần jean là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 85,
+    "analogy": "Nếu chanh vàng là một loại quả họ cam quýt, thì máy nướng bánh mì là một loại ....",
+    "true_preds": [
+        "thiết bị gia dụng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu chanh vàng là một loại quả họ cam quýt, thì máy nướng bánh mì là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Một loại máy nướng bánh mì"
+}
+{
+    "id": 86,
+    "analogy": "Nếu máy rửa chén là một loại thiết bị gia dụng, thì bàn chải đánh răng là một loại ....",
+    "true_preds": [
+        "bàn chải"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu máy rửa chén là một loại thiết bị gia dụng, thì bàn chải đánh răng là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 87,
+    "analogy": "Nếu bánh sừng bò là một loại bánh, thì máy ép trái cây là một loại ....",
+    "true_preds": [
+        "dụng cụ nhà bếp"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bánh sừng bò là một loại bánh, thì máy ép trái cây là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 88,
+    "analogy": "Nếu bánh sừng bò là một loại bánh, thì ảnh là một loại ....",
+    "true_preds": [
+        "hình ảnh"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bánh sừng bò là một loại bánh, thì ảnh là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 89,
+    "analogy": "Nếu lưới trùm tóc là một loại lưới, thì vòng cổ là một loại ....",
+    "true_preds": [
+        "trang sức"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu lưới trùm tóc là một loại lưới, thì vòng cổ là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 90,
+    "analogy": "Nếu ghế bành là một loại ghế, thì bánh hamburger là một loại ....",
+    "true_preds": [
+        "bánh kẹp"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ghế bành là một loại ghế, thì bánh hamburger là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 91,
+    "analogy": "Nếu tách là một loại dụng cụ ăn uống, thì kẹp tóc là một loại ....",
+    "true_preds": [
+        "đồ cố định"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tách là một loại dụng cụ ăn uống, thì kẹp tóc là một loại ....? Diễn giải câu trả lời với suy luận từng bước. dụng cụ ăn uống"
+}
+{
+    "id": 92,
+    "analogy": "Nếu bánh ngọt là một loại món tráng miệng, thì sổ tay là một loại ....",
+    "true_preds": [
+        "vở"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bánh ngọt là một loại món tráng miệng, thì sổ tay là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 93,
+    "analogy": "Nếu máy xay sinh tố là một loại thiết bị nhà bếp, thì áo khoác là một loại ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu máy xay sinh tố là một loại thiết bị nhà bếp, thì áo khoác là một loại ....? Diễn giải câu trả lời với suy luận từng bước. thiết bị nhà bếp"
+}
+{
+    "id": 94,
+    "analogy": "Nếu bánh sừng bò là một loại bánh, thì xăng là một loại ....",
+    "true_preds": [
+        "nhiên liệu"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bánh sừng bò là một loại bánh, thì xăng là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 95,
+    "analogy": "Nếu máy xay sinh tố là một loại thiết bị nhà bếp, thì lăn khử mùi là một loại ....",
+    "true_preds": [
+        "đồ vệ sinh cơ thể"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu máy xay sinh tố là một loại thiết bị nhà bếp, thì lăn khử mùi là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Một loại thiết bị nhà bếp"
+}
+{
+    "id": 96,
+    "analogy": "Nếu ghế bành là một loại ghế, thì đầm là một loại ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ghế bành là một loại ghế, thì đầm là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 97,
+    "analogy": "Nếu áo khoác là một loại quần áo, thì kem chống nắng là một loại ....",
+    "true_preds": [
+        "kem"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu áo khoác là một loại quần áo, thì kem chống nắng là một loại ....? Diễn giải câu trả lời với suy luận từng bước. kem chống nắng"
+}
+{
+    "id": 98,
+    "analogy": "Nếu chanh vàng là một loại quả họ cam quýt, thì máy bấm ghim là một loại ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu chanh vàng là một loại quả họ cam quýt, thì máy bấm ghim là một loại ....? Diễn giải câu trả lời với suy luận từng bước. máy bấm tóc"
+}
+{
+    "id": 99,
+    "analogy": "Nếu kẹp tóc là một loại đồ cố định, thì máy ép trái cây là một loại ....",
+    "true_preds": [
+        "dụng cụ nhà bếp"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu kẹp tóc là một loại đồ cố định, thì máy ép trái cây là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 100,
+    "analogy": "Nếu quả đào là một loại đối tượng vật lý, thì ghế sofa là một loại ....",
+    "true_preds": [
+        "đồ nội thất"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu quả đào là một loại đối tượng vật lý, thì ghế sofa là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 101,
+    "analogy": "Nếu ghế bành là một loại ghế, thì máy tính là một loại ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ghế bành là một loại ghế, thì máy tính là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 102,
+    "analogy": "Nếu lưới trùm tóc là một loại lưới, thì bàn chải đánh răng là một loại ....",
+    "true_preds": [
+        "bàn chải"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu lưới trùm tóc là một loại lưới, thì bàn chải đánh răng là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 103,
+    "analogy": "Nếu áo khoác là một loại quần áo, thì tập ghi chép là một loại ....",
+    "true_preds": [
+        "tập"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu áo khoác là một loại quần áo, thì tập ghi chép là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 104,
+    "analogy": "Nếu máy rửa chén là một loại thiết bị gia dụng, thì cái kệ là một loại ....",
+    "true_preds": [
+        "đồ nội thất"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu máy rửa chén là một loại thiết bị gia dụng, thì cái kệ là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 105,
+    "analogy": "Nếu bánh sừng bò là một loại bánh, thì vòng cổ là một loại ....",
+    "true_preds": [
+        "trang sức"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bánh sừng bò là một loại bánh, thì vòng cổ là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 106,
+    "analogy": "Nếu nhật ký là một loại ghi chép, thì lưới trùm tóc là một loại ....",
+    "true_preds": [
+        "lưới"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nhật ký là một loại ghi chép, thì lưới trùm tóc là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 107,
+    "analogy": "Nếu tách là một loại dụng cụ ăn uống, thì vòng đeo tay là một loại ....",
+    "true_preds": [
+        "vòng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tách là một loại dụng cụ ăn uống, thì vòng đeo tay là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 108,
+    "analogy": "Nếu tách là một loại dụng cụ ăn uống, thì ảnh là một loại ....",
+    "true_preds": [
+        "hình ảnh"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tách là một loại dụng cụ ăn uống, thì ảnh là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 109,
+    "analogy": "Nếu bánh ngọt là một loại đồ ăn, thì bồn tắm là một loại ....",
+    "true_preds": [
+        "bồn chứa"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bánh ngọt là một loại đồ ăn, thì bồn tắm là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Đồ ăn"
+}
+{
+    "id": 110,
+    "analogy": "Nếu áo khoác là một loại quần áo, thì sổ tay là một loại ....",
+    "true_preds": [
+        "vở"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu áo khoác là một loại quần áo, thì sổ tay là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 111,
+    "analogy": "Nếu chanh vàng là một loại quả họ cam quýt, thì vòng đeo tay là một loại ....",
+    "true_preds": [
+        "vòng"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu chanh vàng là một loại quả họ cam quýt, thì vòng đeo tay là một loại ....? Diễn giải câu trả lời với suy luận từng bước. vòng cổ"
+}
+{
+    "id": 112,
+    "analogy": "Nếu bưởi là một loại quả họ cam quýt, thì nước thơm là một loại ....",
+    "true_preds": [
+        "đồ vệ sinh cơ thể"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bưởi là một loại quả họ cam quýt, thì nước thơm là một loại ....? Diễn giải câu trả lời với suy luận từng bước. quả họ cam quýt"
+}
+{
+    "id": 113,
+    "analogy": "Nếu mascara là một loại đồ trang điểm, thì vòng cổ là một loại ....",
+    "true_preds": [
+        "trang sức"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mascara là một loại đồ trang điểm, thì vòng cổ là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 114,
+    "analogy": "Nếu đầm là một loại quần áo, thì vòng cổ là một loại ....",
+    "true_preds": [
+        "trang sức"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đầm là một loại quần áo, thì vòng cổ là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 115,
+    "analogy": "Nếu mascara là một loại đồ trang điểm, thì áo len là một loại ....",
+    "true_preds": [
+        "quần áo"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mascara là một loại đồ trang điểm, thì áo len là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Áo len là một loại trang phục."
+}
+{
+    "id": 116,
+    "analogy": "Nếu áo khoác là một loại quần áo, thì vỉa hè là một loại ....",
+    "true_preds": [
+        "đường đi"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu áo khoác là một loại quần áo, thì vỉa hè là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 117,
+    "analogy": "Nếu bưởi là một loại quả họ cam quýt, thì nước hoa là một loại ....",
+    "true_preds": [
+        "đồ tạo tác"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bưởi là một loại quả họ cam quýt, thì nước hoa là một loại ....? Diễn giải câu trả lời với suy luận từng bước. Nước hoa có thành phần cam chanh"
+}
+{
+    "id": 118,
+    "analogy": "Nếu máy rửa chén là một loại thiết bị gia dụng, thì lưới trùm tóc là một loại ....",
+    "true_preds": [
+        "lưới"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu máy rửa chén là một loại thiết bị gia dụng, thì lưới trùm tóc là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 119,
+    "analogy": "Nếu máy xay sinh tố là một loại thiết bị nhà bếp, thì vòng đeo tay là một loại ....",
+    "true_preds": [
+        "trang sức"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu máy xay sinh tố là một loại thiết bị nhà bếp, thì vòng đeo tay là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 120,
+    "analogy": "Nếu bánh hamburger là một loại bánh kẹp, thì ghế sofa là một loại ....",
+    "true_preds": [
+        "đồ nội thất"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bánh hamburger là một loại bánh kẹp, thì ghế sofa là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 121,
+    "analogy": "Nếu bánh ngọt là một loại đồ ăn, thì mận là một loại ....",
+    "true_preds": [
+        "quả"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bánh ngọt là một loại đồ ăn, thì mận là một loại ....? Diễn giải câu trả lời với suy luận từng bước. quả"
+}
+{
+    "id": 122,
+    "analogy": "Nếu tủ lạnh là một loại thiết bị, thì xăng là một loại ....",
+    "true_preds": [
+        "nhiên liệu"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tủ lạnh là một loại thiết bị, thì xăng là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 123,
+    "analogy": "Nếu bánh hamburger là một loại bánh kẹp, thì tập ghi chép là một loại ....",
+    "true_preds": [
+        "tập"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bánh hamburger là một loại bánh kẹp, thì tập ghi chép là một loại ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 124,
+    "analogy": "Nếu chanh vàng là một loại quả họ cam quýt, thì lọ cắm hoa là một loại ....",
+    "true_preds": [
+        "bình"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu chanh vàng là một loại quả họ cam quýt, thì lọ cắm hoa là một loại ....? Diễn giải câu trả lời với suy luận từng bước. hoa"
+}
+{
+    "id": 125,
+    "analogy": "Nếu nước thơm là một loại đồ vệ sinh cơ thể, thì tivi là một loại ....",
+    "true_preds": [
+        "thiết bị"
+    ],
+    "analogy_category": "hypernyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nước thơm là một loại đồ vệ sinh cơ thể, thì tivi là một loại ....? Diễn giải câu trả lời với suy luận từng bước. đồ gia dụng"
+}
+{
+    "id": 126,
+    "analogy": "Nếu người nghe là hoán dụ của khán giả, thì giáo dân là một hoán dụ của ....",
+    "true_preds": [
+        "nhà thờ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người nghe là hoán dụ của khán giả, thì giáo dân là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. khán giả"
+}
+{
+    "id": 127,
+    "analogy": "Nếu con quạ là hoán dụ của giết người, thì bức ảnh là một hoán dụ của ....",
+    "true_preds": [
+        "album"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con quạ là hoán dụ của giết người, thì bức ảnh là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 128,
+    "analogy": "Nếu con bò là hoán dụ của bầy đàn, thì mèo con là một hoán dụ của ....",
+    "true_preds": [
+        "lứa"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con bò là hoán dụ của bầy đàn, thì mèo con là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. bầy đàn"
+}
+{
+    "id": 129,
+    "analogy": "Nếu con quạ là hoán dụ của giết người, thì cảnh sát viên là một hoán dụ của ....",
+    "true_preds": [
+        "nhóm cảnh sát"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con quạ là hoán dụ của giết người, thì cảnh sát viên là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. một chuyên gia có chuyên môn về suy luận"
+}
+{
+    "id": 130,
+    "analogy": "Nếu trường cao đẳng là hoán dụ của trường đại học, thì trang là một hoán dụ của ....",
+    "true_preds": [
+        "sách"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu trường cao đẳng là hoán dụ của trường đại học, thì trang là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. trang"
+}
+{
+    "id": 131,
+    "analogy": "Nếu thượng nghị sĩ là hoán dụ của viện, thì từ là một hoán dụ của ....",
+    "true_preds": [
+        "đoạn văn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thượng nghị sĩ là hoán dụ của viện, thì từ là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Thượng nghị sĩ là một sự hoán dụ của viện."
+}
+{
+    "id": 132,
+    "analogy": "Nếu gia súc là hoán dụ của bầy đàn, thì quận là một hoán dụ của ....",
+    "true_preds": [
+        "quốc gia"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu gia súc là hoán dụ của bầy đàn, thì quận là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 133,
+    "analogy": "Nếu ngôi sao là hoán dụ của chòm sao, thì học sinh là một hoán dụ của ....",
+    "true_preds": [
+        "lớp học"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ngôi sao là hoán dụ của chòm sao, thì học sinh là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 134,
+    "analogy": "Nếu công dân là hoán dụ của tiểu bang, thì tiểu bang là một hoán dụ của ....",
+    "true_preds": [
+        "quốc gia"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu công dân là hoán dụ của tiểu bang, thì tiểu bang là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. dân"
+}
+{
+    "id": 135,
+    "analogy": "Nếu chim là hoán dụ của đàn, thì thư là một hoán dụ của ....",
+    "true_preds": [
+        "bảng chữ cái"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu chim là hoán dụ của đàn, thì thư là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. đàn chim"
+}
+{
+    "id": 136,
+    "analogy": "Nếu con mèo là hoán dụ của đông đúc, thì người chơi là một hoán dụ của ....",
+    "true_preds": [
+        "đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con mèo là hoán dụ của đông đúc, thì người chơi là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. một chuyên gia"
+}
+{
+    "id": 137,
+    "analogy": "Nếu con quạ là hoán dụ của giết người, thì ngôi sao là một hoán dụ của ....",
+    "true_preds": [
+        "chòm sao"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con quạ là hoán dụ của giết người, thì ngôi sao là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 138,
+    "analogy": "Nếu giáo dân là hoán dụ của nhà thờ, thì vợ chồng là một hoán dụ của ....",
+    "true_preds": [
+        "mối quan hệ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu giáo dân là hoán dụ của nhà thờ, thì vợ chồng là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. gia đình."
+}
+{
+    "id": 139,
+    "analogy": "Nếu người nhào lộn là hoán dụ của đoàn kịch, thì bức ảnh là một hoán dụ của ....",
+    "true_preds": [
+        "album"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người nhào lộn là hoán dụ của đoàn kịch, thì bức ảnh là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 140,
+    "analogy": "Nếu người lao động là hoán dụ của nhân viên, thì con cừu là một hoán dụ của ....",
+    "true_preds": [
+        "đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người lao động là hoán dụ của nhân viên, thì con cừu là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Con cừu"
+}
+{
+    "id": 141,
+    "analogy": "Nếu chim là hoán dụ của đàn, thì gia súc là một hoán dụ của ....",
+    "true_preds": [
+        "bầy đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu chim là hoán dụ của đàn, thì gia súc là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. đàn"
+}
+{
+    "id": 142,
+    "analogy": "Nếu cá là hoán dụ của trường học, thì ca sĩ là một hoán dụ của ....",
+    "true_preds": [
+        "ban nhạc"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cá là hoán dụ của trường học, thì ca sĩ là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. nghệ thuật"
+}
+{
+    "id": 143,
+    "analogy": "Nếu linh dương là hoán dụ của bầy đàn, thì hoa là một hoán dụ của ....",
+    "true_preds": [
+        "bó hoa"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu linh dương là hoán dụ của bầy đàn, thì hoa là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. hoa"
+}
+{
+    "id": 144,
+    "analogy": "Nếu giáo dân là hoán dụ của nhà thờ, thì học sinh là một hoán dụ của ....",
+    "true_preds": [
+        "lớp học"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu giáo dân là hoán dụ của nhà thờ, thì học sinh là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. giáo dân"
+}
+{
+    "id": 145,
+    "analogy": "Nếu người là hoán dụ của xã hội, thì thư ký là một hoán dụ của ....",
+    "true_preds": [
+        "nhân viên"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người là hoán dụ của xã hội, thì thư ký là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Thư ký"
+}
+{
+    "id": 146,
+    "analogy": "Nếu dân du mục là hoán dụ của bầy đàn, thì cảnh sát viên là một hoán dụ của ....",
+    "true_preds": [
+        "nhóm cảnh sát"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu dân du mục là hoán dụ của bầy đàn, thì cảnh sát viên là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. một chuyên gia có chuyên môn về suy luận"
+}
+{
+    "id": 147,
+    "analogy": "Nếu người nghe là hoán dụ của khán giả, thì bức ảnh là một hoán dụ của ....",
+    "true_preds": [
+        "album"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người nghe là hoán dụ của khán giả, thì bức ảnh là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 148,
+    "analogy": "Nếu người theo đạo thiên chúa là hoán dụ của nhà thờ, thì giáo dân là một hoán dụ của ....",
+    "true_preds": [
+        "nhà thờ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người theo đạo thiên chúa là hoán dụ của nhà thờ, thì giáo dân là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. giáo dân"
+}
+{
+    "id": 149,
+    "analogy": "Nếu công dân là hoán dụ của tiểu bang, thì ngỗng là một hoán dụ của ....",
+    "true_preds": [
+        "đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu công dân là hoán dụ của tiểu bang, thì ngỗng là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Các chuyên gia có chuyên môn trong suy luận."
+}
+{
+    "id": 150,
+    "analogy": "Nếu thư là hoán dụ của bảng chữ cái, thì người chơi là một hoán dụ của ....",
+    "true_preds": [
+        "đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thư là hoán dụ của bảng chữ cái, thì người chơi là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 151,
+    "analogy": "Nếu trường cao đẳng là hoán dụ của trường đại học, thì mèo con là một hoán dụ của ....",
+    "true_preds": [
+        "lứa"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu trường cao đẳng là hoán dụ của trường đại học, thì mèo con là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. sinh viên"
+}
+{
+    "id": 152,
+    "analogy": "Nếu ngỗng là hoán dụ của đàn, thì vợ chồng là một hoán dụ của ....",
+    "true_preds": [
+        "mối quan hệ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ngỗng là hoán dụ của đàn, thì vợ chồng là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. những nhóm khác"
+}
+{
+    "id": 153,
+    "analogy": "Nếu con voi là hoán dụ của bầy đàn, thì cá là một hoán dụ của ....",
+    "true_preds": [
+        "trường học"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con voi là hoán dụ của bầy đàn, thì cá là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. cá"
+}
+{
+    "id": 154,
+    "analogy": "Nếu bê là hoán dụ của gia súc, thì cây là một hoán dụ của ....",
+    "true_preds": [
+        "rừng"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bê là hoán dụ của gia súc, thì cây là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 155,
+    "analogy": "Nếu thượng nghị sĩ là hoán dụ của viện, thì học sinh là một hoán dụ của ....",
+    "true_preds": [
+        "lớp học"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thượng nghị sĩ là hoán dụ của viện, thì học sinh là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. học sinh"
+}
+{
+    "id": 156,
+    "analogy": "Nếu sách là hoán dụ của hệ thống kế toán, thì học sinh là một hoán dụ của ....",
+    "true_preds": [
+        "lớp học"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sách là hoán dụ của hệ thống kế toán, thì học sinh là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 157,
+    "analogy": "Nếu vợ chồng là hoán dụ của mối quan hệ, thì sói là một hoán dụ của ....",
+    "true_preds": [
+        "bầy"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu vợ chồng là hoán dụ của mối quan hệ, thì sói là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. người chồng"
+}
+{
+    "id": 158,
+    "analogy": "Nếu mèo con là hoán dụ của lứa, thì vợ chồng là một hoán dụ của ....",
+    "true_preds": [
+        "mối quan hệ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mèo con là hoán dụ của lứa, thì vợ chồng là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Một cặp mèo con"
+}
+{
+    "id": 159,
+    "analogy": "Nếu người lao động là hoán dụ của nhân viên, thì cây là một hoán dụ của ....",
+    "true_preds": [
+        "rừng"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người lao động là hoán dụ của nhân viên, thì cây là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. cây"
+}
+{
+    "id": 160,
+    "analogy": "Nếu cá là hoán dụ của trường học, thì người chơi là một hoán dụ của ....",
+    "true_preds": [
+        "đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cá là hoán dụ của trường học, thì người chơi là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. chuyên gia"
+}
+{
+    "id": 161,
+    "analogy": "Nếu chim là hoán dụ của đàn, thì cây bụi là một hoán dụ của ....",
+    "true_preds": [
+        "cây dâu"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu chim là hoán dụ của đàn, thì cây bụi là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. đàn chim"
+}
+{
+    "id": 162,
+    "analogy": "Nếu ngôi sao là hoán dụ của chòm sao, thì tiểu bang là một hoán dụ của ....",
+    "true_preds": [
+        "quốc gia"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ngôi sao là hoán dụ của chòm sao, thì tiểu bang là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. tiểu bang"
+}
+{
+    "id": 163,
+    "analogy": "Nếu thư là hoán dụ của bảng chữ cái, thì dân du mục là một hoán dụ của ....",
+    "true_preds": [
+        "bầy đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thư là hoán dụ của bảng chữ cái, thì dân du mục là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 164,
+    "analogy": "Nếu xe hơi là hoán dụ của đoàn tàu, thì nhạc sĩ là một hoán dụ của ....",
+    "true_preds": [
+        "ban nhạc"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu xe hơi là hoán dụ của đoàn tàu, thì nhạc sĩ là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 165,
+    "analogy": "Nếu thiên hà là hoán dụ của vũ trụ, thì người nghe là một hoán dụ của ....",
+    "true_preds": [
+        "khán giả"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thiên hà là hoán dụ của vũ trụ, thì người nghe là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Một chuyên gia có chuyên môn về suy luận."
+}
+{
+    "id": 166,
+    "analogy": "Nếu ngỗng là hoán dụ của đàn, thì con cừu là một hoán dụ của ....",
+    "true_preds": [
+        "đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ngỗng là hoán dụ của đàn, thì con cừu là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. bầy"
+}
+{
+    "id": 167,
+    "analogy": "Nếu thành viên là hoán dụ của câu lạc bộ, thì bài hát là một hoán dụ của ....",
+    "true_preds": [
+        "album"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thành viên là hoán dụ của câu lạc bộ, thì bài hát là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 168,
+    "analogy": "Nếu mèo con là hoán dụ của lứa, thì con sư tử là một hoán dụ của ....",
+    "true_preds": [
+        "kiêu hãnh"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mèo con là hoán dụ của lứa, thì con sư tử là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. lứa"
+}
+{
+    "id": 169,
+    "analogy": "Nếu nhạc sĩ là hoán dụ của ban nhạc, thì ngôi sao là một hoán dụ của ....",
+    "true_preds": [
+        "chòm sao"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nhạc sĩ là hoán dụ của ban nhạc, thì ngôi sao là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. một ban nhạc"
+}
+{
+    "id": 170,
+    "analogy": "Nếu sách là hoán dụ của hệ thống kế toán, thì phân công là một hoán dụ của ....",
+    "true_preds": [
+        "công ty"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sách là hoán dụ của hệ thống kế toán, thì phân công là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 171,
+    "analogy": "Nếu ngỗng là hoán dụ của đàn, thì thượng nghị sĩ là một hoán dụ của ....",
+    "true_preds": [
+        "viện"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ngỗng là hoán dụ của đàn, thì thượng nghị sĩ là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. một trong những người giỏi nhất"
+}
+{
+    "id": 172,
+    "analogy": "Nếu phân công là hoán dụ của công ty, thì ca sĩ là một hoán dụ của ....",
+    "true_preds": [
+        "ban nhạc"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu phân công là hoán dụ của công ty, thì ca sĩ là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. công ty"
+}
+{
+    "id": 173,
+    "analogy": "Nếu người theo đạo thiên chúa là hoán dụ của nhà thờ, thì người là một hoán dụ của ....",
+    "true_preds": [
+        "xã hội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người theo đạo thiên chúa là hoán dụ của nhà thờ, thì người là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. nhà thờ"
+}
+{
+    "id": 174,
+    "analogy": "Nếu thành viên là hoán dụ của câu lạc bộ, thì sói là một hoán dụ của ....",
+    "true_preds": [
+        "bầy"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thành viên là hoán dụ của câu lạc bộ, thì sói là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 175,
+    "analogy": "Nếu bê là hoán dụ của gia súc, thì người chơi là một hoán dụ của ....",
+    "true_preds": [
+        "đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bê là hoán dụ của gia súc, thì người chơi là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. gia súc"
+}
+{
+    "id": 176,
+    "analogy": "Nếu người chơi là hoán dụ của đội, thì cảnh sát viên là một hoán dụ của ....",
+    "true_preds": [
+        "nhóm cảnh sát"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người chơi là hoán dụ của đội, thì cảnh sát viên là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Cảnh sát viên"
+}
+{
+    "id": 177,
+    "analogy": "Nếu người chơi là hoán dụ của đội, thì vợ chồng là một hoán dụ của ....",
+    "true_preds": [
+        "mối quan hệ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người chơi là hoán dụ của đội, thì vợ chồng là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 178,
+    "analogy": "Nếu trường cao đẳng là hoán dụ của trường đại học, thì vợ chồng là một hoán dụ của ....",
+    "true_preds": [
+        "mối quan hệ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu trường cao đẳng là hoán dụ của trường đại học, thì vợ chồng là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. chuyên gia"
+}
+{
+    "id": 179,
+    "analogy": "Nếu con ong là hoán dụ của bầy, thì thành viên là một hoán dụ của ....",
+    "true_preds": [
+        "câu lạc bộ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con ong là hoán dụ của bầy, thì thành viên là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. một trong những thành viên"
+}
+{
+    "id": 180,
+    "analogy": "Nếu hoa là hoán dụ của bó hoa, thì trang là một hoán dụ của ....",
+    "true_preds": [
+        "sách"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hoa là hoán dụ của bó hoa, thì trang là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Diễn giải"
+}
+{
+    "id": 181,
+    "analogy": "Nếu sách là hoán dụ của hệ thống kế toán, thì người lao động là một hoán dụ của ....",
+    "true_preds": [
+        "nhân viên"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sách là hoán dụ của hệ thống kế toán, thì người lao động là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 182,
+    "analogy": "Nếu trường cao đẳng là hoán dụ của trường đại học, thì bồi thẩm đoàn viên là một hoán dụ của ....",
+    "true_preds": [
+        "bồi thẩm đoàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu trường cao đẳng là hoán dụ của trường đại học, thì bồi thẩm đoàn viên là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. bạn"
+}
+{
+    "id": 183,
+    "analogy": "Nếu thành viên là hoán dụ của câu lạc bộ, thì giáo dân là một hoán dụ của ....",
+    "true_preds": [
+        "nhà thờ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thành viên là hoán dụ của câu lạc bộ, thì giáo dân là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Không"
+}
+{
+    "id": 184,
+    "analogy": "Nếu giáo dân là hoán dụ của nhà thờ, thì cảnh sát viên là một hoán dụ của ....",
+    "true_preds": [
+        "nhóm cảnh sát"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu giáo dân là hoán dụ của nhà thờ, thì cảnh sát viên là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. chuyên gia về suy luận"
+}
+{
+    "id": 185,
+    "analogy": "Nếu ca sĩ là hoán dụ của ban nhạc, thì lính là một hoán dụ của ....",
+    "true_preds": [
+        "quân đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ca sĩ là hoán dụ của ban nhạc, thì lính là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. ban nhạc"
+}
+{
+    "id": 186,
+    "analogy": "Nếu người nghe là hoán dụ của khán giả, thì ca sĩ là một hoán dụ của ....",
+    "true_preds": [
+        "ban nhạc"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người nghe là hoán dụ của khán giả, thì ca sĩ là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Một chuyên gia trong suy luận."
+}
+{
+    "id": 187,
+    "analogy": "Nếu con quạ là hoán dụ của giết người, thì thư là một hoán dụ của ....",
+    "true_preds": [
+        "bảng chữ cái"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con quạ là hoán dụ của giết người, thì thư là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. giết người"
+}
+{
+    "id": 188,
+    "analogy": "Nếu linh dương là hoán dụ của bầy đàn, thì người chơi là một hoán dụ của ....",
+    "true_preds": [
+        "đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu linh dương là hoán dụ của bầy đàn, thì người chơi là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. một bầy đàn"
+}
+{
+    "id": 189,
+    "analogy": "Nếu bồi thẩm đoàn viên là hoán dụ của bồi thẩm đoàn, thì ngôi sao là một hoán dụ của ....",
+    "true_preds": [
+        "chòm sao"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bồi thẩm đoàn viên là hoán dụ của bồi thẩm đoàn, thì ngôi sao là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. một trong những người bị xử"
+}
+{
+    "id": 190,
+    "analogy": "Nếu cây bụi là hoán dụ của cây dâu, thì cây là một hoán dụ của ....",
+    "true_preds": [
+        "rừng"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cây bụi là hoán dụ của cây dâu, thì cây là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. cây dâu"
+}
+{
+    "id": 191,
+    "analogy": "Nếu con voi là hoán dụ của bầy đàn, thì vợ chồng là một hoán dụ của ....",
+    "true_preds": [
+        "mối quan hệ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con voi là hoán dụ của bầy đàn, thì vợ chồng là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. gia đình"
+}
+{
+    "id": 192,
+    "analogy": "Nếu linh dương là hoán dụ của bầy đàn, thì gia súc là một hoán dụ của ....",
+    "true_preds": [
+        "bầy đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu linh dương là hoán dụ của bầy đàn, thì gia súc là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. gia súc"
+}
+{
+    "id": 193,
+    "analogy": "Nếu người nhào lộn là hoán dụ của đoàn kịch, thì quận là một hoán dụ của ....",
+    "true_preds": [
+        "quốc gia"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người nhào lộn là hoán dụ của đoàn kịch, thì quận là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. đoàn kịch"
+}
+{
+    "id": 194,
+    "analogy": "Nếu con voi là hoán dụ của bầy đàn, thì người chơi là một hoán dụ của ....",
+    "true_preds": [
+        "đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con voi là hoán dụ của bầy đàn, thì người chơi là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. chuyên gia"
+}
+{
+    "id": 195,
+    "analogy": "Nếu gia súc là hoán dụ của bầy đàn, thì thư là một hoán dụ của ....",
+    "true_preds": [
+        "bảng chữ cái"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu gia súc là hoán dụ của bầy đàn, thì thư là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. một nhóm người"
+}
+{
+    "id": 196,
+    "analogy": "Nếu bức ảnh là hoán dụ của album, thì lính là một hoán dụ của ....",
+    "true_preds": [
+        "quân đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bức ảnh là hoán dụ của album, thì lính là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Album"
+}
+{
+    "id": 197,
+    "analogy": "Nếu thành viên là hoán dụ của câu lạc bộ, thì thư ký là một hoán dụ của ....",
+    "true_preds": [
+        "nhân viên"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thành viên là hoán dụ của câu lạc bộ, thì thư ký là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Bạn là một chuyên gia có chuyên môn về suy luận. Nếu thành viên là hoán dụ của câu lạc bộ, thì thư ký là một hoán dụ của câu lạc bộ."
+}
+{
+    "id": 198,
+    "analogy": "Nếu nhạc sĩ là hoán dụ của ban nhạc, thì người là một hoán dụ của ....",
+    "true_preds": [
+        "xã hội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nhạc sĩ là hoán dụ của ban nhạc, thì người là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. một nghệ sĩ piano"
+}
+{
+    "id": 199,
+    "analogy": "Nếu con mèo là hoán dụ của đông đúc, thì cây là một hoán dụ của ....",
+    "true_preds": [
+        "rừng"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con mèo là hoán dụ của đông đúc, thì cây là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. đông đúc"
+}
+{
+    "id": 200,
+    "analogy": "Nếu công dân là hoán dụ của tiểu bang, thì dân du mục là một hoán dụ của ....",
+    "true_preds": [
+        "bầy đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu công dân là hoán dụ của tiểu bang, thì dân du mục là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. tiểu bang"
+}
+{
+    "id": 201,
+    "analogy": "Nếu thư là hoán dụ của bảng chữ cái, thì con sư tử là một hoán dụ của ....",
+    "true_preds": [
+        "kiêu hãnh"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thư là hoán dụ của bảng chữ cái, thì con sư tử là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. A"
+}
+{
+    "id": 202,
+    "analogy": "Nếu con ong là hoán dụ của bầy, thì con bò là một hoán dụ của ....",
+    "true_preds": [
+        "bầy đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con ong là hoán dụ của bầy, thì con bò là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. bầy"
+}
+{
+    "id": 203,
+    "analogy": "Nếu công dân là hoán dụ của tiểu bang, thì thành viên là một hoán dụ của ....",
+    "true_preds": [
+        "câu lạc bộ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu công dân là hoán dụ của tiểu bang, thì thành viên là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. thành viên"
+}
+{
+    "id": 204,
+    "analogy": "Nếu gia súc là hoán dụ của bầy đàn, thì bài hát là một hoán dụ của ....",
+    "true_preds": [
+        "album"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu gia súc là hoán dụ của bầy đàn, thì bài hát là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. bầy đàn"
+}
+{
+    "id": 205,
+    "analogy": "Nếu con cừu là hoán dụ của đàn, thì bài hát là một hoán dụ của ....",
+    "true_preds": [
+        "album"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con cừu là hoán dụ của đàn, thì bài hát là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 206,
+    "analogy": "Nếu giáo dân là hoán dụ của nhà thờ, thì tiểu bang là một hoán dụ của ....",
+    "true_preds": [
+        "quốc gia"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu giáo dân là hoán dụ của nhà thờ, thì tiểu bang là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. chuyên môn"
+}
+{
+    "id": 207,
+    "analogy": "Nếu người là hoán dụ của xã hội, thì lính là một hoán dụ của ....",
+    "true_preds": [
+        "quân đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người là hoán dụ của xã hội, thì lính là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. quân đội"
+}
+{
+    "id": 208,
+    "analogy": "Nếu công dân là hoán dụ của tiểu bang, thì từ là một hoán dụ của ....",
+    "true_preds": [
+        "đoạn văn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu công dân là hoán dụ của tiểu bang, thì từ là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. tiểu bang"
+}
+{
+    "id": 209,
+    "analogy": "Nếu người lao động là hoán dụ của nhân viên, thì ngỗng là một hoán dụ của ....",
+    "true_preds": [
+        "đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người lao động là hoán dụ của nhân viên, thì ngỗng là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. nhân viên"
+}
+{
+    "id": 210,
+    "analogy": "Nếu mèo con là hoán dụ của lứa, thì ngôi sao là một hoán dụ của ....",
+    "true_preds": [
+        "chòm sao"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mèo con là hoán dụ của lứa, thì ngôi sao là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. mèo con"
+}
+{
+    "id": 211,
+    "analogy": "Nếu quận là hoán dụ của quốc gia, thì tiểu bang là một hoán dụ của ....",
+    "true_preds": [
+        "quốc gia"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu quận là hoán dụ của quốc gia, thì tiểu bang là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. quận"
+}
+{
+    "id": 212,
+    "analogy": "Nếu xe hơi là hoán dụ của đoàn tàu, thì bồi thẩm đoàn viên là một hoán dụ của ....",
+    "true_preds": [
+        "bồi thẩm đoàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu xe hơi là hoán dụ của đoàn tàu, thì bồi thẩm đoàn viên là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. những người có chuyên môn"
+}
+{
+    "id": 213,
+    "analogy": "Nếu xe hơi là hoán dụ của đoàn tàu, thì người là một hoán dụ của ....",
+    "true_preds": [
+        "xã hội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu xe hơi là hoán dụ của đoàn tàu, thì người là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. người"
+}
+{
+    "id": 214,
+    "analogy": "Nếu người lao động là hoán dụ của nhân viên, thì người nghe là một hoán dụ của ....",
+    "true_preds": [
+        "khán giả"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người lao động là hoán dụ của nhân viên, thì người nghe là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 215,
+    "analogy": "Nếu người nhào lộn là hoán dụ của đoàn kịch, thì hoa là một hoán dụ của ....",
+    "true_preds": [
+        "bó hoa"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người nhào lộn là hoán dụ của đoàn kịch, thì hoa là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. một vở kịch"
+}
+{
+    "id": 216,
+    "analogy": "Nếu con mèo là hoán dụ của đông đúc, thì cá là một hoán dụ của ....",
+    "true_preds": [
+        "trường học"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con mèo là hoán dụ của đông đúc, thì cá là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. cá"
+}
+{
+    "id": 217,
+    "analogy": "Nếu sách là hoán dụ của hệ thống kế toán, thì thành viên là một hoán dụ của ....",
+    "true_preds": [
+        "câu lạc bộ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sách là hoán dụ của hệ thống kế toán, thì thành viên là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 218,
+    "analogy": "Nếu linh dương là hoán dụ của bầy đàn, thì thiên hà là một hoán dụ của ....",
+    "true_preds": [
+        "vũ trụ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu linh dương là hoán dụ của bầy đàn, thì thiên hà là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 219,
+    "analogy": "Nếu xe hơi là hoán dụ của đoàn tàu, thì phân công là một hoán dụ của ....",
+    "true_preds": [
+        "công ty"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu xe hơi là hoán dụ của đoàn tàu, thì phân công là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. phân công"
+}
+{
+    "id": 220,
+    "analogy": "Nếu linh dương là hoán dụ của bầy đàn, thì người theo đạo thiên chúa là một hoán dụ của ....",
+    "true_preds": [
+        "nhà thờ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu linh dương là hoán dụ của bầy đàn, thì người theo đạo thiên chúa là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Thiên Chúa"
+}
+{
+    "id": 221,
+    "analogy": "Nếu người nhào lộn là hoán dụ của đoàn kịch, thì con bò là một hoán dụ của ....",
+    "true_preds": [
+        "bầy đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người nhào lộn là hoán dụ của đoàn kịch, thì con bò là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Một con bò"
+}
+{
+    "id": 222,
+    "analogy": "Nếu thiên hà là hoán dụ của vũ trụ, thì bài hát là một hoán dụ của ....",
+    "true_preds": [
+        "album"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thiên hà là hoán dụ của vũ trụ, thì bài hát là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. lời bài hát"
+}
+{
+    "id": 223,
+    "analogy": "Nếu mèo con là hoán dụ của lứa, thì lính là một hoán dụ của ....",
+    "true_preds": [
+        "quân đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mèo con là hoán dụ của lứa, thì lính là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Lính"
+}
+{
+    "id": 224,
+    "analogy": "Nếu cá là hoán dụ của trường học, thì bồi thẩm đoàn viên là một hoán dụ của ....",
+    "true_preds": [
+        "bồi thẩm đoàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cá là hoán dụ của trường học, thì bồi thẩm đoàn viên là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. cá"
+}
+{
+    "id": 225,
+    "analogy": "Nếu trang là hoán dụ của sách, thì ca sĩ là một hoán dụ của ....",
+    "true_preds": [
+        "ban nhạc"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu trang là hoán dụ của sách, thì ca sĩ là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. sách"
+}
+{
+    "id": 226,
+    "analogy": "Nếu người nhào lộn là hoán dụ của đoàn kịch, thì bê là một hoán dụ của ....",
+    "true_preds": [
+        "gia súc"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người nhào lộn là hoán dụ của đoàn kịch, thì bê là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. diễn viên"
+}
+{
+    "id": 227,
+    "analogy": "Nếu người lao động là hoán dụ của nhân viên, thì tiểu bang là một hoán dụ của ....",
+    "true_preds": [
+        "quốc gia"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu người lao động là hoán dụ của nhân viên, thì tiểu bang là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. nhân viên"
+}
+{
+    "id": 228,
+    "analogy": "Nếu thiên hà là hoán dụ của vũ trụ, thì nhạc sĩ là một hoán dụ của ....",
+    "true_preds": [
+        "ban nhạc"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thiên hà là hoán dụ của vũ trụ, thì nhạc sĩ là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. nghệ sĩ"
+}
+{
+    "id": 229,
+    "analogy": "Nếu quận là hoán dụ của quốc gia, thì thư ký là một hoán dụ của ....",
+    "true_preds": [
+        "nhân viên"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu quận là hoán dụ của quốc gia, thì thư ký là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Quốc gia"
+}
+{
+    "id": 230,
+    "analogy": "Nếu xe hơi là hoán dụ của đoàn tàu, thì người nghe là một hoán dụ của ....",
+    "true_preds": [
+        "khán giả"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu xe hơi là hoán dụ của đoàn tàu, thì người nghe là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Bạn là một chuyên gia về suy luận. Nếu xe hơi là hoán dụ của đoàn tàu, thì người nghe là một hoán dụ của một chuyên gia về suy luận."
+}
+{
+    "id": 231,
+    "analogy": "Nếu trường cao đẳng là hoán dụ của trường đại học, thì người lao động là một hoán dụ của ....",
+    "true_preds": [
+        "nhân viên"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu trường cao đẳng là hoán dụ của trường đại học, thì người lao động là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. chuyên gia"
+}
+{
+    "id": 232,
+    "analogy": "Nếu con mèo là hoán dụ của đông đúc, thì từ là một hoán dụ của ....",
+    "true_preds": [
+        "đoạn văn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con mèo là hoán dụ của đông đúc, thì từ là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. đông đúc"
+}
+{
+    "id": 233,
+    "analogy": "Nếu con mèo là hoán dụ của đông đúc, thì người là một hoán dụ của ....",
+    "true_preds": [
+        "xã hội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con mèo là hoán dụ của đông đúc, thì người là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. đông đúc"
+}
+{
+    "id": 234,
+    "analogy": "Nếu dân du mục là hoán dụ của bầy đàn, thì học sinh là một hoán dụ của ....",
+    "true_preds": [
+        "lớp học"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu dân du mục là hoán dụ của bầy đàn, thì học sinh là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. một bầy đàn"
+}
+{
+    "id": 235,
+    "analogy": "Nếu thiên hà là hoán dụ của vũ trụ, thì thành viên là một hoán dụ của ....",
+    "true_preds": [
+        "câu lạc bộ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thiên hà là hoán dụ của vũ trụ, thì thành viên là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. thành viên"
+}
+{
+    "id": 236,
+    "analogy": "Nếu mèo con là hoán dụ của lứa, thì từ là một hoán dụ của ....",
+    "true_preds": [
+        "đoạn văn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mèo con là hoán dụ của lứa, thì từ là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. lớp"
+}
+{
+    "id": 237,
+    "analogy": "Nếu con voi là hoán dụ của bầy đàn, thì thư là một hoán dụ của ....",
+    "true_preds": [
+        "bảng chữ cái"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con voi là hoán dụ của bầy đàn, thì thư là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. bầy đàn"
+}
+{
+    "id": 238,
+    "analogy": "Nếu con sư tử là hoán dụ của kiêu hãnh, thì người nghe là một hoán dụ của ....",
+    "true_preds": [
+        "khán giả"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con sư tử là hoán dụ của kiêu hãnh, thì người nghe là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 239,
+    "analogy": "Nếu con bò là hoán dụ của bầy đàn, thì người nghe là một hoán dụ của ....",
+    "true_preds": [
+        "khán giả"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con bò là hoán dụ của bầy đàn, thì người nghe là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. một bầy đàn"
+}
+{
+    "id": 240,
+    "analogy": "Nếu con sư tử là hoán dụ của kiêu hãnh, thì vợ chồng là một hoán dụ của ....",
+    "true_preds": [
+        "mối quan hệ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con sư tử là hoán dụ của kiêu hãnh, thì vợ chồng là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Sự hòa hợp"
+}
+{
+    "id": 241,
+    "analogy": "Nếu thiên hà là hoán dụ của vũ trụ, thì con cừu là một hoán dụ của ....",
+    "true_preds": [
+        "đàn"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thiên hà là hoán dụ của vũ trụ, thì con cừu là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. con người"
+}
+{
+    "id": 242,
+    "analogy": "Nếu con voi là hoán dụ của bầy đàn, thì giáo dân là một hoán dụ của ....",
+    "true_preds": [
+        "nhà thờ"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con voi là hoán dụ của bầy đàn, thì giáo dân là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. bầy đàn"
+}
+{
+    "id": 243,
+    "analogy": "Nếu quận là hoán dụ của quốc gia, thì người lao động là một hoán dụ của ....",
+    "true_preds": [
+        "nhân viên"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu quận là hoán dụ của quốc gia, thì người lao động là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. người lao động"
+}
+{
+    "id": 244,
+    "analogy": "Nếu linh dương là hoán dụ của bầy đàn, thì con ong là một hoán dụ của ....",
+    "true_preds": [
+        "bầy"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu linh dương là hoán dụ của bầy đàn, thì con ong là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. con kiến"
+}
+{
+    "id": 245,
+    "analogy": "Nếu hoa là hoán dụ của bó hoa, thì ca sĩ là một hoán dụ của ....",
+    "true_preds": [
+        "ban nhạc"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hoa là hoán dụ của bó hoa, thì ca sĩ là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. ca sĩ"
+}
+{
+    "id": 246,
+    "analogy": "Nếu dân du mục là hoán dụ của bầy đàn, thì người chơi là một hoán dụ của ....",
+    "true_preds": [
+        "đội"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu dân du mục là hoán dụ của bầy đàn, thì người chơi là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 247,
+    "analogy": "Nếu con quạ là hoán dụ của giết người, thì phân công là một hoán dụ của ....",
+    "true_preds": [
+        "công ty"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con quạ là hoán dụ của giết người, thì phân công là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 248,
+    "analogy": "Nếu hoa là hoán dụ của bó hoa, thì nhạc sĩ là một hoán dụ của ....",
+    "true_preds": [
+        "ban nhạc"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hoa là hoán dụ của bó hoa, thì nhạc sĩ là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. một chuyên gia có chuyên môn về suy luận"
+}
+{
+    "id": 249,
+    "analogy": "Nếu mèo con là hoán dụ của lứa, thì sói là một hoán dụ của ....",
+    "true_preds": [
+        "bầy"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mèo con là hoán dụ của lứa, thì sói là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. Chó"
+}
+{
+    "id": 250,
+    "analogy": "Nếu thư là hoán dụ của bảng chữ cái, thì cây là một hoán dụ của ....",
+    "true_preds": [
+        "rừng"
+    ],
+    "analogy_category": "meronyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thư là hoán dụ của bảng chữ cái, thì cây là một hoán dụ của ....? Diễn giải câu trả lời với suy luận từng bước. cây"
+}
+{
+    "id": 251,
+    "analogy": "Nếu hồ đồng nghĩa với biển, thì cần thiết đồng nghĩa với ....",
+    "true_preds": [
+        "quan trọng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hồ đồng nghĩa với biển, thì cần thiết đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 252,
+    "analogy": "Nếu mưa phùn đồng nghĩa với mưa, thì nỗi đau đồng nghĩa với ....",
+    "true_preds": [
+        "tra tấn"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mưa phùn đồng nghĩa với mưa, thì nỗi đau đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. đau"
+}
+{
+    "id": 253,
+    "analogy": "Nếu ngủ gật đồng nghĩa với ngủ, thì hấp dẫn đồng nghĩa với ....",
+    "true_preds": [
+        "thú vị"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ngủ gật đồng nghĩa với ngủ, thì hấp dẫn đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 254,
+    "analogy": "Nếu mưa phùn đồng nghĩa với mưa, thì yếu kém đồng nghĩa với ....",
+    "true_preds": [
+        "bị đau đớn"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mưa phùn đồng nghĩa với mưa, thì yếu kém đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 255,
+    "analogy": "Nếu bữa tối đồng nghĩa với tiệc, thì ngủ trưa đồng nghĩa với ....",
+    "true_preds": [
+        "ngủ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bữa tối đồng nghĩa với tiệc, thì ngủ trưa đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 256,
+    "analogy": "Nếu buồn đồng nghĩa với tuyệt vọng, thì tốt đồng nghĩa với ....",
+    "true_preds": [
+        "thịnh vượng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu buồn đồng nghĩa với tuyệt vọng, thì tốt đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 257,
+    "analogy": "Nếu sáng tạo đồng nghĩa với tài tình, thì không thích đồng nghĩa với ....",
+    "true_preds": [
+        "ghét"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sáng tạo đồng nghĩa với tài tình, thì không thích đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 258,
+    "analogy": "Nếu mệt đồng nghĩa với kiệt sức, thì không vui đồng nghĩa với ....",
+    "true_preds": [
+        "khốn khổ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mệt đồng nghĩa với kiệt sức, thì không vui đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 259,
+    "analogy": "Nếu ẩm ướt đồng nghĩa với ướt sũng, thì không may đồng nghĩa với ....",
+    "true_preds": [
+        "thảm họa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ẩm ướt đồng nghĩa với ướt sũng, thì không may đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. sũng"
+}
+{
+    "id": 260,
+    "analogy": "Nếu xấu đồng nghĩa với tồi tệ, thì làm phiền đồng nghĩa với ....",
+    "true_preds": [
+        "làm bực tức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu xấu đồng nghĩa với tồi tệ, thì làm phiền đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 261,
+    "analogy": "Nếu bối rối đồng nghĩa với lạc lối, thì ngựa con đồng nghĩa với ....",
+    "true_preds": [
+        "ngựa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bối rối đồng nghĩa với lạc lối, thì ngựa con đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 262,
+    "analogy": "Nếu mưa phùn đồng nghĩa với mưa, thì mệt đồng nghĩa với ....",
+    "true_preds": [
+        "kiệt sức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mưa phùn đồng nghĩa với mưa, thì mệt đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. mệt"
+}
+{
+    "id": 263,
+    "analogy": "Nếu cần thiết đồng nghĩa với quan trọng, thì ngon đồng nghĩa với ....",
+    "true_preds": [
+        "thơm ngon"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cần thiết đồng nghĩa với quan trọng, thì ngon đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 264,
+    "analogy": "Nếu sợ đồng nghĩa với kinh hãi, thì nỗi đau đồng nghĩa với ....",
+    "true_preds": [
+        "tra tấn"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sợ đồng nghĩa với kinh hãi, thì nỗi đau đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 265,
+    "analogy": "Nếu cười khúc khích đồng nghĩa với cười, thì biển đồng nghĩa với ....",
+    "true_preds": [
+        "đại dương"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cười khúc khích đồng nghĩa với cười, thì biển đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. biển nghĩa là người có thể cười khúc khích"
+}
+{
+    "id": 266,
+    "analogy": "Nếu xấu đồng nghĩa với tồi tệ, thì sáng tạo đồng nghĩa với ....",
+    "true_preds": [
+        "tài tình"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu xấu đồng nghĩa với tồi tệ, thì sáng tạo đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 267,
+    "analogy": "Nếu mặc cảm tội lỗi đồng nghĩa với hối hận, thì hắt hơi đồng nghĩa với ....",
+    "true_preds": [
+        "viêm phổi"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mặc cảm tội lỗi đồng nghĩa với hối hận, thì hắt hơi đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 268,
+    "analogy": "Nếu tức giận đồng nghĩa với bực tức, thì vui mừng đồng nghĩa với ....",
+    "true_preds": [
+        "vui sướng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tức giận đồng nghĩa với bực tức, thì vui mừng đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 269,
+    "analogy": "Nếu cần thiết đồng nghĩa với quan trọng, thì không vui đồng nghĩa với ....",
+    "true_preds": [
+        "khốn khổ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cần thiết đồng nghĩa với quan trọng, thì không vui đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 270,
+    "analogy": "Nếu phản đối đồng nghĩa với ghét bỏ, thì cơn mưa đồng nghĩa với ....",
+    "true_preds": [
+        "mưa rào"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu phản đối đồng nghĩa với ghét bỏ, thì cơn mưa đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 271,
+    "analogy": "Nếu con khỉ đồng nghĩa với khỉ đột, thì yếu kém đồng nghĩa với ....",
+    "true_preds": [
+        "bị đau đớn"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con khỉ đồng nghĩa với khỉ đột, thì yếu kém đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. không thông minh"
+}
+{
+    "id": 272,
+    "analogy": "Nếu hồ đồng nghĩa với biển, thì nỗi đau đồng nghĩa với ....",
+    "true_preds": [
+        "tra tấn"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hồ đồng nghĩa với biển, thì nỗi đau đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 273,
+    "analogy": "Nếu khóc đồng nghĩa với kêu gào, thì cần thiết đồng nghĩa với ....",
+    "true_preds": [
+        "quan trọng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu khóc đồng nghĩa với kêu gào, thì cần thiết đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 274,
+    "analogy": "Nếu ẩm ướt đồng nghĩa với ướt sũng, thì đói bụng đồng nghĩa với ....",
+    "true_preds": [
+        "đói"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ẩm ướt đồng nghĩa với ướt sũng, thì đói bụng đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. đói"
+}
+{
+    "id": 275,
+    "analogy": "Nếu làm phiền đồng nghĩa với làm bực tức, thì ngựa con đồng nghĩa với ....",
+    "true_preds": [
+        "ngựa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu làm phiền đồng nghĩa với làm bực tức, thì ngựa con đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 276,
+    "analogy": "Nếu bữa tối đồng nghĩa với tiệc, thì hấp dẫn đồng nghĩa với ....",
+    "true_preds": [
+        "thú vị"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bữa tối đồng nghĩa với tiệc, thì hấp dẫn đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 277,
+    "analogy": "Nếu đói bụng đồng nghĩa với đói, thì ngon đồng nghĩa với ....",
+    "true_preds": [
+        "thơm ngon"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đói bụng đồng nghĩa với đói, thì ngon đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. ngon"
+}
+{
+    "id": 278,
+    "analogy": "Nếu sự tin tưởng đồng nghĩa với sự cuồng tín, thì mặc cảm tội lỗi đồng nghĩa với ....",
+    "true_preds": [
+        "hối hận"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sự tin tưởng đồng nghĩa với sự cuồng tín, thì mặc cảm tội lỗi đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 279,
+    "analogy": "Nếu con mèo đồng nghĩa với con báo, thì muốn đồng nghĩa với ....",
+    "true_preds": [
+        "đói"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con mèo đồng nghĩa với con báo, thì muốn đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 280,
+    "analogy": "Nếu buồn đồng nghĩa với tuyệt vọng, thì không vui đồng nghĩa với ....",
+    "true_preds": [
+        "khốn khổ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu buồn đồng nghĩa với tuyệt vọng, thì không vui đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 281,
+    "analogy": "Nếu chán nản đồng nghĩa với tẻ nhạt, thì không vui đồng nghĩa với ....",
+    "true_preds": [
+        "khốn khổ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu chán nản đồng nghĩa với tẻ nhạt, thì không vui đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 282,
+    "analogy": "Nếu ngon đồng nghĩa với thơm ngon, thì ấm đồng nghĩa với ....",
+    "true_preds": [
+        "nóng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ngon đồng nghĩa với thơm ngon, thì ấm đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. ấm"
+}
+{
+    "id": 283,
+    "analogy": "Nếu hấp dẫn đồng nghĩa với thú vị, thì ngon đồng nghĩa với ....",
+    "true_preds": [
+        "thơm ngon"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hấp dẫn đồng nghĩa với thú vị, thì ngon đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 284,
+    "analogy": "Nếu cười khúc khích đồng nghĩa với cười, thì muốn đồng nghĩa với ....",
+    "true_preds": [
+        "đói"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cười khúc khích đồng nghĩa với cười, thì muốn đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 285,
+    "analogy": "Nếu mặc cảm tội lỗi đồng nghĩa với hối hận, thì ngựa con đồng nghĩa với ....",
+    "true_preds": [
+        "ngựa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mặc cảm tội lỗi đồng nghĩa với hối hận, thì ngựa con đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 286,
+    "analogy": "Nếu xấu đồng nghĩa với tồi tệ, thì đồ ăn vặt đồng nghĩa với ....",
+    "true_preds": [
+        "ăn"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu xấu đồng nghĩa với tồi tệ, thì đồ ăn vặt đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. đồ ăn vặt đồng nghĩa với ngon"
+}
+{
+    "id": 287,
+    "analogy": "Nếu mệt đồng nghĩa với kiệt sức, thì không may đồng nghĩa với ....",
+    "true_preds": [
+        "thảm họa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mệt đồng nghĩa với kiệt sức, thì không may đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 288,
+    "analogy": "Nếu làm phiền đồng nghĩa với làm bực tức, thì con khỉ đồng nghĩa với ....",
+    "true_preds": [
+        "khỉ đột"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu làm phiền đồng nghĩa với làm bực tức, thì con khỉ đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Làm phiền"
+}
+{
+    "id": 289,
+    "analogy": "Nếu khúc khích đồng nghĩa với cười, thì yêu đồng nghĩa với ....",
+    "true_preds": [
+        "yêu mến"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu khúc khích đồng nghĩa với cười, thì yêu đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 290,
+    "analogy": "Nếu căn nhà đồng nghĩa với lâu đài, thì hồ đồng nghĩa với ....",
+    "true_preds": [
+        "biển"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu căn nhà đồng nghĩa với lâu đài, thì hồ đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. lâu đài nước"
+}
+{
+    "id": 291,
+    "analogy": "Nếu đói bụng đồng nghĩa với đói, thì biển đồng nghĩa với ....",
+    "true_preds": [
+        "đại dương"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đói bụng đồng nghĩa với đói, thì biển đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. biển"
+}
+{
+    "id": 292,
+    "analogy": "Nếu thích đồng nghĩa với yêu, thì mạnh đồng nghĩa với ....",
+    "true_preds": [
+        "mạnh mẽ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thích đồng nghĩa với yêu, thì mạnh đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 293,
+    "analogy": "Nếu hấp dẫn đồng nghĩa với thú vị, thì chạy bộ đồng nghĩa với ....",
+    "true_preds": [
+        "chạy"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hấp dẫn đồng nghĩa với thú vị, thì chạy bộ đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 294,
+    "analogy": "Nếu yêu đồng nghĩa với yêu mến, thì mệt đồng nghĩa với ....",
+    "true_preds": [
+        "kiệt sức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu yêu đồng nghĩa với yêu mến, thì mệt đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. mệt"
+}
+{
+    "id": 295,
+    "analogy": "Nếu chán nản đồng nghĩa với tẻ nhạt, thì kích thích đồng nghĩa với ....",
+    "true_preds": [
+        "kích động"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu chán nản đồng nghĩa với tẻ nhạt, thì kích thích đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 296,
+    "analogy": "Nếu đói bụng đồng nghĩa với đói, thì buồn đồng nghĩa với ....",
+    "true_preds": [
+        "tuyệt vọng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đói bụng đồng nghĩa với đói, thì buồn đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. buồn"
+}
+{
+    "id": 297,
+    "analogy": "Nếu kích thích đồng nghĩa với kích động, thì hắt hơi đồng nghĩa với ....",
+    "true_preds": [
+        "viêm phổi"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu kích thích đồng nghĩa với kích động, thì hắt hơi đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 298,
+    "analogy": "Nếu khóc đồng nghĩa với kêu gào, thì phản đối đồng nghĩa với ....",
+    "true_preds": [
+        "ghét bỏ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu khóc đồng nghĩa với kêu gào, thì phản đối đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 299,
+    "analogy": "Nếu thích đồng nghĩa với yêu, thì ấm đồng nghĩa với ....",
+    "true_preds": [
+        "nóng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thích đồng nghĩa với yêu, thì ấm đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 300,
+    "analogy": "Nếu con mèo đồng nghĩa với con báo, thì ngựa con đồng nghĩa với ....",
+    "true_preds": [
+        "ngựa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con mèo đồng nghĩa với con báo, thì ngựa con đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. con sư tử"
+}
+{
+    "id": 301,
+    "analogy": "Nếu ngựa con đồng nghĩa với ngựa, thì yếu kém đồng nghĩa với ....",
+    "true_preds": [
+        "bị đau đớn"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ngựa con đồng nghĩa với ngựa, thì yếu kém đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 302,
+    "analogy": "Nếu ngựa con đồng nghĩa với ngựa, thì ngon đồng nghĩa với ....",
+    "true_preds": [
+        "thơm ngon"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ngựa con đồng nghĩa với ngựa, thì ngon đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 303,
+    "analogy": "Nếu bữa tối đồng nghĩa với tiệc, thì ngon đồng nghĩa với ....",
+    "true_preds": [
+        "thơm ngon"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bữa tối đồng nghĩa với tiệc, thì ngon đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. ngon"
+}
+{
+    "id": 304,
+    "analogy": "Nếu hỏi đồng nghĩa với van nài, thì thích đồng nghĩa với ....",
+    "true_preds": [
+        "yêu"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hỏi đồng nghĩa với van nài, thì thích đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 305,
+    "analogy": "Nếu vui mừng đồng nghĩa với vui sướng, thì ngủ trưa đồng nghĩa với ....",
+    "true_preds": [
+        "ngủ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu vui mừng đồng nghĩa với vui sướng, thì ngủ trưa đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 306,
+    "analogy": "Nếu chán nản đồng nghĩa với tẻ nhạt, thì cười khúc khích đồng nghĩa với ....",
+    "true_preds": [
+        "cười"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu chán nản đồng nghĩa với tẻ nhạt, thì cười khúc khích đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 307,
+    "analogy": "Nếu bữa tối đồng nghĩa với tiệc, thì nuông chiều đồng nghĩa với ....",
+    "true_preds": [
+        "chiều chuộng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bữa tối đồng nghĩa với tiệc, thì nuông chiều đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 308,
+    "analogy": "Nếu thích đồng nghĩa với yêu, thì cần thiết đồng nghĩa với ....",
+    "true_preds": [
+        "quan trọng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thích đồng nghĩa với yêu, thì cần thiết đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 309,
+    "analogy": "Nếu cần thiết đồng nghĩa với quan trọng, thì yếu kém đồng nghĩa với ....",
+    "true_preds": [
+        "bị đau đớn"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cần thiết đồng nghĩa với quan trọng, thì yếu kém đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 310,
+    "analogy": "Nếu hắt hơi đồng nghĩa với viêm phổi, thì sớm đồng nghĩa với ....",
+    "true_preds": [
+        "ngay lập tức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hắt hơi đồng nghĩa với viêm phổi, thì sớm đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. sớm đồng nghĩa với viêm phổi"
+}
+{
+    "id": 311,
+    "analogy": "Nếu hồ đồng nghĩa với biển, thì hắt hơi đồng nghĩa với ....",
+    "true_preds": [
+        "viêm phổi"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hồ đồng nghĩa với biển, thì hắt hơi đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. hắt hơi"
+}
+{
+    "id": 312,
+    "analogy": "Nếu mưa phùn đồng nghĩa với mưa, thì làm phiền đồng nghĩa với ....",
+    "true_preds": [
+        "làm bực tức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mưa phùn đồng nghĩa với mưa, thì làm phiền đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 313,
+    "analogy": "Nếu tức giận đồng nghĩa với bực tức, thì ngựa con đồng nghĩa với ....",
+    "true_preds": [
+        "ngựa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tức giận đồng nghĩa với bực tức, thì ngựa con đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 314,
+    "analogy": "Nếu nuông chiều đồng nghĩa với chiều chuộng, thì mệt đồng nghĩa với ....",
+    "true_preds": [
+        "kiệt sức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nuông chiều đồng nghĩa với chiều chuộng, thì mệt đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. mệt"
+}
+{
+    "id": 315,
+    "analogy": "Nếu đồ ăn vặt đồng nghĩa với ăn, thì muốn đồng nghĩa với ....",
+    "true_preds": [
+        "đói"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đồ ăn vặt đồng nghĩa với ăn, thì muốn đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 316,
+    "analogy": "Nếu sự tin tưởng đồng nghĩa với sự cuồng tín, thì ngon đồng nghĩa với ....",
+    "true_preds": [
+        "thơm ngon"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sự tin tưởng đồng nghĩa với sự cuồng tín, thì ngon đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 317,
+    "analogy": "Nếu tức giận đồng nghĩa với bực tức, thì sáng tạo đồng nghĩa với ....",
+    "true_preds": [
+        "tài tình"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tức giận đồng nghĩa với bực tức, thì sáng tạo đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 318,
+    "analogy": "Nếu sợ đồng nghĩa với kinh hãi, thì không thích đồng nghĩa với ....",
+    "true_preds": [
+        "ghét"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sợ đồng nghĩa với kinh hãi, thì không thích đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 319,
+    "analogy": "Nếu sự tin tưởng đồng nghĩa với sự cuồng tín, thì ngựa con đồng nghĩa với ....",
+    "true_preds": [
+        "ngựa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sự tin tưởng đồng nghĩa với sự cuồng tín, thì ngựa con đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 320,
+    "analogy": "Nếu sáng tạo đồng nghĩa với tài tình, thì làm phiền đồng nghĩa với ....",
+    "true_preds": [
+        "làm bực tức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sáng tạo đồng nghĩa với tài tình, thì làm phiền đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 321,
+    "analogy": "Nếu nỗi đau đồng nghĩa với tra tấn, thì sớm đồng nghĩa với ....",
+    "true_preds": [
+        "ngay lập tức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nỗi đau đồng nghĩa với tra tấn, thì sớm đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 322,
+    "analogy": "Nếu thích đồng nghĩa với yêu, thì cơn mưa đồng nghĩa với ....",
+    "true_preds": [
+        "mưa rào"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thích đồng nghĩa với yêu, thì cơn mưa đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 323,
+    "analogy": "Nếu yêu đồng nghĩa với yêu mến, thì phản đối đồng nghĩa với ....",
+    "true_preds": [
+        "ghét bỏ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu yêu đồng nghĩa với yêu mến, thì phản đối đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. chống lại"
+}
+{
+    "id": 324,
+    "analogy": "Nếu bối rối đồng nghĩa với lạc lối, thì muốn đồng nghĩa với ....",
+    "true_preds": [
+        "đói"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bối rối đồng nghĩa với lạc lối, thì muốn đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 325,
+    "analogy": "Nếu ẩm ướt đồng nghĩa với ướt sũng, thì con khỉ đồng nghĩa với ....",
+    "true_preds": [
+        "khỉ đột"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ẩm ướt đồng nghĩa với ướt sũng, thì con khỉ đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. một con khỉ"
+}
+{
+    "id": 326,
+    "analogy": "Nếu làm phiền đồng nghĩa với làm bực tức, thì chạy bộ đồng nghĩa với ....",
+    "true_preds": [
+        "chạy"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu làm phiền đồng nghĩa với làm bực tức, thì chạy bộ đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 327,
+    "analogy": "Nếu hỏi đồng nghĩa với van nài, thì ngủ gật đồng nghĩa với ....",
+    "true_preds": [
+        "ngủ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hỏi đồng nghĩa với van nài, thì ngủ gật đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 328,
+    "analogy": "Nếu ẩm ướt đồng nghĩa với ướt sũng, thì thích đồng nghĩa với ....",
+    "true_preds": [
+        "yêu"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ẩm ướt đồng nghĩa với ướt sũng, thì thích đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. thích"
+}
+{
+    "id": 329,
+    "analogy": "Nếu sáng tạo đồng nghĩa với tài tình, thì mạnh đồng nghĩa với ....",
+    "true_preds": [
+        "mạnh mẽ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sáng tạo đồng nghĩa với tài tình, thì mạnh đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 330,
+    "analogy": "Nếu biển đồng nghĩa với đại dương, thì mạnh đồng nghĩa với ....",
+    "true_preds": [
+        "mạnh mẽ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu biển đồng nghĩa với đại dương, thì mạnh đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. mạnh (danh từ)"
+}
+{
+    "id": 331,
+    "analogy": "Nếu cần thiết đồng nghĩa với quan trọng, thì không may đồng nghĩa với ....",
+    "true_preds": [
+        "thảm họa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cần thiết đồng nghĩa với quan trọng, thì không may đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 332,
+    "analogy": "Nếu phản đối đồng nghĩa với ghét bỏ, thì sớm đồng nghĩa với ....",
+    "true_preds": [
+        "ngay lập tức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu phản đối đồng nghĩa với ghét bỏ, thì sớm đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 333,
+    "analogy": "Nếu ẩm ướt đồng nghĩa với ướt sũng, thì tốt đồng nghĩa với ....",
+    "true_preds": [
+        "thịnh vượng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ẩm ướt đồng nghĩa với ướt sũng, thì tốt đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Tốt có nghĩa là ướt sũng"
+}
+{
+    "id": 334,
+    "analogy": "Nếu cười khúc khích đồng nghĩa với cười, thì đói bụng đồng nghĩa với ....",
+    "true_preds": [
+        "đói"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cười khúc khích đồng nghĩa với cười, thì đói bụng đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 335,
+    "analogy": "Nếu hấp dẫn đồng nghĩa với thú vị, thì mệt đồng nghĩa với ....",
+    "true_preds": [
+        "kiệt sức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hấp dẫn đồng nghĩa với thú vị, thì mệt đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 336,
+    "analogy": "Nếu không thích đồng nghĩa với ghét, thì không may đồng nghĩa với ....",
+    "true_preds": [
+        "thảm họa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu không thích đồng nghĩa với ghét, thì không may đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 337,
+    "analogy": "Nếu khúc khích đồng nghĩa với cười, thì nuông chiều đồng nghĩa với ....",
+    "true_preds": [
+        "chiều chuộng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu khúc khích đồng nghĩa với cười, thì nuông chiều đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 338,
+    "analogy": "Nếu khúc khích đồng nghĩa với cười, thì phản đối đồng nghĩa với ....",
+    "true_preds": [
+        "ghét bỏ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu khúc khích đồng nghĩa với cười, thì phản đối đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 339,
+    "analogy": "Nếu cười khúc khích đồng nghĩa với cười, thì hồ đồng nghĩa với ....",
+    "true_preds": [
+        "biển"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cười khúc khích đồng nghĩa với cười, thì hồ đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 340,
+    "analogy": "Nếu sợ đồng nghĩa với kinh hãi, thì vui mừng đồng nghĩa với ....",
+    "true_preds": [
+        "vui sướng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sợ đồng nghĩa với kinh hãi, thì vui mừng đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 341,
+    "analogy": "Nếu bối rối đồng nghĩa với lạc lối, thì mặc cảm tội lỗi đồng nghĩa với ....",
+    "true_preds": [
+        "hối hận"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bối rối đồng nghĩa với lạc lối, thì mặc cảm tội lỗi đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 342,
+    "analogy": "Nếu chán nản đồng nghĩa với tẻ nhạt, thì thích đồng nghĩa với ....",
+    "true_preds": [
+        "yêu"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu chán nản đồng nghĩa với tẻ nhạt, thì thích đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 343,
+    "analogy": "Nếu tức giận đồng nghĩa với bực tức, thì căn nhà đồng nghĩa với ....",
+    "true_preds": [
+        "lâu đài"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tức giận đồng nghĩa với bực tức, thì căn nhà đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 344,
+    "analogy": "Nếu khúc khích đồng nghĩa với cười, thì kích thích đồng nghĩa với ....",
+    "true_preds": [
+        "kích động"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu khúc khích đồng nghĩa với cười, thì kích thích đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 345,
+    "analogy": "Nếu tức giận đồng nghĩa với bực tức, thì khóc đồng nghĩa với ....",
+    "true_preds": [
+        "kêu gào"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tức giận đồng nghĩa với bực tức, thì khóc đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 346,
+    "analogy": "Nếu sợ đồng nghĩa với kinh hãi, thì ngủ gật đồng nghĩa với ....",
+    "true_preds": [
+        "ngủ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sợ đồng nghĩa với kinh hãi, thì ngủ gật đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 347,
+    "analogy": "Nếu căn nhà đồng nghĩa với lâu đài, thì mạnh đồng nghĩa với ....",
+    "true_preds": [
+        "mạnh mẽ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu căn nhà đồng nghĩa với lâu đài, thì mạnh đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Lâu đài có nhiều phòng, phòng có nhiều cửa."
+}
+{
+    "id": 348,
+    "analogy": "Nếu hấp dẫn đồng nghĩa với thú vị, thì sớm đồng nghĩa với ....",
+    "true_preds": [
+        "ngay lập tức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hấp dẫn đồng nghĩa với thú vị, thì sớm đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 349,
+    "analogy": "Nếu mặc cảm tội lỗi đồng nghĩa với hối hận, thì nuông chiều đồng nghĩa với ....",
+    "true_preds": [
+        "chiều chuộng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mặc cảm tội lỗi đồng nghĩa với hối hận, thì nuông chiều đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 350,
+    "analogy": "Nếu ngủ trưa đồng nghĩa với ngủ, thì hắt hơi đồng nghĩa với ....",
+    "true_preds": [
+        "viêm phổi"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ngủ trưa đồng nghĩa với ngủ, thì hắt hơi đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Hắt hơi đồng nghĩa với thức dậy."
+}
+{
+    "id": 351,
+    "analogy": "Nếu sợ đồng nghĩa với kinh hãi, thì con mèo đồng nghĩa với ....",
+    "true_preds": [
+        "con báo"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sợ đồng nghĩa với kinh hãi, thì con mèo đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 352,
+    "analogy": "Nếu cười khúc khích đồng nghĩa với cười, thì không may đồng nghĩa với ....",
+    "true_preds": [
+        "thảm họa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cười khúc khích đồng nghĩa với cười, thì không may đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 353,
+    "analogy": "Nếu căn nhà đồng nghĩa với lâu đài, thì yêu đồng nghĩa với ....",
+    "true_preds": [
+        "yêu mến"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu căn nhà đồng nghĩa với lâu đài, thì yêu đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 354,
+    "analogy": "Nếu không thích đồng nghĩa với ghét, thì cơn mưa đồng nghĩa với ....",
+    "true_preds": [
+        "mưa rào"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu không thích đồng nghĩa với ghét, thì cơn mưa đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. mưa"
+}
+{
+    "id": 355,
+    "analogy": "Nếu khúc khích đồng nghĩa với cười, thì hồ đồng nghĩa với ....",
+    "true_preds": [
+        "biển"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu khúc khích đồng nghĩa với cười, thì hồ đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 356,
+    "analogy": "Nếu bữa tối đồng nghĩa với tiệc, thì cười khúc khích đồng nghĩa với ....",
+    "true_preds": [
+        "cười"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bữa tối đồng nghĩa với tiệc, thì cười khúc khích đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 357,
+    "analogy": "Nếu bối rối đồng nghĩa với lạc lối, thì tốt đồng nghĩa với ....",
+    "true_preds": [
+        "thịnh vượng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bối rối đồng nghĩa với lạc lối, thì tốt đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 358,
+    "analogy": "Nếu bối rối đồng nghĩa với lạc lối, thì phản đối đồng nghĩa với ....",
+    "true_preds": [
+        "ghét bỏ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bối rối đồng nghĩa với lạc lối, thì phản đối đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 359,
+    "analogy": "Nếu con khỉ đồng nghĩa với khỉ đột, thì không vui đồng nghĩa với ....",
+    "true_preds": [
+        "khốn khổ"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con khỉ đồng nghĩa với khỉ đột, thì không vui đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. không vui"
+}
+{
+    "id": 360,
+    "analogy": "Nếu căn nhà đồng nghĩa với lâu đài, thì thích đồng nghĩa với ....",
+    "true_preds": [
+        "yêu"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu căn nhà đồng nghĩa với lâu đài, thì thích đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 361,
+    "analogy": "Nếu hấp dẫn đồng nghĩa với thú vị, thì tốt đồng nghĩa với ....",
+    "true_preds": [
+        "thịnh vượng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hấp dẫn đồng nghĩa với thú vị, thì tốt đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 362,
+    "analogy": "Nếu sự tin tưởng đồng nghĩa với sự cuồng tín, thì làm phiền đồng nghĩa với ....",
+    "true_preds": [
+        "làm bực tức"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sự tin tưởng đồng nghĩa với sự cuồng tín, thì làm phiền đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 363,
+    "analogy": "Nếu chạy bộ đồng nghĩa với chạy, thì hồ đồng nghĩa với ....",
+    "true_preds": [
+        "biển"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu chạy bộ đồng nghĩa với chạy, thì hồ đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 364,
+    "analogy": "Nếu ngủ gật đồng nghĩa với ngủ, thì hồ đồng nghĩa với ....",
+    "true_preds": [
+        "biển"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ngủ gật đồng nghĩa với ngủ, thì hồ đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. hồ là một hồ nước."
+}
+{
+    "id": 365,
+    "analogy": "Nếu chạy bộ đồng nghĩa với chạy, thì ngon đồng nghĩa với ....",
+    "true_preds": [
+        "thơm ngon"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu chạy bộ đồng nghĩa với chạy, thì ngon đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 366,
+    "analogy": "Nếu căn nhà đồng nghĩa với lâu đài, thì biển đồng nghĩa với ....",
+    "true_preds": [
+        "đại dương"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu căn nhà đồng nghĩa với lâu đài, thì biển đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. lâu đài"
+}
+{
+    "id": 367,
+    "analogy": "Nếu sự tin tưởng đồng nghĩa với sự cuồng tín, thì cần thiết đồng nghĩa với ....",
+    "true_preds": [
+        "quan trọng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sự tin tưởng đồng nghĩa với sự cuồng tín, thì cần thiết đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 368,
+    "analogy": "Nếu không thích đồng nghĩa với ghét, thì cười khúc khích đồng nghĩa với ....",
+    "true_preds": [
+        "cười"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu không thích đồng nghĩa với ghét, thì cười khúc khích đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 369,
+    "analogy": "Nếu tức giận đồng nghĩa với bực tức, thì hỏi đồng nghĩa với ....",
+    "true_preds": [
+        "van nài"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tức giận đồng nghĩa với bực tức, thì hỏi đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 370,
+    "analogy": "Nếu vui mừng đồng nghĩa với vui sướng, thì hắt hơi đồng nghĩa với ....",
+    "true_preds": [
+        "viêm phổi"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu vui mừng đồng nghĩa với vui sướng, thì hắt hơi đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Vui mừng"
+}
+{
+    "id": 371,
+    "analogy": "Nếu con khỉ đồng nghĩa với khỉ đột, thì ngựa con đồng nghĩa với ....",
+    "true_preds": [
+        "ngựa"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu con khỉ đồng nghĩa với khỉ đột, thì ngựa con đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. ngựa con"
+}
+{
+    "id": 372,
+    "analogy": "Nếu mưa phùn đồng nghĩa với mưa, thì kích thích đồng nghĩa với ....",
+    "true_preds": [
+        "kích động"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mưa phùn đồng nghĩa với mưa, thì kích thích đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 373,
+    "analogy": "Nếu vui mừng đồng nghĩa với vui sướng, thì yêu đồng nghĩa với ....",
+    "true_preds": [
+        "yêu mến"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu vui mừng đồng nghĩa với vui sướng, thì yêu đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 374,
+    "analogy": "Nếu hấp dẫn đồng nghĩa với thú vị, thì ấm đồng nghĩa với ....",
+    "true_preds": [
+        "nóng"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hấp dẫn đồng nghĩa với thú vị, thì ấm đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 375,
+    "analogy": "Nếu làm phiền đồng nghĩa với làm bực tức, thì muốn đồng nghĩa với ....",
+    "true_preds": [
+        "đói"
+    ],
+    "analogy_category": "synonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu làm phiền đồng nghĩa với làm bực tức, thì muốn đồng nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Nếu làm phiền đồng nghĩa với làm bực tức, thì muốn đồng nghĩa với muốn làm hài lòng."
+}
+{
+    "id": 376,
+    "analogy": "Nếu nóng trái nghĩa với lạnh, thì cục mịch trái nghĩa với ....",
+    "true_preds": [
+        "bằng phẳng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nóng trái nghĩa với lạnh, thì cục mịch trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. gọn gàng"
+}
+{
+    "id": 377,
+    "analogy": "Nếu đã nấu chín trái nghĩa với tái, thì bình thường trái nghĩa với ....",
+    "true_preds": [
+        "không bình thượng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đã nấu chín trái nghĩa với tái, thì bình thường trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. nấu chín"
+}
+{
+    "id": 378,
+    "analogy": "Nếu lo lắng trái nghĩa với lơ là, thì hào phóng trái nghĩa với ....",
+    "true_preds": [
+        "keo kiệt"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu lo lắng trái nghĩa với lơ là, thì hào phóng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. lo lắng"
+}
+{
+    "id": 379,
+    "analogy": "Nếu đã nấu chín trái nghĩa với tái, thì tái nhợt trái nghĩa với ....",
+    "true_preds": [
+        "rám nắng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đã nấu chín trái nghĩa với tái, thì tái nhợt trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. chín"
+}
+{
+    "id": 380,
+    "analogy": "Nếu phổ biến trái nghĩa với hiếm, thì dài trái nghĩa với ....",
+    "true_preds": [
+        "thoáng qua"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu phổ biến trái nghĩa với hiếm, thì dài trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 381,
+    "analogy": "Nếu tỉnh táo trái nghĩa với điên rồ, thì trẻ trái nghĩa với ....",
+    "true_preds": [
+        "già"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tỉnh táo trái nghĩa với điên rồ, thì trẻ trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 382,
+    "analogy": "Nếu rõ ràng trái nghĩa với không rõ ràng, thì có năng lực trái nghĩa với ....",
+    "true_preds": [
+        "không đủ trình độ"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu rõ ràng trái nghĩa với không rõ ràng, thì có năng lực trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 383,
+    "analogy": "Nếu chặt trái nghĩa với lỏng, thì trắng trái nghĩa với ....",
+    "true_preds": [
+        "đen"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu chặt trái nghĩa với lỏng, thì trắng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. trắng"
+}
+{
+    "id": 384,
+    "analogy": "Nếu đầy màu sắc trái nghĩa với không màu, thì ấm trái nghĩa với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đầy màu sắc trái nghĩa với không màu, thì ấm trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. không màu"
+}
+{
+    "id": 385,
+    "analogy": "Nếu xinh đẹp trái nghĩa với xấu, thì vui trái nghĩa với ....",
+    "true_preds": [
+        "buồn bã"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu xinh đẹp trái nghĩa với xấu, thì vui trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Vui trái nghĩa với buồn."
+}
+{
+    "id": 386,
+    "analogy": "Nếu sạch trái nghĩa với bẩn, thì có tổ chức trái nghĩa với ....",
+    "true_preds": [
+        "không có tổ chức"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sạch trái nghĩa với bẩn, thì có tổ chức trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Không"
+}
+{
+    "id": 387,
+    "analogy": "Nếu đã nấu chín trái nghĩa với tái, thì chặt trái nghĩa với ....",
+    "true_preds": [
+        "lỏng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đã nấu chín trái nghĩa với tái, thì chặt trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. chặt"
+}
+{
+    "id": 388,
+    "analogy": "Nếu cục mịch trái nghĩa với bằng phẳng, thì ngon trái nghĩa với ....",
+    "true_preds": [
+        "nhạt nhẽo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cục mịch trái nghĩa với bằng phẳng, thì ngon trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. ngon"
+}
+{
+    "id": 389,
+    "analogy": "Nếu có thể trái nghĩa với không thể, thì bình thường trái nghĩa với ....",
+    "true_preds": [
+        "không bình thượng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu có thể trái nghĩa với không thể, thì bình thường trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 390,
+    "analogy": "Nếu khô trái nghĩa với ẩm, thì ngắn trái nghĩa với ....",
+    "true_preds": [
+        "dài"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu khô trái nghĩa với ẩm, thì ngắn trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. dài"
+}
+{
+    "id": 391,
+    "analogy": "Nếu xinh đẹp trái nghĩa với xấu, thì rõ ràng trái nghĩa với ....",
+    "true_preds": [
+        "không rõ ràng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu xinh đẹp trái nghĩa với xấu, thì rõ ràng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. trái nghĩa với đẹp"
+}
+{
+    "id": 392,
+    "analogy": "Nếu mãnh liệt trái nghĩa với lờ đờ, thì chân thành trái nghĩa với ....",
+    "true_preds": [
+        "không chân thành"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mãnh liệt trái nghĩa với lờ đờ, thì chân thành trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. chân thành"
+}
+{
+    "id": 393,
+    "analogy": "Nếu dồi dào trái nghĩa với khan hiếm, thì thân thuộc trái nghĩa với ....",
+    "true_preds": [
+        "xa lạ"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu dồi dào trái nghĩa với khan hiếm, thì thân thuộc trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. dồi dào"
+}
+{
+    "id": 394,
+    "analogy": "Nếu cục mịch trái nghĩa với bằng phẳng, thì trắng trái nghĩa với ....",
+    "true_preds": [
+        "đen"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cục mịch trái nghĩa với bằng phẳng, thì trắng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. trắng"
+}
+{
+    "id": 395,
+    "analogy": "Nếu ồn ào trái nghĩa với yên lặng, thì giàu trái nghĩa với ....",
+    "true_preds": [
+        "nghèo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ồn ào trái nghĩa với yên lặng, thì giàu trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 396,
+    "analogy": "Nếu lớn trái nghĩa với nhỏ, thì tái nhợt trái nghĩa với ....",
+    "true_preds": [
+        "rám nắng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu lớn trái nghĩa với nhỏ, thì tái nhợt trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. lớn"
+}
+{
+    "id": 397,
+    "analogy": "Nếu nóng trái nghĩa với lạnh, thì bình thường trái nghĩa với ....",
+    "true_preds": [
+        "không bình thượng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nóng trái nghĩa với lạnh, thì bình thường trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. bình thường"
+}
+{
+    "id": 398,
+    "analogy": "Nếu gần trái nghĩa với xa, thì cục mịch trái nghĩa với ....",
+    "true_preds": [
+        "bằng phẳng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu gần trái nghĩa với xa, thì cục mịch trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Diễn giải trái nghĩa"
+}
+{
+    "id": 399,
+    "analogy": "Nếu đầy màu sắc trái nghĩa với không màu, thì đầy trái nghĩa với ....",
+    "true_preds": [
+        "rỗng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đầy màu sắc trái nghĩa với không màu, thì đầy trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Không màu"
+}
+{
+    "id": 400,
+    "analogy": "Nếu vui trái nghĩa với buồn bã, thì có tổ chức trái nghĩa với ....",
+    "true_preds": [
+        "không có tổ chức"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu vui trái nghĩa với buồn bã, thì có tổ chức trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Vui buồn"
+}
+{
+    "id": 401,
+    "analogy": "Nếu phổ biến trái nghĩa với hiếm, thì hào phóng trái nghĩa với ....",
+    "true_preds": [
+        "keo kiệt"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu phổ biến trái nghĩa với hiếm, thì hào phóng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 402,
+    "analogy": "Nếu đầy trái nghĩa với rỗng, thì ngon trái nghĩa với ....",
+    "true_preds": [
+        "nhạt nhẽo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đầy trái nghĩa với rỗng, thì ngon trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. ngon"
+}
+{
+    "id": 403,
+    "analogy": "Nếu quyết định trái nghĩa với không kiên quyết, thì mãnh liệt trái nghĩa với ....",
+    "true_preds": [
+        "lờ đờ"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu quyết định trái nghĩa với không kiên quyết, thì mãnh liệt trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 404,
+    "analogy": "Nếu sáng trái nghĩa với xỉn, thì rộng trái nghĩa với ....",
+    "true_preds": [
+        "hẹp"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sáng trái nghĩa với xỉn, thì rộng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. rộng"
+}
+{
+    "id": 405,
+    "analogy": "Nếu tỉnh táo trái nghĩa với điên rồ, thì trắng trái nghĩa với ....",
+    "true_preds": [
+        "đen"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu tỉnh táo trái nghĩa với điên rồ, thì trắng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. trắng"
+}
+{
+    "id": 406,
+    "analogy": "Nếu to trái nghĩa với bé, thì trắng trái nghĩa với ....",
+    "true_preds": [
+        "đen"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu to trái nghĩa với bé, thì trắng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Nếu to trái nghĩa với bé, thì trắng trái nghĩa với gì?"
+}
+{
+    "id": 407,
+    "analogy": "Nếu ngon trái nghĩa với nhạt nhẽo, thì tự nguyện trái nghĩa với ....",
+    "true_preds": [
+        "không tự nguyện"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ngon trái nghĩa với nhạt nhẽo, thì tự nguyện trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 408,
+    "analogy": "Nếu hào phóng trái nghĩa với keo kiệt, thì ngon trái nghĩa với ....",
+    "true_preds": [
+        "nhạt nhẽo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hào phóng trái nghĩa với keo kiệt, thì ngon trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. ngon trái nghĩa với ngọt"
+}
+{
+    "id": 409,
+    "analogy": "Nếu khô trái nghĩa với ẩm, thì rộng trái nghĩa với ....",
+    "true_preds": [
+        "hẹp"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu khô trái nghĩa với ẩm, thì rộng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. hẹp"
+}
+{
+    "id": 410,
+    "analogy": "Nếu mãnh liệt trái nghĩa với lờ đờ, thì có tổ chức trái nghĩa với ....",
+    "true_preds": [
+        "không có tổ chức"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mãnh liệt trái nghĩa với lờ đờ, thì có tổ chức trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 411,
+    "analogy": "Nếu xinh đẹp trái nghĩa với xấu, thì đơn giản trái nghĩa với ....",
+    "true_preds": [
+        "khó"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu xinh đẹp trái nghĩa với xấu, thì đơn giản trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. trái nghĩa với xinh đẹp"
+}
+{
+    "id": 412,
+    "analogy": "Nếu chặt trái nghĩa với lỏng, thì ấm trái nghĩa với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu chặt trái nghĩa với lỏng, thì ấm trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. lạnh"
+}
+{
+    "id": 413,
+    "analogy": "Nếu vui trái nghĩa với buồn bã, thì lớn trái nghĩa với ....",
+    "true_preds": [
+        "nhỏ"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu vui trái nghĩa với buồn bã, thì lớn trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. lớn"
+}
+{
+    "id": 414,
+    "analogy": "Nếu rẻ trái nghĩa với đắt, thì hướng nội trái nghĩa với ....",
+    "true_preds": [
+        "hướng ngoại"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu rẻ trái nghĩa với đắt, thì hướng nội trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. đắt"
+}
+{
+    "id": 415,
+    "analogy": "Nếu mập trái nghĩa với gầy, thì nóng trái nghĩa với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mập trái nghĩa với gầy, thì nóng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. lạnh"
+}
+{
+    "id": 416,
+    "analogy": "Nếu đầy trái nghĩa với rỗng, thì ngắn trái nghĩa với ....",
+    "true_preds": [
+        "dài"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đầy trái nghĩa với rỗng, thì ngắn trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 417,
+    "analogy": "Nếu hấp dẫn trái nghĩa với không thú vị, thì ngọt trái nghĩa với ....",
+    "true_preds": [
+        "chua"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hấp dẫn trái nghĩa với không thú vị, thì ngọt trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. không thú vị"
+}
+{
+    "id": 418,
+    "analogy": "Nếu hào phóng trái nghĩa với keo kiệt, thì cứng trái nghĩa với ....",
+    "true_preds": [
+        "mềm"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hào phóng trái nghĩa với keo kiệt, thì cứng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. mềm"
+}
+{
+    "id": 419,
+    "analogy": "Nếu hướng nội trái nghĩa với hướng ngoại, thì chặt trái nghĩa với ....",
+    "true_preds": [
+        "lỏng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hướng nội trái nghĩa với hướng ngoại, thì chặt trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Rộng"
+}
+{
+    "id": 420,
+    "analogy": "Nếu to trái nghĩa với bé, thì nguy hiểm trái nghĩa với ....",
+    "true_preds": [
+        "an toàn"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu to trái nghĩa với bé, thì nguy hiểm trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 421,
+    "analogy": "Nếu đầy trái nghĩa với rỗng, thì tỉnh táo trái nghĩa với ....",
+    "true_preds": [
+        "điên rồ"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đầy trái nghĩa với rỗng, thì tỉnh táo trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. tỉnh táo"
+}
+{
+    "id": 422,
+    "analogy": "Nếu nguy hiểm trái nghĩa với an toàn, thì chân thành trái nghĩa với ....",
+    "true_preds": [
+        "không chân thành"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nguy hiểm trái nghĩa với an toàn, thì chân thành trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 423,
+    "analogy": "Nếu gần trái nghĩa với xa, thì ồn ào trái nghĩa với ....",
+    "true_preds": [
+        "yên lặng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu gần trái nghĩa với xa, thì ồn ào trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 424,
+    "analogy": "Nếu hấp dẫn trái nghĩa với không thú vị, thì tự nguyện trái nghĩa với ....",
+    "true_preds": [
+        "không tự nguyện"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hấp dẫn trái nghĩa với không thú vị, thì tự nguyện trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. không thú vị"
+}
+{
+    "id": 425,
+    "analogy": "Nếu sáng trái nghĩa với xỉn, thì có tổ chức trái nghĩa với ....",
+    "true_preds": [
+        "không có tổ chức"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sáng trái nghĩa với xỉn, thì có tổ chức trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 426,
+    "analogy": "Nếu có tổ chức trái nghĩa với không có tổ chức, thì tái nhợt trái nghĩa với ....",
+    "true_preds": [
+        "rám nắng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu có tổ chức trái nghĩa với không có tổ chức, thì tái nhợt trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. có"
+}
+{
+    "id": 427,
+    "analogy": "Nếu có tổ chức trái nghĩa với không có tổ chức, thì ngon trái nghĩa với ....",
+    "true_preds": [
+        "nhạt nhẽo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu có tổ chức trái nghĩa với không có tổ chức, thì ngon trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. không"
+}
+{
+    "id": 428,
+    "analogy": "Nếu phổ biến trái nghĩa với hiếm, thì ngon trái nghĩa với ....",
+    "true_preds": [
+        "nhạt nhẽo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu phổ biến trái nghĩa với hiếm, thì ngon trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. ngon"
+}
+{
+    "id": 429,
+    "analogy": "Nếu nhận thức trái nghĩa với không có nhận thức, thì hấp dẫn trái nghĩa với ....",
+    "true_preds": [
+        "không thú vị"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nhận thức trái nghĩa với không có nhận thức, thì hấp dẫn trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. không có nhận thức"
+}
+{
+    "id": 430,
+    "analogy": "Nếu thân thuộc trái nghĩa với xa lạ, thì dài trái nghĩa với ....",
+    "true_preds": [
+        "thoáng qua"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thân thuộc trái nghĩa với xa lạ, thì dài trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. ngắn"
+}
+{
+    "id": 431,
+    "analogy": "Nếu to trái nghĩa với bé, thì khô trái nghĩa với ....",
+    "true_preds": [
+        "ẩm"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu to trái nghĩa với bé, thì khô trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. to"
+}
+{
+    "id": 432,
+    "analogy": "Nếu phổ biến trái nghĩa với hiếm, thì khí trái nghĩa với ....",
+    "true_preds": [
+        "rắn"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu phổ biến trái nghĩa với hiếm, thì khí trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. phổ biến"
+}
+{
+    "id": 433,
+    "analogy": "Nếu hấp dẫn trái nghĩa với không thú vị, thì cục mịch trái nghĩa với ....",
+    "true_preds": [
+        "bằng phẳng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hấp dẫn trái nghĩa với không thú vị, thì cục mịch trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. thú vị"
+}
+{
+    "id": 434,
+    "analogy": "Nếu cục mịch trái nghĩa với bằng phẳng, thì tái nhợt trái nghĩa với ....",
+    "true_preds": [
+        "rám nắng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cục mịch trái nghĩa với bằng phẳng, thì tái nhợt trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. màu đỏ"
+}
+{
+    "id": 435,
+    "analogy": "Nếu chân thành trái nghĩa với không chân thành, thì chậm trái nghĩa với ....",
+    "true_preds": [
+        "nhanh gấp đôi"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu chân thành trái nghĩa với không chân thành, thì chậm trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. nhanh"
+}
+{
+    "id": 436,
+    "analogy": "Nếu nóng trái nghĩa với lạnh, thì chân thành trái nghĩa với ....",
+    "true_preds": [
+        "không chân thành"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nóng trái nghĩa với lạnh, thì chân thành trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. giả"
+}
+{
+    "id": 437,
+    "analogy": "Nếu đã nấu chín trái nghĩa với tái, thì vui trái nghĩa với ....",
+    "true_preds": [
+        "buồn bã"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đã nấu chín trái nghĩa với tái, thì vui trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Vui"
+}
+{
+    "id": 438,
+    "analogy": "Nếu dồi dào trái nghĩa với khan hiếm, thì có tổ chức trái nghĩa với ....",
+    "true_preds": [
+        "không có tổ chức"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu dồi dào trái nghĩa với khan hiếm, thì có tổ chức trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 439,
+    "analogy": "Nếu khí trái nghĩa với rắn, thì chặt trái nghĩa với ....",
+    "true_preds": [
+        "lỏng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu khí trái nghĩa với rắn, thì chặt trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. chặt"
+}
+{
+    "id": 440,
+    "analogy": "Nếu đơn giản trái nghĩa với khó, thì rộng trái nghĩa với ....",
+    "true_preds": [
+        "hẹp"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đơn giản trái nghĩa với khó, thì rộng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. khó"
+}
+{
+    "id": 441,
+    "analogy": "Nếu quyết định trái nghĩa với không kiên quyết, thì ngon trái nghĩa với ....",
+    "true_preds": [
+        "nhạt nhẽo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu quyết định trái nghĩa với không kiên quyết, thì ngon trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. ngon"
+}
+{
+    "id": 442,
+    "analogy": "Nếu dồi dào trái nghĩa với khan hiếm, thì rõ ràng trái nghĩa với ....",
+    "true_preds": [
+        "không rõ ràng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu dồi dào trái nghĩa với khan hiếm, thì rõ ràng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. dồi dào"
+}
+{
+    "id": 443,
+    "analogy": "Nếu có thể trái nghĩa với không thể, thì có năng lực trái nghĩa với ....",
+    "true_preds": [
+        "không đủ trình độ"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu có thể trái nghĩa với không thể, thì có năng lực trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. không"
+}
+{
+    "id": 444,
+    "analogy": "Nếu quyết định trái nghĩa với không kiên quyết, thì có tổ chức trái nghĩa với ....",
+    "true_preds": [
+        "không có tổ chức"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu quyết định trái nghĩa với không kiên quyết, thì có tổ chức trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 445,
+    "analogy": "Nếu rõ ràng trái nghĩa với không rõ ràng, thì vui trái nghĩa với ....",
+    "true_preds": [
+        "buồn bã"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu rõ ràng trái nghĩa với không rõ ràng, thì vui trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Vui"
+}
+{
+    "id": 446,
+    "analogy": "Nếu bình thường trái nghĩa với không bình thượng, thì chậm trái nghĩa với ....",
+    "true_preds": [
+        "nhanh gấp đôi"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu bình thường trái nghĩa với không bình thượng, thì chậm trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. chậm"
+}
+{
+    "id": 447,
+    "analogy": "Nếu hấp dẫn trái nghĩa với không thú vị, thì giàu trái nghĩa với ....",
+    "true_preds": [
+        "nghèo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hấp dẫn trái nghĩa với không thú vị, thì giàu trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. không thú vị"
+}
+{
+    "id": 448,
+    "analogy": "Nếu hướng nội trái nghĩa với hướng ngoại, thì ồn ào trái nghĩa với ....",
+    "true_preds": [
+        "yên lặng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hướng nội trái nghĩa với hướng ngoại, thì ồn ào trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 449,
+    "analogy": "Nếu sạch trái nghĩa với bẩn, thì rộng trái nghĩa với ....",
+    "true_preds": [
+        "hẹp"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sạch trái nghĩa với bẩn, thì rộng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. hẹp"
+}
+{
+    "id": 450,
+    "analogy": "Nếu đầy màu sắc trái nghĩa với không màu, thì lớn trái nghĩa với ....",
+    "true_preds": [
+        "nhỏ"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đầy màu sắc trái nghĩa với không màu, thì lớn trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. nhỏ"
+}
+{
+    "id": 451,
+    "analogy": "Nếu vui trái nghĩa với buồn bã, thì cứng trái nghĩa với ....",
+    "true_preds": [
+        "mềm"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu vui trái nghĩa với buồn bã, thì cứng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. mềm"
+}
+{
+    "id": 452,
+    "analogy": "Nếu nhận thức trái nghĩa với không có nhận thức, thì lo lắng trái nghĩa với ....",
+    "true_preds": [
+        "lơ là"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu nhận thức trái nghĩa với không có nhận thức, thì lo lắng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 453,
+    "analogy": "Nếu đầy màu sắc trái nghĩa với không màu, thì hấp dẫn trái nghĩa với ....",
+    "true_preds": [
+        "không thú vị"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đầy màu sắc trái nghĩa với không màu, thì hấp dẫn trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. không hấp dẫn"
+}
+{
+    "id": 454,
+    "analogy": "Nếu rõ ràng trái nghĩa với không rõ ràng, thì ngọt trái nghĩa với ....",
+    "true_preds": [
+        "chua"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu rõ ràng trái nghĩa với không rõ ràng, thì ngọt trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. không rõ ràng"
+}
+{
+    "id": 455,
+    "analogy": "Nếu ngắn trái nghĩa với dài, thì ngọt trái nghĩa với ....",
+    "true_preds": [
+        "chua"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ngắn trái nghĩa với dài, thì ngọt trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. chua"
+}
+{
+    "id": 456,
+    "analogy": "Nếu cục mịch trái nghĩa với bằng phẳng, thì ấm trái nghĩa với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cục mịch trái nghĩa với bằng phẳng, thì ấm trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. lạnh"
+}
+{
+    "id": 457,
+    "analogy": "Nếu ồn ào trái nghĩa với yên lặng, thì chậm trái nghĩa với ....",
+    "true_preds": [
+        "nhanh gấp đôi"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu ồn ào trái nghĩa với yên lặng, thì chậm trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Nhanh"
+}
+{
+    "id": 458,
+    "analogy": "Nếu đầy màu sắc trái nghĩa với không màu, thì trẻ trái nghĩa với ....",
+    "true_preds": [
+        "già"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đầy màu sắc trái nghĩa với không màu, thì trẻ trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 459,
+    "analogy": "Nếu khô trái nghĩa với ẩm, thì đầy trái nghĩa với ....",
+    "true_preds": [
+        "rỗng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu khô trái nghĩa với ẩm, thì đầy trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. khô"
+}
+{
+    "id": 460,
+    "analogy": "Nếu hào phóng trái nghĩa với keo kiệt, thì chặt trái nghĩa với ....",
+    "true_preds": [
+        "lỏng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hào phóng trái nghĩa với keo kiệt, thì chặt trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. rộng lượng"
+}
+{
+    "id": 461,
+    "analogy": "Nếu có năng lực trái nghĩa với không đủ trình độ, thì ấm trái nghĩa với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu có năng lực trái nghĩa với không đủ trình độ, thì ấm trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. không đủ trình độ"
+}
+{
+    "id": 462,
+    "analogy": "Nếu rẻ trái nghĩa với đắt, thì khí trái nghĩa với ....",
+    "true_preds": [
+        "rắn"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu rẻ trái nghĩa với đắt, thì khí trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. đắt"
+}
+{
+    "id": 463,
+    "analogy": "Nếu rẻ trái nghĩa với đắt, thì ồn ào trái nghĩa với ....",
+    "true_preds": [
+        "yên lặng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu rẻ trái nghĩa với đắt, thì ồn ào trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 464,
+    "analogy": "Nếu khô trái nghĩa với ẩm, thì nóng trái nghĩa với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu khô trái nghĩa với ẩm, thì nóng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. ẩm"
+}
+{
+    "id": 465,
+    "analogy": "Nếu có thể trái nghĩa với không thể, thì thân thuộc trái nghĩa với ....",
+    "true_preds": [
+        "xa lạ"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu có thể trái nghĩa với không thể, thì thân thuộc trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Không"
+}
+{
+    "id": 466,
+    "analogy": "Nếu sạch trái nghĩa với bẩn, thì mãnh liệt trái nghĩa với ....",
+    "true_preds": [
+        "lờ đờ"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sạch trái nghĩa với bẩn, thì mãnh liệt trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 467,
+    "analogy": "Nếu to trái nghĩa với bé, thì hấp dẫn trái nghĩa với ....",
+    "true_preds": [
+        "không thú vị"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu to trái nghĩa với bé, thì hấp dẫn trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. to"
+}
+{
+    "id": 468,
+    "analogy": "Nếu dồi dào trái nghĩa với khan hiếm, thì mập trái nghĩa với ....",
+    "true_preds": [
+        "gầy"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu dồi dào trái nghĩa với khan hiếm, thì mập trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. dồi dào"
+}
+{
+    "id": 469,
+    "analogy": "Nếu rẻ trái nghĩa với đắt, thì nguy hiểm trái nghĩa với ....",
+    "true_preds": [
+        "an toàn"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu rẻ trái nghĩa với đắt, thì nguy hiểm trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. an toàn"
+}
+{
+    "id": 470,
+    "analogy": "Nếu dồi dào trái nghĩa với khan hiếm, thì gần trái nghĩa với ....",
+    "true_preds": [
+        "xa"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu dồi dào trái nghĩa với khan hiếm, thì gần trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 471,
+    "analogy": "Nếu có thể trái nghĩa với không thể, thì lo lắng trái nghĩa với ....",
+    "true_preds": [
+        "lơ là"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu có thể trái nghĩa với không thể, thì lo lắng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 472,
+    "analogy": "Nếu mập trái nghĩa với gầy, thì ngọt trái nghĩa với ....",
+    "true_preds": [
+        "chua"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mập trái nghĩa với gầy, thì ngọt trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. chua"
+}
+{
+    "id": 473,
+    "analogy": "Nếu hào phóng trái nghĩa với keo kiệt, thì chậm trái nghĩa với ....",
+    "true_preds": [
+        "nhanh gấp đôi"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hào phóng trái nghĩa với keo kiệt, thì chậm trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. nhanh"
+}
+{
+    "id": 474,
+    "analogy": "Nếu mãnh liệt trái nghĩa với lờ đờ, thì khí trái nghĩa với ....",
+    "true_preds": [
+        "rắn"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mãnh liệt trái nghĩa với lờ đờ, thì khí trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 475,
+    "analogy": "Nếu dài trái nghĩa với thoáng qua, thì chân thành trái nghĩa với ....",
+    "true_preds": [
+        "không chân thành"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu dài trái nghĩa với thoáng qua, thì chân thành trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 476,
+    "analogy": "Nếu có thể trái nghĩa với không thể, thì sáng trái nghĩa với ....",
+    "true_preds": [
+        "xỉn"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu có thể trái nghĩa với không thể, thì sáng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Không"
+}
+{
+    "id": 477,
+    "analogy": "Nếu khô trái nghĩa với ẩm, thì ấm trái nghĩa với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu khô trái nghĩa với ẩm, thì ấm trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. ẩm"
+}
+{
+    "id": 478,
+    "analogy": "Nếu mập trái nghĩa với gầy, thì hướng nội trái nghĩa với ....",
+    "true_preds": [
+        "hướng ngoại"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mập trái nghĩa với gầy, thì hướng nội trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. hướng ngoại"
+}
+{
+    "id": 479,
+    "analogy": "Nếu có năng lực trái nghĩa với không đủ trình độ, thì giàu trái nghĩa với ....",
+    "true_preds": [
+        "nghèo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu có năng lực trái nghĩa với không đủ trình độ, thì giàu trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. không đủ trình độ"
+}
+{
+    "id": 480,
+    "analogy": "Nếu rẻ trái nghĩa với đắt, thì nóng trái nghĩa với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu rẻ trái nghĩa với đắt, thì nóng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. lạnh"
+}
+{
+    "id": 481,
+    "analogy": "Nếu phổ biến trái nghĩa với hiếm, thì khô trái nghĩa với ....",
+    "true_preds": [
+        "ẩm"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu phổ biến trái nghĩa với hiếm, thì khô trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. phổ biến"
+}
+{
+    "id": 482,
+    "analogy": "Nếu sạch trái nghĩa với bẩn, thì trẻ trái nghĩa với ....",
+    "true_preds": [
+        "già"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sạch trái nghĩa với bẩn, thì trẻ trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. sạch"
+}
+{
+    "id": 483,
+    "analogy": "Nếu sạch trái nghĩa với bẩn, thì ồn ào trái nghĩa với ....",
+    "true_preds": [
+        "yên lặng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu sạch trái nghĩa với bẩn, thì ồn ào trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. yên tĩnh"
+}
+{
+    "id": 484,
+    "analogy": "Nếu lớn trái nghĩa với nhỏ, thì trắng trái nghĩa với ....",
+    "true_preds": [
+        "đen"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu lớn trái nghĩa với nhỏ, thì trắng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 485,
+    "analogy": "Nếu mập trái nghĩa với gầy, thì hấp dẫn trái nghĩa với ....",
+    "true_preds": [
+        "không thú vị"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mập trái nghĩa với gầy, thì hấp dẫn trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 486,
+    "analogy": "Nếu hào phóng trái nghĩa với keo kiệt, thì trẻ trái nghĩa với ....",
+    "true_preds": [
+        "già"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hào phóng trái nghĩa với keo kiệt, thì trẻ trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. keo kiệt"
+}
+{
+    "id": 487,
+    "analogy": "Nếu quyết định trái nghĩa với không kiên quyết, thì vui trái nghĩa với ....",
+    "true_preds": [
+        "buồn bã"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu quyết định trái nghĩa với không kiên quyết, thì vui trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 488,
+    "analogy": "Nếu cứng trái nghĩa với mềm, thì nóng trái nghĩa với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cứng trái nghĩa với mềm, thì nóng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. nóng"
+}
+{
+    "id": 489,
+    "analogy": "Nếu lo lắng trái nghĩa với lơ là, thì nóng trái nghĩa với ....",
+    "true_preds": [
+        "lạnh"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu lo lắng trái nghĩa với lơ là, thì nóng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. nóng vội"
+}
+{
+    "id": 490,
+    "analogy": "Nếu cứng trái nghĩa với mềm, thì ngon trái nghĩa với ....",
+    "true_preds": [
+        "nhạt nhẽo"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu cứng trái nghĩa với mềm, thì ngon trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. ngon"
+}
+{
+    "id": 491,
+    "analogy": "Nếu mập trái nghĩa với gầy, thì ngắn trái nghĩa với ....",
+    "true_preds": [
+        "dài"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu mập trái nghĩa với gầy, thì ngắn trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. dài, và so sánh với những người có chiều cao tương tự."
+}
+{
+    "id": 492,
+    "analogy": "Nếu quyết định trái nghĩa với không kiên quyết, thì cục mịch trái nghĩa với ....",
+    "true_preds": [
+        "bằng phẳng"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu quyết định trái nghĩa với không kiên quyết, thì cục mịch trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. không kiên quyết"
+}
+{
+    "id": 493,
+    "analogy": "Nếu có năng lực trái nghĩa với không đủ trình độ, thì khô trái nghĩa với ....",
+    "true_preds": [
+        "ẩm"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu có năng lực trái nghĩa với không đủ trình độ, thì khô trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. không đủ trình độ"
+}
+{
+    "id": 494,
+    "analogy": "Nếu dồi dào trái nghĩa với khan hiếm, thì nhận thức trái nghĩa với ....",
+    "true_preds": [
+        "không có nhận thức"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu dồi dào trái nghĩa với khan hiếm, thì nhận thức trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 495,
+    "analogy": "Nếu thân thuộc trái nghĩa với xa lạ, thì chân thành trái nghĩa với ....",
+    "true_preds": [
+        "không chân thành"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thân thuộc trái nghĩa với xa lạ, thì chân thành trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước."
+}
+{
+    "id": 496,
+    "analogy": "Nếu lớn trái nghĩa với nhỏ, thì có tổ chức trái nghĩa với ....",
+    "true_preds": [
+        "không có tổ chức"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu lớn trái nghĩa với nhỏ, thì có tổ chức trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. nhỏ"
+}
+{
+    "id": 497,
+    "analogy": "Nếu đã nấu chín trái nghĩa với tái, thì nguy hiểm trái nghĩa với ....",
+    "true_preds": [
+        "an toàn"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu đã nấu chín trái nghĩa với tái, thì nguy hiểm trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. nguy hiểm"
+}
+{
+    "id": 498,
+    "analogy": "Nếu thân thuộc trái nghĩa với xa lạ, thì hướng nội trái nghĩa với ....",
+    "true_preds": [
+        "hướng ngoại"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu thân thuộc trái nghĩa với xa lạ, thì hướng nội trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. Hướng ngoại"
+}
+{
+    "id": 499,
+    "analogy": "Nếu hào phóng trái nghĩa với keo kiệt, thì tự nguyện trái nghĩa với ....",
+    "true_preds": [
+        "không tự nguyện"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu hào phóng trái nghĩa với keo kiệt, thì tự nguyện trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. keo kiệt"
+}
+{
+    "id": 500,
+    "analogy": "Nếu vui trái nghĩa với buồn bã, thì rộng trái nghĩa với ....",
+    "true_preds": [
+        "hẹp"
+    ],
+    "analogy_category": "antonyms",
+    "response": "Bạn là một chuyên gia có chuyên môn về suy luận.  Nếu vui trái nghĩa với buồn bã, thì rộng trái nghĩa với ....? Diễn giải câu trả lời với suy luận từng bước. hẹp"
+}

@@ -1,0 +1,723 @@
+{
+    "id": 1,
+    "analogy": "Nếu nguyên tử tương ứng với hệ mặt trời, thì hạt nhân tương ứng với ...?.",
+    "true_preds": [
+        "mặt trời"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu nguyên tử tương ứng với hệ mặt trời, thì hạt nhân tương ứng với ...?."
+}
+{
+    "id": 2,
+    "analogy": "Nếu nguyên tử tương ứng với hệ mặt trời, thì hạt electron tương ứng với ...?.",
+    "true_preds": [
+        "hành tinh"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu nguyên tử tương ứng với hệ mặt trời, thì hạt electron tương ứng với ...?."
+}
+{
+    "id": 3,
+    "analogy": "Nếu nguyên tử tương ứng với hệ mặt trời, thì điện tích tương ứng với ...?.",
+    "true_preds": [
+        "khối lượng"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu nguyên tử tương ứng với hệ mặt trời, thì điện tích tương ứng với ...?."
+}
+{
+    "id": 4,
+    "analogy": "Nếu nguyên tử tương ứng với hệ mặt trời, thì điện từ học tương ứng với ...?.",
+    "true_preds": [
+        "trọng lực"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu nguyên tử tương ứng với hệ mặt trời, thì điện từ học tương ứng với ...?."
+}
+{
+    "id": 5,
+    "analogy": "Nếu truyền nhiệt tương ứng với dòng nước chảy, thì sự truyền tương ứng với ...?.",
+    "true_preds": [
+        "sự chảy"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu truyền nhiệt tương ứng với dòng nước chảy, thì sự truyền tương ứng với ...?."
+}
+{
+    "id": 6,
+    "analogy": "Nếu truyền nhiệt tương ứng với dòng nước chảy, thì nhiệt độ tương ứng với ...?.",
+    "true_preds": [
+        "áp lực",
+        "áp suất"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu truyền nhiệt tương ứng với dòng nước chảy, thì nhiệt độ tương ứng với ...?."
+}
+{
+    "id": 7,
+    "analogy": "Nếu truyền nhiệt tương ứng với dòng nước chảy, thì lò đốt tương ứng với ...?.",
+    "true_preds": [
+        "tháp nước"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu truyền nhiệt tương ứng với dòng nước chảy, thì lò đốt tương ứng với ...?."
+}
+{
+    "id": 8,
+    "analogy": "Nếu truyền nhiệt tương ứng với dòng nước chảy, thì ấm đun nước tương ứng với ...?.",
+    "true_preds": [
+        "cái xô"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu truyền nhiệt tương ứng với dòng nước chảy, thì ấm đun nước tương ứng với ...?."
+}
+{
+    "id": 9,
+    "analogy": "Nếu truyền nhiệt tương ứng với dòng nước chảy, thì làm nóng tương ứng với ...?.",
+    "true_preds": [
+        "làm đầy"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu truyền nhiệt tương ứng với dòng nước chảy, thì làm nóng tương ứng với ...?."
+}
+{
+    "id": 10,
+    "analogy": "Nếu truyền nhiệt tương ứng với dòng nước chảy, thì làm mát tương ứng với ...?.",
+    "true_preds": [
+        "làm rỗng"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu truyền nhiệt tương ứng với dòng nước chảy, thì làm mát tương ứng với ...?."
+}
+{
+    "id": 11,
+    "analogy": "Nếu truyền nhiệt tương ứng với dòng nước chảy, thì nhiệt động lực học tương ứng với ...?.",
+    "true_preds": [
+        "thủy động lực học"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu truyền nhiệt tương ứng với dòng nước chảy, thì nhiệt động lực học tương ứng với ...?."
+}
+{
+    "id": 12,
+    "analogy": "Nếu âm thanh tương ứng với sóng, thì bức tường tương ứng với ...?.",
+    "true_preds": [
+        "bờ biển"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu âm thanh tương ứng với sóng, thì bức tường tương ứng với ...?."
+}
+{
+    "id": 13,
+    "analogy": "Nếu âm thanh tương ứng với sóng, thì sự vang tương ứng với ...?.",
+    "true_preds": [
+        "sự phản xạ"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu âm thanh tương ứng với sóng, thì sự vang tương ứng với ...?."
+}
+{
+    "id": 14,
+    "analogy": "Nếu âm thanh tương ứng với sóng, thì không khí tương ứng với ...?.",
+    "true_preds": [
+        "nước"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu âm thanh tương ứng với sóng, thì không khí tương ứng với ...?."
+}
+{
+    "id": 15,
+    "analogy": "Nếu âm thanh tương ứng với sóng, thì sự cách âm tương ứng với ...?.",
+    "true_preds": [
+        "đê chắn sóng",
+        "sự chắn sóng"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu âm thanh tương ứng với sóng, thì sự cách âm tương ứng với ...?."
+}
+{
+    "id": 16,
+    "analogy": "Nếu âm thanh tương ứng với sóng, thì to tương ứng với ...?.",
+    "true_preds": [
+        "mạnh",
+        "dữ dội"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu âm thanh tương ứng với sóng, thì to tương ứng với ...?."
+}
+{
+    "id": 17,
+    "analogy": "Nếu âm thanh tương ứng với sóng, thì im lặng tương ứng với ...?.",
+    "true_preds": [
+        "điềm tĩnh"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu âm thanh tương ứng với sóng, thì im lặng tương ứng với ...?."
+}
+{
+    "id": 18,
+    "analogy": "Nếu âm thanh tương ứng với sóng, thì sự dao động tương ứng với ...?.",
+    "true_preds": [
+        "sự vỗ",
+        "sự đập"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu âm thanh tương ứng với sóng, thì sự dao động tương ứng với ...?."
+}
+{
+    "id": 19,
+    "analogy": "Nếu sự hô hấp tương ứng với sự đốt cháy, thì động vật tương ứng với ...?.",
+    "true_preds": [
+        "ngọn lửa",
+        "lửa"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu sự hô hấp tương ứng với sự đốt cháy, thì động vật tương ứng với ...?."
+}
+{
+    "id": 20,
+    "analogy": "Nếu sự hô hấp tương ứng với sự đốt cháy, thì đồ ăn tương ứng với ...?.",
+    "true_preds": [
+        "nhiên liệu"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu sự hô hấp tương ứng với sự đốt cháy, thì đồ ăn tương ứng với ...?."
+}
+{
+    "id": 21,
+    "analogy": "Nếu sự hô hấp tương ứng với sự đốt cháy, thì sự thở tương ứng với ...?.",
+    "true_preds": [
+        "sự đốt",
+        "đốt cháy",
+        "sự đốt cháy"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu sự hô hấp tương ứng với sự đốt cháy, thì sự thở tương ứng với ...?."
+}
+{
+    "id": 22,
+    "analogy": "Nếu sự hô hấp tương ứng với sự đốt cháy, thì đang sống tương ứng với ...?.",
+    "true_preds": [
+        "nóng",
+        "hừng hực"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu sự hô hấp tương ứng với sự đốt cháy, thì đang sống tương ứng với ...?."
+}
+{
+    "id": 23,
+    "analogy": "Nếu sự hô hấp tương ứng với sự đốt cháy, thì mạnh mẽ tương ứng với ...?.",
+    "true_preds": [
+        "mãnh liệt"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu sự hô hấp tương ứng với sự đốt cháy, thì mạnh mẽ tương ứng với ...?."
+}
+{
+    "id": 24,
+    "analogy": "Nếu ánh sáng tương ứng với âm thanh, thì màu đỏ tương ứng với ...?.",
+    "true_preds": [
+        "thấp"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu ánh sáng tương ứng với âm thanh, thì màu đỏ tương ứng với ...?."
+}
+{
+    "id": 25,
+    "analogy": "Nếu ánh sáng tương ứng với âm thanh, thì màu tím tương ứng với ...?.",
+    "true_preds": [
+        "cao"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu ánh sáng tương ứng với âm thanh, thì màu tím tương ứng với ...?."
+}
+{
+    "id": 26,
+    "analogy": "Nếu ánh sáng tương ứng với âm thanh, thì sự phản xạ tương ứng với ...?.",
+    "true_preds": [
+        "sự vang",
+        "tiếng vang"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu ánh sáng tương ứng với âm thanh, thì sự phản xạ tương ứng với ...?."
+}
+{
+    "id": 27,
+    "analogy": "Nếu ánh sáng tương ứng với âm thanh, thì sáng tương ứng với ...?.",
+    "true_preds": [
+        "ồn ào"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu ánh sáng tương ứng với âm thanh, thì sáng tương ứng với ...?."
+}
+{
+    "id": 28,
+    "analogy": "Nếu ánh sáng tương ứng với âm thanh, thì mờ tương ứng với ...?.",
+    "true_preds": [
+        "im lặng",
+        "yên lặng",
+        "yên tĩnh"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu ánh sáng tương ứng với âm thanh, thì mờ tương ứng với ...?."
+}
+{
+    "id": 29,
+    "analogy": "Nếu ánh sáng tương ứng với âm thanh, thì ống kính tương ứng với ...?.",
+    "true_preds": [
+        "còi",
+        "cái còi"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu ánh sáng tương ứng với âm thanh, thì ống kính tương ứng với ...?."
+}
+{
+    "id": 30,
+    "analogy": "Nếu hành tinh tương ứng với vật phóng đi, thì quỹ đạo tương ứng với ...?.",
+    "true_preds": [
+        "đường đi",
+        "quỹ đạo"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu hành tinh tương ứng với vật phóng đi, thì quỹ đạo tương ứng với ...?."
+}
+{
+    "id": 31,
+    "analogy": "Nếu hành tinh tương ứng với vật phóng đi, thì mặt trời tương ứng với ...?.",
+    "true_preds": [
+        "trái đất"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu hành tinh tương ứng với vật phóng đi, thì mặt trời tương ứng với ...?."
+}
+{
+    "id": 32,
+    "analogy": "Nếu hành tinh tương ứng với vật phóng đi, thì hình elip tương ứng với ...?.",
+    "true_preds": [
+        "hình parabol"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu hành tinh tương ứng với vật phóng đi, thì hình elip tương ứng với ...?."
+}
+{
+    "id": 33,
+    "analogy": "Nếu hành tinh tương ứng với vật phóng đi, thì không gian tương ứng với ...?.",
+    "true_preds": [
+        "không trung"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu hành tinh tương ứng với vật phóng đi, thì không gian tương ứng với ...?."
+}
+{
+    "id": 34,
+    "analogy": "Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì giống loài tương ứng với ...?.",
+    "true_preds": [
+        "giống loài",
+        "giống"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì giống loài tương ứng với ...?."
+}
+{
+    "id": 35,
+    "analogy": "Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì cạnh tranh trong tự nhiên tương ứng với ...?.",
+    "true_preds": [
+        "lựa chọn",
+        "lựa chọn nhân tạo",
+        "chọn lựa",
+        "sự chọn lựa"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì cạnh tranh trong tự nhiên tương ứng với ...?."
+}
+{
+    "id": 36,
+    "analogy": "Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì sự thích nghi tương ứng với ...?.",
+    "true_preds": [
+        "sự phù hợp"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì sự thích nghi tương ứng với ...?."
+}
+{
+    "id": 37,
+    "analogy": "Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì tự nhiên tương ứng với ...?.",
+    "true_preds": [
+        "nhân tạo"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì tự nhiên tương ứng với ...?."
+}
+{
+    "id": 38,
+    "analogy": "Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì sự thích hợp tương ứng với ...?.",
+    "true_preds": [
+        "sự phổ biến"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì sự thích hợp tương ứng với ...?."
+}
+{
+    "id": 39,
+    "analogy": "Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì giao phối tương ứng với ...?.",
+    "true_preds": [
+        "gây giống",
+        "sự gây giống"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì giao phối tương ứng với ...?."
+}
+{
+    "id": 40,
+    "analogy": "Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì hoang dã tương ứng với ...?.",
+    "true_preds": [
+        "đã thuần hóa",
+        "thuần hoá"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì hoang dã tương ứng với ...?."
+}
+{
+    "id": 41,
+    "analogy": "Nếu phân tử khí tương ứng với quả bóng bi-a, thì phân tử tương ứng với ...?.",
+    "true_preds": [
+        "quả bóng"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu phân tử khí tương ứng với quả bóng bi-a, thì phân tử tương ứng với ...?."
+}
+{
+    "id": 42,
+    "analogy": "Nếu phân tử khí tương ứng với quả bóng bi-a, thì khí tương ứng với ...?.",
+    "true_preds": [
+        "bi-a"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu phân tử khí tương ứng với quả bóng bi-a, thì khí tương ứng với ...?."
+}
+{
+    "id": 43,
+    "analogy": "Nếu phân tử khí tương ứng với quả bóng bi-a, thì nhiệt độ tương ứng với ...?.",
+    "true_preds": [
+        "tốc độ"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu phân tử khí tương ứng với quả bóng bi-a, thì nhiệt độ tương ứng với ...?."
+}
+{
+    "id": 44,
+    "analogy": "Nếu phân tử khí tương ứng với quả bóng bi-a, thì bình chứa tương ứng với ...?.",
+    "true_preds": [
+        "bàn",
+        "cái bàn"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu phân tử khí tương ứng với quả bóng bi-a, thì bình chứa tương ứng với ...?."
+}
+{
+    "id": 45,
+    "analogy": "Nếu phân tử khí tương ứng với quả bóng bi-a, thì sự ép tương ứng với ...?.",
+    "true_preds": [
+        "sự nảy",
+        "nảy",
+        "sự nảy lên"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu phân tử khí tương ứng với quả bóng bi-a, thì sự ép tương ứng với ...?."
+}
+{
+    "id": 46,
+    "analogy": "Nếu phân tử khí tương ứng với quả bóng bi-a, thì lạnh tương ứng với ...?.",
+    "true_preds": [
+        "chậm"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu phân tử khí tương ứng với quả bóng bi-a, thì lạnh tương ứng với ...?."
+}
+{
+    "id": 47,
+    "analogy": "Nếu phân tử khí tương ứng với quả bóng bi-a, thì nóng tương ứng với ...?.",
+    "true_preds": [
+        "nhanh"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu phân tử khí tương ứng với quả bóng bi-a, thì nóng tương ứng với ...?."
+}
+{
+    "id": 48,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì suy nghĩ tương ứng với ...?.",
+    "true_preds": [
+        "xử lý"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì suy nghĩ tương ứng với ...?."
+}
+{
+    "id": 49,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì sự quên tương ứng với ...?.",
+    "true_preds": [
+        "sự xoá"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì sự quên tương ứng với ...?."
+}
+{
+    "id": 50,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì ghi nhớ tương ứng với ...?.",
+    "true_preds": [
+        "viết"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì ghi nhớ tương ứng với ...?."
+}
+{
+    "id": 51,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì nhớ tương ứng với ...?.",
+    "true_preds": [
+        "đọc"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì nhớ tương ứng với ...?."
+}
+{
+    "id": 52,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì ký ức tương ứng với ...?.",
+    "true_preds": [
+        "bộ nhớ",
+        "dữ liệu"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì ký ức tương ứng với ...?."
+}
+{
+    "id": 53,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì cơ bắp tương ứng với ...?.",
+    "true_preds": [
+        "đầu ra"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì cơ bắp tương ứng với ...?."
+}
+{
+    "id": 54,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì giác quan tương ứng với ...?.",
+    "true_preds": [
+        "đầu vào"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì giác quan tương ứng với ...?."
+}
+{
+    "id": 55,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì sai lầm tương ứng với ...?.",
+    "true_preds": [
+        "lỗi"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì sai lầm tương ứng với ...?."
+}
+{
+    "id": 56,
+    "analogy": "Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì vi khuẩn tương ứng với ...?.",
+    "true_preds": [
+        "máy đánh bạc"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì vi khuẩn tương ứng với ...?."
+}
+{
+    "id": 57,
+    "analogy": "Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì gen tương ứng với ...?.",
+    "true_preds": [
+        "cuộn",
+        "guồng",
+        "ống"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì gen tương ứng với ...?."
+}
+{
+    "id": 58,
+    "analogy": "Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì sự đột biến tương ứng với ...?.",
+    "true_preds": [
+        "sự quay"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì sự đột biến tương ứng với ...?."
+}
+{
+    "id": 59,
+    "analogy": "Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì sinh sản tương ứng với ...?.",
+    "true_preds": [
+        "chiến thắng"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì sinh sản tương ứng với ...?."
+}
+{
+    "id": 60,
+    "analogy": "Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì chết tương ứng với ...?.",
+    "true_preds": [
+        "thua",
+        "sự thua",
+        "thua cuộc",
+        "sự thua cuộc"
+    ],
+    "analogy_category": "science",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì chết tương ứng với ...?."
+}
+{
+    "id": 61,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì người tranh luận tương ứng với ...?.",
+    "true_preds": [
+        "lính"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì người tranh luận tương ứng với ...?."
+}
+{
+    "id": 62,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì sự bác bỏ tương ứng với ...?.",
+    "true_preds": [
+        "sự hủy hoại",
+        "sự phá huỷ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì sự bác bỏ tương ứng với ...?."
+}
+{
+    "id": 63,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì sự lập luận tương ứng với ...?.",
+    "true_preds": [
+        "sự chiến đấu",
+        "sự đấu tranh"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì sự lập luận tương ứng với ...?."
+}
+{
+    "id": 64,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì sự chấp nhận tương ứng với ...?.",
+    "true_preds": [
+        "thất bại",
+        "sự thất bại"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì sự chấp nhận tương ứng với ...?."
+}
+{
+    "id": 65,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì sự chỉ trích tương ứng với ...?.",
+    "true_preds": [
+        "tấn công",
+        "sự tấn công"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì sự chỉ trích tương ứng với ...?."
+}
+{
+    "id": 66,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì lý luận tương ứng với ...?.",
+    "true_preds": [
+        "vũ khí"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì lý luận tương ứng với ...?."
+}
+{
+    "id": 67,
+    "analogy": "Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì người tin tưởng tương ứng với ...?.",
+    "true_preds": [
+        "người mua"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì người tin tưởng tương ứng với ...?."
+}
+{
+    "id": 68,
+    "analogy": "Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì niềm tin tương ứng với ...?.",
+    "true_preds": [
+        "hàng hóa"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì niềm tin tương ứng với ...?."
+}
+{
+    "id": 69,
+    "analogy": "Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì chấp nhận tương ứng với ...?.",
+    "true_preds": [
+        "mua"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì chấp nhận tương ứng với ...?."
+}
+{
+    "id": 70,
+    "analogy": "Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì sự tán thành tương ứng với ...?.",
+    "true_preds": [
+        "sự bán"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì sự tán thành tương ứng với ...?."
+}
+{
+    "id": 71,
+    "analogy": "Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì sự từ chối tương ứng với ...?.",
+    "true_preds": [
+        "sự trả",
+        "sự trả lại"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì sự từ chối tương ứng với ...?."
+}
+{
+    "id": 72,
+    "analogy": "Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì đúng đắn tương ứng với ...?.",
+    "true_preds": [
+        "có giá",
+        "đáng giá",
+        "có giá trị"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì đúng đắn tương ứng với ...?.A. mua mặt hàng.B. chấp nhận niềm tin.C. từ chối mua mặt hàng.D. từ chối niềm tin.\nTrả lời: A. mua mặt hàng.\nGiải thích: Tuyên bố cho thấy rằng việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng. Do đó, điều đúng đắn tương ứng với việc chấp nhận niềm tin là ... A. mua mặt hàng."
+}
+{
+    "id": 73,
+    "analogy": "Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì sai tương ứng với ...?.",
+    "true_preds": [
+        "vô giá trị",
+        "không có giá trị"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì sai tương ứng với ...?."
+}
+{
+    "id": 74,
+    "analogy": "Nếu lý do cho một lý thuyết tương ứng với nền móng cho một tòa nhà, thì lý do tương ứng với ...?.",
+    "true_preds": [
+        "nền móng",
+        "nền tảng",
+        "bệ đỡ",
+        "móng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu lý do cho một lý thuyết tương ứng với nền móng cho một tòa nhà, thì lý do tương ứng với ...?."
+}
+{
+    "id": 75,
+    "analogy": "Nếu lý do cho một lý thuyết tương ứng với nền móng cho một tòa nhà, thì các lý thuyết tương ứng với ...?.",
+    "true_preds": [
+        "các tòa nhà"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu lý do cho một lý thuyết tương ứng với nền móng cho một tòa nhà, thì các lý thuyết tương ứng với ...?."
+}
+{
+    "id": 76,
+    "analogy": "Nếu lý do cho một lý thuyết tương ứng với nền móng cho một tòa nhà, thì xác nhận tương ứng với ...?.",
+    "true_preds": [
+        "hỗ trợ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Ví dụ: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với tướng lĩnh. Nếu lý thuyết tương ứng với  ngôi nhà, thì xây dựng lý thuyết tương ứng với đào móng. Nếu chính phủ  tương ứng với ngôi nhà, thì thủ tướng  tương ứng với người đứng đầu gia đình. Nếu con bò tương ứng với một đàn, thì bông hoa tương ứng với một bó. Tương tự, suy luận từng bướcTrả lời câu hỏi: Nếu lý do cho một lý thuyết tương ứng với nền móng cho một tòa nhà, thì xác nhận tương ứng với ...?.a) mái nhàb) tườngc) sàn nhà"
+}

@@ -1,0 +1,4043 @@
+[
+    {
+        "target": "atom",
+        "source": "solar system",
+        "tag_word": "nucleus",
+        "src_word": "sun",
+        "alternatives": "",
+        "all_preds": "sun",
+        "analogy_type": "science"
+    },
+    {
+        "target": "atom",
+        "source": "solar system",
+        "tag_word": "electron",
+        "src_word": "planet",
+        "alternatives": "",
+        "all_preds": "planet",
+        "analogy_type": "science"
+    },
+    {
+        "target": "atom",
+        "source": "solar system",
+        "tag_word": "charge",
+        "src_word": "mass",
+        "alternatives": "",
+        "all_preds": "mass",
+        "analogy_type": "science"
+    },
+    {
+        "target": "atom",
+        "source": "solar system",
+        "tag_word": "electromagnetism",
+        "src_word": "gravity",
+        "alternatives": "",
+        "all_preds": "gravity",
+        "analogy_type": "science"
+    },
+    {
+        "target": "heat transfer",
+        "source": "water flow",
+        "tag_word": "transfers",
+        "src_word": "flows",
+        "alternatives": "",
+        "all_preds": "flows",
+        "analogy_type": "science"
+    },
+    {
+        "target": "heat transfer",
+        "source": "water flow",
+        "tag_word": "temperature",
+        "src_word": "pressure",
+        "alternatives": "",
+        "all_preds": "pressure",
+        "analogy_type": "science"
+    },
+    {
+        "target": "heat transfer",
+        "source": "water flow",
+        "tag_word": "burner",
+        "src_word": "water tower",
+        "alternatives": "",
+        "all_preds": "water tower",
+        "analogy_type": "science"
+    },
+    {
+        "target": "heat transfer",
+        "source": "water flow",
+        "tag_word": "kettle",
+        "src_word": "bucket",
+        "alternatives": "",
+        "all_preds": "bucket",
+        "analogy_type": "science"
+    },
+    {
+        "target": "heat transfer",
+        "source": "water flow",
+        "tag_word": "heating",
+        "src_word": "filling",
+        "alternatives": "",
+        "all_preds": "filling",
+        "analogy_type": "science"
+    },
+    {
+        "target": "heat transfer",
+        "source": "water flow",
+        "tag_word": "cooling",
+        "src_word": "emptying",
+        "alternatives": "",
+        "all_preds": "emptying",
+        "analogy_type": "science"
+    },
+    {
+        "target": "heat transfer",
+        "source": "water flow",
+        "tag_word": "thermodynamics",
+        "src_word": "hydrodynamics",
+        "alternatives": "",
+        "all_preds": "hydrodynamics",
+        "analogy_type": "science"
+    },
+    {
+        "target": "sounds",
+        "source": "waves",
+        "tag_word": "wall",
+        "src_word": "shore",
+        "alternatives": "",
+        "all_preds": "shore",
+        "analogy_type": "science"
+    },
+    {
+        "target": "sounds",
+        "source": "waves",
+        "tag_word": "echoes",
+        "src_word": "reflects",
+        "alternatives": "",
+        "all_preds": "reflects",
+        "analogy_type": "science"
+    },
+    {
+        "target": "sounds",
+        "source": "waves",
+        "tag_word": "air",
+        "src_word": "water",
+        "alternatives": "",
+        "all_preds": "water",
+        "analogy_type": "science"
+    },
+    {
+        "target": "sounds",
+        "source": "waves",
+        "tag_word": "insulation",
+        "src_word": "breakwater",
+        "alternatives": "",
+        "all_preds": "breakwater",
+        "analogy_type": "science"
+    },
+    {
+        "target": "sounds",
+        "source": "waves",
+        "tag_word": "loud",
+        "src_word": "rough",
+        "alternatives": "",
+        "all_preds": "rough",
+        "analogy_type": "science"
+    },
+    {
+        "target": "sounds",
+        "source": "waves",
+        "tag_word": "quiet",
+        "src_word": "calm",
+        "alternatives": "",
+        "all_preds": "calm",
+        "analogy_type": "science"
+    },
+    {
+        "target": "sounds",
+        "source": "waves",
+        "tag_word": "vibrating",
+        "src_word": "crashing",
+        "alternatives": "",
+        "all_preds": "crashing",
+        "analogy_type": "science"
+    },
+    {
+        "target": "respiration",
+        "source": "combustion",
+        "tag_word": "animal",
+        "src_word": "fire",
+        "alternatives": "",
+        "all_preds": "fire",
+        "analogy_type": "science"
+    },
+    {
+        "target": "respiration",
+        "source": "combustion",
+        "tag_word": "food",
+        "src_word": "fuel",
+        "alternatives": "",
+        "all_preds": "fuel",
+        "analogy_type": "science"
+    },
+    {
+        "target": "respiration",
+        "source": "combustion",
+        "tag_word": "breathing",
+        "src_word": "burning",
+        "alternatives": "",
+        "all_preds": "burning",
+        "analogy_type": "science"
+    },
+    {
+        "target": "respiration",
+        "source": "combustion",
+        "tag_word": "living",
+        "src_word": "hot",
+        "alternatives": "",
+        "all_preds": "hot",
+        "analogy_type": "science"
+    },
+    {
+        "target": "respiration",
+        "source": "combustion",
+        "tag_word": "vigorous",
+        "src_word": "intense",
+        "alternatives": "",
+        "all_preds": "intense",
+        "analogy_type": "science"
+    },
+    {
+        "target": "respiration",
+        "source": "combustion",
+        "tag_word": "oxygen",
+        "src_word": "oxygen",
+        "alternatives": "",
+        "all_preds": "oxygen",
+        "analogy_type": "science"
+    },
+    {
+        "target": "respiration",
+        "source": "combustion",
+        "tag_word": "carbon dioxide",
+        "src_word": "carbon dioxide",
+        "alternatives": "",
+        "all_preds": "carbon dioxide",
+        "analogy_type": "science"
+    },
+    {
+        "target": "light",
+        "source": "sound",
+        "tag_word": "red",
+        "src_word": "low",
+        "alternatives": "",
+        "all_preds": "low",
+        "analogy_type": "science"
+    },
+    {
+        "target": "light",
+        "source": "sound",
+        "tag_word": "violet",
+        "src_word": "high",
+        "alternatives": "",
+        "all_preds": "high",
+        "analogy_type": "science"
+    },
+    {
+        "target": "light",
+        "source": "sound",
+        "tag_word": "reflects",
+        "src_word": "echoes",
+        "alternatives": "",
+        "all_preds": "echoes",
+        "analogy_type": "science"
+    },
+    {
+        "target": "light",
+        "source": "sound",
+        "tag_word": "bright",
+        "src_word": "loud",
+        "alternatives": "",
+        "all_preds": "loud",
+        "analogy_type": "science"
+    },
+    {
+        "target": "light",
+        "source": "sound",
+        "tag_word": "dim",
+        "src_word": "quiet",
+        "alternatives": "",
+        "all_preds": "quiet",
+        "analogy_type": "science"
+    },
+    {
+        "target": "light",
+        "source": "sound",
+        "tag_word": "lens",
+        "src_word": "horn",
+        "alternatives": "",
+        "all_preds": "horn",
+        "analogy_type": "science"
+    },
+    {
+        "target": "planet",
+        "source": "projectile",
+        "tag_word": "orbit",
+        "src_word": "trajectory",
+        "alternatives": "",
+        "all_preds": "trajectory",
+        "analogy_type": "science"
+    },
+    {
+        "target": "planet",
+        "source": "projectile",
+        "tag_word": "sun",
+        "src_word": "earth",
+        "alternatives": "",
+        "all_preds": "earth",
+        "analogy_type": "science"
+    },
+    {
+        "target": "planet",
+        "source": "projectile",
+        "tag_word": "elliptical",
+        "src_word": "parabolic",
+        "alternatives": "",
+        "all_preds": "parabolic",
+        "analogy_type": "science"
+    },
+    {
+        "target": "planet",
+        "source": "projectile",
+        "tag_word": "space",
+        "src_word": "air",
+        "alternatives": "",
+        "all_preds": "air",
+        "analogy_type": "science"
+    },
+    {
+        "target": "planet",
+        "source": "projectile",
+        "tag_word": "gravity",
+        "src_word": "gravity",
+        "alternatives": "",
+        "all_preds": "gravity",
+        "analogy_type": "science"
+    },
+    {
+        "target": "planet",
+        "source": "projectile",
+        "tag_word": "attracts",
+        "src_word": "attracts",
+        "alternatives": "",
+        "all_preds": "attracts",
+        "analogy_type": "science"
+    },
+    {
+        "target": "natural selection",
+        "source": "artificial selection",
+        "tag_word": "species",
+        "src_word": "breeds",
+        "alternatives": "",
+        "all_preds": "breeds",
+        "analogy_type": "science"
+    },
+    {
+        "target": "natural selection",
+        "source": "artificial selection",
+        "tag_word": "competition",
+        "src_word": "selection",
+        "alternatives": "",
+        "all_preds": "selection",
+        "analogy_type": "science"
+    },
+    {
+        "target": "natural selection",
+        "source": "artificial selection",
+        "tag_word": "adaptation",
+        "src_word": "conformance",
+        "alternatives": "",
+        "all_preds": "conformance",
+        "analogy_type": "science"
+    },
+    {
+        "target": "natural selection",
+        "source": "artificial selection",
+        "tag_word": "natural",
+        "src_word": "artificial",
+        "alternatives": "",
+        "all_preds": "artificial",
+        "analogy_type": "science"
+    },
+    {
+        "target": "natural selection",
+        "source": "artificial selection",
+        "tag_word": "fitness",
+        "src_word": "popularity",
+        "alternatives": "",
+        "all_preds": "popularity",
+        "analogy_type": "science"
+    },
+    {
+        "target": "natural selection",
+        "source": "artificial selection",
+        "tag_word": "mating",
+        "src_word": "breeding",
+        "alternatives": "",
+        "all_preds": "breeding",
+        "analogy_type": "science"
+    },
+    {
+        "target": "natural selection",
+        "source": "artificial selection",
+        "tag_word": "wild",
+        "src_word": "domesticated",
+        "alternatives": "",
+        "all_preds": "domesticated",
+        "analogy_type": "science"
+    },
+    {
+        "target": "gas molecules",
+        "source": "billiard balls",
+        "tag_word": "molecules",
+        "src_word": "balls",
+        "alternatives": "",
+        "all_preds": "balls",
+        "analogy_type": "science"
+    },
+    {
+        "target": "gas molecules",
+        "source": "billiard balls",
+        "tag_word": "gas",
+        "src_word": "billiards",
+        "alternatives": "",
+        "all_preds": "billiards",
+        "analogy_type": "science"
+    },
+    {
+        "target": "gas molecules",
+        "source": "billiard balls",
+        "tag_word": "temperature",
+        "src_word": "speed",
+        "alternatives": "",
+        "all_preds": "speed",
+        "analogy_type": "science"
+    },
+    {
+        "target": "gas molecules",
+        "source": "billiard balls",
+        "tag_word": "container",
+        "src_word": "table",
+        "alternatives": "",
+        "all_preds": "table",
+        "analogy_type": "science"
+    },
+    {
+        "target": "gas molecules",
+        "source": "billiard balls",
+        "tag_word": "pressing",
+        "src_word": "bouncing",
+        "alternatives": "",
+        "all_preds": "bouncing",
+        "analogy_type": "science"
+    },
+    {
+        "target": "gas molecules",
+        "source": "billiard balls",
+        "tag_word": "moving",
+        "src_word": "moving",
+        "alternatives": "",
+        "all_preds": "moving",
+        "analogy_type": "science"
+    },
+    {
+        "target": "gas molecules",
+        "source": "billiard balls",
+        "tag_word": "cold",
+        "src_word": "slow",
+        "alternatives": "",
+        "all_preds": "slow",
+        "analogy_type": "science"
+    },
+    {
+        "target": "gas molecules",
+        "source": "billiard balls",
+        "tag_word": "hot",
+        "src_word": "fast",
+        "alternatives": "",
+        "all_preds": "fast",
+        "analogy_type": "science"
+    },
+    {
+        "target": "mind",
+        "source": "computer",
+        "tag_word": "thinking",
+        "src_word": "processing",
+        "alternatives": "",
+        "all_preds": "processing",
+        "analogy_type": "science"
+    },
+    {
+        "target": "mind",
+        "source": "computer",
+        "tag_word": "forgetting",
+        "src_word": "erasing",
+        "alternatives": "",
+        "all_preds": "erasing",
+        "analogy_type": "science"
+    },
+    {
+        "target": "mind",
+        "source": "computer",
+        "tag_word": "memorize",
+        "src_word": "write",
+        "alternatives": "",
+        "all_preds": "write",
+        "analogy_type": "science"
+    },
+    {
+        "target": "mind",
+        "source": "computer",
+        "tag_word": "remember",
+        "src_word": "read",
+        "alternatives": "",
+        "all_preds": "read",
+        "analogy_type": "science"
+    },
+    {
+        "target": "mind",
+        "source": "computer",
+        "tag_word": "memory",
+        "src_word": "memory",
+        "alternatives": "",
+        "all_preds": "memory",
+        "analogy_type": "science"
+    },
+    {
+        "target": "mind",
+        "source": "computer",
+        "tag_word": "muscles",
+        "src_word": "outputs",
+        "alternatives": "",
+        "all_preds": "outputs",
+        "analogy_type": "science"
+    },
+    {
+        "target": "mind",
+        "source": "computer",
+        "tag_word": "senses",
+        "src_word": "inputs",
+        "alternatives": "",
+        "all_preds": "inputs",
+        "analogy_type": "science"
+    },
+    {
+        "target": "mind",
+        "source": "computer",
+        "tag_word": "mistake",
+        "src_word": "bug",
+        "alternatives": "",
+        "all_preds": "bug",
+        "analogy_type": "science"
+    },
+    {
+        "target": "bacterial mutation",
+        "source": "slot machine",
+        "tag_word": "bacteria",
+        "src_word": "slot machines",
+        "alternatives": "",
+        "all_preds": "slot machines",
+        "analogy_type": "science"
+    },
+    {
+        "target": "bacterial mutation",
+        "source": "slot machine",
+        "tag_word": "genes",
+        "src_word": "reels",
+        "alternatives": "",
+        "all_preds": "reels",
+        "analogy_type": "science"
+    },
+    {
+        "target": "bacterial mutation",
+        "source": "slot machine",
+        "tag_word": "mutating",
+        "src_word": "spinning",
+        "alternatives": "",
+        "all_preds": "spinning",
+        "analogy_type": "science"
+    },
+    {
+        "target": "bacterial mutation",
+        "source": "slot machine",
+        "tag_word": "reproducing",
+        "src_word": "winning",
+        "alternatives": "",
+        "all_preds": "winning",
+        "analogy_type": "science"
+    },
+    {
+        "target": "bacterial mutation",
+        "source": "slot machine",
+        "tag_word": "dying",
+        "src_word": "losing",
+        "alternatives": "",
+        "all_preds": "losing",
+        "analogy_type": "science"
+    },
+    {
+        "target": "argument",
+        "source": "war",
+        "tag_word": "debater",
+        "src_word": "soldier",
+        "alternatives": "",
+        "all_preds": "soldier",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "argument",
+        "source": "war",
+        "tag_word": "refute",
+        "src_word": "destroy",
+        "alternatives": "",
+        "all_preds": "destroy",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "argument",
+        "source": "war",
+        "tag_word": "arguing",
+        "src_word": "fighting",
+        "alternatives": "",
+        "all_preds": "fighting",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "argument",
+        "source": "war",
+        "tag_word": "acceptance",
+        "src_word": "defeat",
+        "alternatives": "",
+        "all_preds": "defeat",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "argument",
+        "source": "war",
+        "tag_word": "criticizes",
+        "src_word": "attacks",
+        "alternatives": "",
+        "all_preds": "attacks",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "argument",
+        "source": "war",
+        "tag_word": "logic",
+        "src_word": "weapon",
+        "alternatives": "",
+        "all_preds": "weapon",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "accepting a belief",
+        "source": "buying an item",
+        "tag_word": "believer",
+        "src_word": "buyer",
+        "alternatives": "",
+        "all_preds": "buyer",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "accepting a belief",
+        "source": "buying an item",
+        "tag_word": "belief",
+        "src_word": "merchandise",
+        "alternatives": "",
+        "all_preds": "merchandise",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "accepting a belief",
+        "source": "buying an item",
+        "tag_word": "accepting",
+        "src_word": "buying",
+        "alternatives": "",
+        "all_preds": "buying",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "accepting a belief",
+        "source": "buying an item",
+        "tag_word": "advocating",
+        "src_word": "selling",
+        "alternatives": "",
+        "all_preds": "selling",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "accepting a belief",
+        "source": "buying an item",
+        "tag_word": "rejecting",
+        "src_word": "returning",
+        "alternatives": "",
+        "all_preds": "returning",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "accepting a belief",
+        "source": "buying an item",
+        "tag_word": "true",
+        "src_word": "valuable",
+        "alternatives": "",
+        "all_preds": "valuable",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "accepting a belief",
+        "source": "buying an item",
+        "tag_word": "false",
+        "src_word": "worthless",
+        "alternatives": "",
+        "all_preds": "worthless",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "reasons for a theory",
+        "source": "grounds for a building",
+        "tag_word": "reasons",
+        "src_word": "foundations",
+        "alternatives": "",
+        "all_preds": "foundations",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "reasons for a theory",
+        "source": "grounds for a building",
+        "tag_word": "theories",
+        "src_word": "buildings",
+        "alternatives": "",
+        "all_preds": "buildings",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "reasons for a theory",
+        "source": "grounds for a building",
+        "tag_word": "confirming",
+        "src_word": "supporting",
+        "alternatives": "",
+        "all_preds": "supporting",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "reasons for a theory",
+        "source": "grounds for a building",
+        "tag_word": "rational",
+        "src_word": "solid",
+        "alternatives": "",
+        "all_preds": "solid",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "reasons for a theory",
+        "source": "grounds for a building",
+        "tag_word": "dubious",
+        "src_word": "weak",
+        "alternatives": "",
+        "all_preds": "weak",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "reasons for a theory",
+        "source": "grounds for a building",
+        "tag_word": "flaw",
+        "src_word": "crack",
+        "alternatives": "",
+        "all_preds": "crack",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "difficulties",
+        "source": "impediments to travel",
+        "tag_word": "difficulties",
+        "src_word": "obstructions",
+        "alternatives": "",
+        "all_preds": "obstructions",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "difficulties",
+        "source": "impediments to travel",
+        "tag_word": "goal",
+        "src_word": "destination",
+        "alternatives": "",
+        "all_preds": "destination",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "difficulties",
+        "source": "impediments to travel",
+        "tag_word": "plan",
+        "src_word": "route",
+        "alternatives": "",
+        "all_preds": "route",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "difficulties",
+        "source": "impediments to travel",
+        "tag_word": "person",
+        "src_word": "traveller",
+        "alternatives": "",
+        "all_preds": "traveller",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "difficulties",
+        "source": "impediments to travel",
+        "tag_word": "problem solving",
+        "src_word": "travelling",
+        "alternatives": "",
+        "all_preds": "travelling",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "difficulties",
+        "source": "impediments to travel",
+        "tag_word": "partner",
+        "src_word": "companion",
+        "alternatives": "",
+        "all_preds": "companion",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "difficulties",
+        "source": "impediments to travel",
+        "tag_word": "succeeding",
+        "src_word": "arriving",
+        "alternatives": "",
+        "all_preds": "arriving",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "time",
+        "source": "money",
+        "tag_word": "invest",
+        "src_word": "allocate",
+        "alternatives": "",
+        "all_preds": "allocate",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "time",
+        "source": "money",
+        "tag_word": "schedule",
+        "src_word": "budget",
+        "alternatives": "",
+        "all_preds": "budget",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "time",
+        "source": "money",
+        "tag_word": "efficient",
+        "src_word": "effective",
+        "alternatives": "",
+        "all_preds": "effective",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "time",
+        "source": "money",
+        "tag_word": "quick",
+        "src_word": "cheap",
+        "alternatives": "",
+        "all_preds": "cheap",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "time",
+        "source": "money",
+        "tag_word": "slow",
+        "src_word": "expensive",
+        "alternatives": "",
+        "all_preds": "expensive",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ideas",
+        "source": "seeds",
+        "tag_word": "inspired",
+        "src_word": "planted",
+        "alternatives": "",
+        "all_preds": "planted",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ideas",
+        "source": "seeds",
+        "tag_word": "productive",
+        "src_word": "fruitful",
+        "alternatives": "",
+        "all_preds": "fruitful",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ideas",
+        "source": "seeds",
+        "tag_word": "product",
+        "src_word": "fruit",
+        "alternatives": "",
+        "all_preds": "fruit",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ideas",
+        "source": "seeds",
+        "tag_word": "develop",
+        "src_word": "grow",
+        "alternatives": "",
+        "all_preds": "grow",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ideas",
+        "source": "seeds",
+        "tag_word": "fail",
+        "src_word": "wither",
+        "alternatives": "",
+        "all_preds": "wither",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ideas",
+        "source": "seeds",
+        "tag_word": "succeed",
+        "src_word": "blossom",
+        "alternatives": "",
+        "all_preds": "blossom",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "mind",
+        "source": "machine",
+        "tag_word": "thinking",
+        "src_word": "working",
+        "alternatives": "",
+        "all_preds": "working",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "mind",
+        "source": "machine",
+        "tag_word": "awake",
+        "src_word": "turned on",
+        "alternatives": "",
+        "all_preds": "turned on",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "mind",
+        "source": "machine",
+        "tag_word": "asleep",
+        "src_word": "turned off",
+        "alternatives": "",
+        "all_preds": "turned off",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "mind",
+        "source": "machine",
+        "tag_word": "confused",
+        "src_word": "broken",
+        "alternatives": "",
+        "all_preds": "broken",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "mind",
+        "source": "machine",
+        "tag_word": "intelligence",
+        "src_word": "power",
+        "alternatives": "",
+        "all_preds": "power",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "mind",
+        "source": "machine",
+        "tag_word": "therapy",
+        "src_word": "repair",
+        "alternatives": "",
+        "all_preds": "repair",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "idea",
+        "source": "object",
+        "tag_word": "understand",
+        "src_word": "hold",
+        "alternatives": "",
+        "all_preds": "hold",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "idea",
+        "source": "object",
+        "tag_word": "analyze",
+        "src_word": "weigh",
+        "alternatives": "",
+        "all_preds": "weigh",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "idea",
+        "source": "object",
+        "tag_word": "important",
+        "src_word": "heavy",
+        "alternatives": "",
+        "all_preds": "heavy",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "idea",
+        "source": "object",
+        "tag_word": "trivial",
+        "src_word": "light",
+        "alternatives": "",
+        "all_preds": "light",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "understanding",
+        "source": "following",
+        "tag_word": "understand",
+        "src_word": "follow",
+        "alternatives": "",
+        "all_preds": "follow",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "understanding",
+        "source": "following",
+        "tag_word": "speaker",
+        "src_word": "leader",
+        "alternatives": "",
+        "all_preds": "leader",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "understanding",
+        "source": "following",
+        "tag_word": "argument",
+        "src_word": "path",
+        "alternatives": "",
+        "all_preds": "path",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "understanding",
+        "source": "following",
+        "tag_word": "listener",
+        "src_word": "follower",
+        "alternatives": "",
+        "all_preds": "follower",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "understanding",
+        "source": "following",
+        "tag_word": "misunderstood",
+        "src_word": "lost",
+        "alternatives": "",
+        "all_preds": "lost",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "understanding",
+        "source": "following",
+        "tag_word": "digresses",
+        "src_word": "wanders",
+        "alternatives": "",
+        "all_preds": "wanders",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "understanding",
+        "source": "following",
+        "tag_word": "complicated",
+        "src_word": "twisted",
+        "alternatives": "",
+        "all_preds": "twisted",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "understanding",
+        "source": "following",
+        "tag_word": "simple",
+        "src_word": "straight",
+        "alternatives": "",
+        "all_preds": "straight",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "understanding",
+        "source": "seeing",
+        "tag_word": "knowledge",
+        "src_word": "light",
+        "alternatives": "",
+        "all_preds": "light",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "understanding",
+        "source": "seeing",
+        "tag_word": "explaining",
+        "src_word": "illuminating",
+        "alternatives": "",
+        "all_preds": "illuminating",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "understanding",
+        "source": "seeing",
+        "tag_word": "confusion",
+        "src_word": "darkness",
+        "alternatives": "",
+        "all_preds": "darkness",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "understanding",
+        "source": "seeing",
+        "tag_word": "interpretation",
+        "src_word": "view",
+        "alternatives": "",
+        "all_preds": "view",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "understanding",
+        "source": "seeing",
+        "tag_word": "secret",
+        "src_word": "hidden",
+        "alternatives": "",
+        "all_preds": "hidden",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "life",
+        "source": "theatre",
+        "tag_word": "world",
+        "src_word": "stage",
+        "alternatives": "",
+        "all_preds": "stage",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "life",
+        "source": "theatre",
+        "tag_word": "people",
+        "src_word": "actors",
+        "alternatives": "",
+        "all_preds": "actors",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "life",
+        "source": "theatre",
+        "tag_word": "person",
+        "src_word": "actor",
+        "alternatives": "",
+        "all_preds": "actor",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "life",
+        "source": "theatre",
+        "tag_word": "history",
+        "src_word": "script",
+        "alternatives": "",
+        "all_preds": "script",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "life",
+        "source": "theatre",
+        "tag_word": "event",
+        "src_word": "act",
+        "alternatives": "",
+        "all_preds": "act",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "life",
+        "source": "theatre",
+        "tag_word": "age",
+        "src_word": "act",
+        "alternatives": "",
+        "all_preds": "act",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "life",
+        "source": "theatre",
+        "tag_word": "fate",
+        "src_word": "role",
+        "alternatives": "script",
+        "all_preds": "role, script",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "life",
+        "source": "theatre",
+        "tag_word": "surroundings",
+        "src_word": "decoration",
+        "alternatives": "",
+        "all_preds": "decoration",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "life",
+        "source": "theatre",
+        "tag_word": "society",
+        "src_word": "stage",
+        "alternatives": "",
+        "all_preds": "stage",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "bloom",
+        "tag_word": "funding",
+        "src_word": "water",
+        "alternatives": "fertiliser",
+        "all_preds": "water, fertiliser",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "bloom",
+        "tag_word": "research",
+        "src_word": "stem",
+        "alternatives": "",
+        "all_preds": "stem",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "bloom",
+        "tag_word": "laboratory",
+        "src_word": "soil",
+        "alternatives": "",
+        "all_preds": "soil",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "bloom",
+        "tag_word": "experiment",
+        "src_word": "planting",
+        "alternatives": "",
+        "all_preds": "planting",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "bloom",
+        "tag_word": "idea",
+        "src_word": "blossom",
+        "alternatives": "flower",
+        "all_preds": "blossom, flower",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "bloom",
+        "tag_word": "conference",
+        "src_word": "greenhouse",
+        "alternatives": "",
+        "all_preds": "greenhouse",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "bloom",
+        "tag_word": "collaboration",
+        "src_word": "symbiosis",
+        "alternatives": "",
+        "all_preds": "symbiosis",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "blossom",
+        "tag_word": "funding",
+        "src_word": "water",
+        "alternatives": "fertiliser",
+        "all_preds": "water, fertiliser",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "blossom",
+        "tag_word": "research",
+        "src_word": "stem",
+        "alternatives": "",
+        "all_preds": "stem",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "blossom",
+        "tag_word": "laboratory",
+        "src_word": "soil",
+        "alternatives": "",
+        "all_preds": "soil",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "blossom",
+        "tag_word": "experiment",
+        "src_word": "planting",
+        "alternatives": "",
+        "all_preds": "planting",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "blossom",
+        "tag_word": "idea",
+        "src_word": "blossom",
+        "alternatives": "flower",
+        "all_preds": "blossom, flower",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "blossom",
+        "tag_word": "conference",
+        "src_word": "greenhouse",
+        "alternatives": "",
+        "all_preds": "greenhouse",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "blossom",
+        "tag_word": "collaboration",
+        "src_word": "symbiosis",
+        "alternatives": "",
+        "all_preds": "symbiosis",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "flower",
+        "tag_word": "funding",
+        "src_word": "water",
+        "alternatives": "fertiliser",
+        "all_preds": "water, fertiliser",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "flower",
+        "tag_word": "research",
+        "src_word": "stem",
+        "alternatives": "",
+        "all_preds": "stem",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "flower",
+        "tag_word": "laboratory",
+        "src_word": "soil",
+        "alternatives": "",
+        "all_preds": "soil",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "flower",
+        "tag_word": "experiment",
+        "src_word": "planting",
+        "alternatives": "",
+        "all_preds": "planting",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "flower",
+        "tag_word": "idea",
+        "src_word": "blossom",
+        "alternatives": "flower",
+        "all_preds": "blossom, flower",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "flower",
+        "tag_word": "conference",
+        "src_word": "greenhouse",
+        "alternatives": "",
+        "all_preds": "greenhouse",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "innovation",
+        "source": "flower",
+        "tag_word": "collaboration",
+        "src_word": "symbiosis",
+        "alternatives": "",
+        "all_preds": "symbiosis",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "mountain",
+        "tag_word": "success",
+        "src_word": "ascent",
+        "alternatives": "",
+        "all_preds": "ascent",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "mountain",
+        "tag_word": "failure",
+        "src_word": "descent",
+        "alternatives": "fall, abyss",
+        "all_preds": "descent, fall, abyss",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "mountain",
+        "tag_word": "work",
+        "src_word": "climb",
+        "alternatives": "",
+        "all_preds": "climb",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "mountain",
+        "tag_word": "job",
+        "src_word": "lift",
+        "alternatives": "",
+        "all_preds": "lift",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "mountain",
+        "tag_word": "boss",
+        "src_word": "guide",
+        "alternatives": "instructor",
+        "all_preds": "guide, instructor",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "mountain",
+        "tag_word": "worker",
+        "src_word": "climber",
+        "alternatives": "",
+        "all_preds": "climber",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "hill",
+        "tag_word": "success",
+        "src_word": "ascent",
+        "alternatives": "",
+        "all_preds": "ascent",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "hill",
+        "tag_word": "failure",
+        "src_word": "descent",
+        "alternatives": "fall, abyss",
+        "all_preds": "descent, fall, abyss",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "hill",
+        "tag_word": "work",
+        "src_word": "climb",
+        "alternatives": "",
+        "all_preds": "climb",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "hill",
+        "tag_word": "job",
+        "src_word": "lift",
+        "alternatives": "",
+        "all_preds": "lift",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "hill",
+        "tag_word": "boss",
+        "src_word": "guide",
+        "alternatives": "instructor",
+        "all_preds": "guide, instructor",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "hill",
+        "tag_word": "worker",
+        "src_word": "climber",
+        "alternatives": "",
+        "all_preds": "climber",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "slope",
+        "tag_word": "success",
+        "src_word": "ascent",
+        "alternatives": "",
+        "all_preds": "ascent",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "slope",
+        "tag_word": "failure",
+        "src_word": "descent",
+        "alternatives": "fall",
+        "all_preds": "descent, fall",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "slope",
+        "tag_word": "work",
+        "src_word": "climb",
+        "alternatives": "",
+        "all_preds": "climb",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "slope",
+        "tag_word": "worker",
+        "src_word": "climber",
+        "alternatives": "",
+        "all_preds": "climber",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "society",
+        "source": "organism",
+        "tag_word": "person",
+        "src_word": "cell",
+        "alternatives": "",
+        "all_preds": "cell",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "society",
+        "source": "organism",
+        "tag_word": "citizen",
+        "src_word": "cell",
+        "alternatives": "",
+        "all_preds": "cell",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "society",
+        "source": "organism",
+        "tag_word": "organisation",
+        "src_word": "organ",
+        "alternatives": "",
+        "all_preds": "organ",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "society",
+        "source": "organism",
+        "tag_word": "people",
+        "src_word": "tissue",
+        "alternatives": "",
+        "all_preds": "tissue",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "society",
+        "source": "organism",
+        "tag_word": "communication",
+        "src_word": "vein",
+        "alternatives": "",
+        "all_preds": "vein",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "government",
+        "source": "household",
+        "tag_word": "parliament",
+        "src_word": "house",
+        "alternatives": "",
+        "all_preds": "house",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "government",
+        "source": "household",
+        "tag_word": "president",
+        "src_word": "father",
+        "alternatives": "",
+        "all_preds": "father",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "government",
+        "source": "household",
+        "tag_word": "politician",
+        "src_word": "servant",
+        "alternatives": "",
+        "all_preds": "servant",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "government",
+        "source": "household",
+        "tag_word": "governor",
+        "src_word": "father",
+        "alternatives": "",
+        "all_preds": "father",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "government",
+        "source": "household",
+        "tag_word": "mayor",
+        "src_word": "father",
+        "alternatives": "",
+        "all_preds": "father",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "government",
+        "source": "household",
+        "tag_word": "secretary",
+        "src_word": "housekeeper",
+        "alternatives": "",
+        "all_preds": "housekeeper",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "poverty",
+        "source": "disease",
+        "tag_word": "politician",
+        "src_word": "doctor",
+        "alternatives": "",
+        "all_preds": "doctor",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "poverty",
+        "source": "disease",
+        "tag_word": "benefactor",
+        "src_word": "doctor",
+        "alternatives": "",
+        "all_preds": "doctor",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "poverty",
+        "source": "disease",
+        "tag_word": "citizen",
+        "src_word": "patient",
+        "alternatives": "",
+        "all_preds": "patient",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "poverty",
+        "source": "disease",
+        "tag_word": "state",
+        "src_word": "hospital",
+        "alternatives": "",
+        "all_preds": "hospital",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "poverty",
+        "source": "disease",
+        "tag_word": "subsidy",
+        "src_word": "medicine",
+        "alternatives": "",
+        "all_preds": "medicine",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "poverty",
+        "source": "disease",
+        "tag_word": "payment",
+        "src_word": "medicine",
+        "alternatives": "",
+        "all_preds": "medicine",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "poverty",
+        "source": "disease",
+        "tag_word": "money",
+        "src_word": "cure",
+        "alternatives": "",
+        "all_preds": "cure",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "education",
+        "source": "journey",
+        "tag_word": "exam",
+        "src_word": "stop",
+        "alternatives": "",
+        "all_preds": "stop",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "education",
+        "source": "journey",
+        "tag_word": "class",
+        "src_word": "station",
+        "alternatives": "trip",
+        "all_preds": "station, trip",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "education",
+        "source": "journey",
+        "tag_word": "lecture",
+        "src_word": "vehicle",
+        "alternatives": "",
+        "all_preds": "vehicle",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "education",
+        "source": "journey",
+        "tag_word": "reading",
+        "src_word": "vehicle",
+        "alternatives": "",
+        "all_preds": "vehicle",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "education",
+        "source": "journey",
+        "tag_word": "textbook",
+        "src_word": "vehicle",
+        "alternatives": "",
+        "all_preds": "vehicle",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "education",
+        "source": "journey",
+        "tag_word": "book",
+        "src_word": "vehicle",
+        "alternatives": "",
+        "all_preds": "vehicle",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "education",
+        "source": "journey",
+        "tag_word": "knowledge",
+        "src_word": "landscape",
+        "alternatives": "destination",
+        "all_preds": "landscape, destination",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "education",
+        "source": "journey",
+        "tag_word": "skill",
+        "src_word": "destination",
+        "alternatives": "",
+        "all_preds": "destination",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "education",
+        "source": "journey",
+        "tag_word": "student",
+        "src_word": "traveller",
+        "alternatives": "passenger",
+        "all_preds": "traveller, passenger",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "education",
+        "source": "journey",
+        "tag_word": "teacher",
+        "src_word": "guide",
+        "alternatives": "driver",
+        "all_preds": "guide, driver",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "education",
+        "source": "journey",
+        "tag_word": "professor",
+        "src_word": "driver",
+        "alternatives": "",
+        "all_preds": "driver",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "education",
+        "source": "journey",
+        "tag_word": "scholarship",
+        "src_word": "fuel",
+        "alternatives": "",
+        "all_preds": "fuel",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "education",
+        "source": "journey",
+        "tag_word": "examiner",
+        "src_word": "conductor",
+        "alternatives": "",
+        "all_preds": "conductor",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "idea",
+        "source": "food",
+        "tag_word": "understanding",
+        "src_word": "eating",
+        "alternatives": "consumption, digestion",
+        "all_preds": "eating, consumption, digestion",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "idea",
+        "source": "food",
+        "tag_word": "comprehension",
+        "src_word": "digestion",
+        "alternatives": "ingestion",
+        "all_preds": "digestion, ingestion",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "idea",
+        "source": "food",
+        "tag_word": "teaching",
+        "src_word": "feeding",
+        "alternatives": "",
+        "all_preds": "feeding",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "idea",
+        "source": "food",
+        "tag_word": "persuading",
+        "src_word": "feeding",
+        "alternatives": "",
+        "all_preds": "feeding",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "idea",
+        "source": "food",
+        "tag_word": "theory",
+        "src_word": "food",
+        "alternatives": "",
+        "all_preds": "food",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "idea",
+        "source": "food",
+        "tag_word": "creativity",
+        "src_word": "cooking",
+        "alternatives": "",
+        "all_preds": "cooking",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "theory",
+        "source": "building",
+        "tag_word": "conjecture",
+        "src_word": "construction",
+        "alternatives": "",
+        "all_preds": "construction",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "theory",
+        "source": "building",
+        "tag_word": "idea",
+        "src_word": "construction",
+        "alternatives": "pillar, foundation",
+        "all_preds": "construction, pillar, foundation",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "theory",
+        "source": "building",
+        "tag_word": "data",
+        "src_word": "foundation",
+        "alternatives": "",
+        "all_preds": "foundation",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "theory",
+        "source": "building",
+        "tag_word": "evidence",
+        "src_word": "foundation",
+        "alternatives": "support",
+        "all_preds": "foundation, support",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "theory",
+        "source": "building",
+        "tag_word": "relation",
+        "src_word": "cement",
+        "alternatives": "",
+        "all_preds": "cement",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "theory",
+        "source": "building",
+        "tag_word": "concept",
+        "src_word": "block",
+        "alternatives": "",
+        "all_preds": "block",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "family",
+        "source": "building",
+        "tag_word": "love",
+        "src_word": "foundation",
+        "alternatives": "pillar, cement",
+        "all_preds": "foundation, pillar, cement",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "family",
+        "source": "building",
+        "tag_word": "understanding",
+        "src_word": "cement",
+        "alternatives": "",
+        "all_preds": "cement",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "debate",
+        "source": "battle",
+        "tag_word": "opponent",
+        "src_word": "soldier",
+        "alternatives": "fighter, enemy",
+        "all_preds": "soldier, fighter, enemy",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "debate",
+        "source": "battle",
+        "tag_word": "opinion",
+        "src_word": "ground",
+        "alternatives": "",
+        "all_preds": "ground",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "debate",
+        "source": "battle",
+        "tag_word": "stance",
+        "src_word": "ground",
+        "alternatives": "",
+        "all_preds": "ground",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "debate",
+        "source": "battle",
+        "tag_word": "argument",
+        "src_word": "weapon",
+        "alternatives": "",
+        "all_preds": "weapon",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "debate",
+        "source": "battle",
+        "tag_word": "knowledge",
+        "src_word": "weapon",
+        "alternatives": "",
+        "all_preds": "weapon",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "debate",
+        "source": "battle",
+        "tag_word": "intellect",
+        "src_word": "weapon",
+        "alternatives": "",
+        "all_preds": "weapon",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "debate",
+        "source": "battle",
+        "tag_word": "topic",
+        "src_word": "battlefield",
+        "alternatives": "",
+        "all_preds": "battlefield",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "debate",
+        "source": "battle",
+        "tag_word": "issue",
+        "src_word": "battlefield",
+        "alternatives": "",
+        "all_preds": "battlefield",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "debate",
+        "source": "battle",
+        "tag_word": "convincing",
+        "src_word": "victorious",
+        "alternatives": "",
+        "all_preds": "victorious",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "debate",
+        "source": "battle",
+        "tag_word": "argumentation",
+        "src_word": "tactic",
+        "alternatives": "",
+        "all_preds": "tactic",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "money",
+        "source": "weapon",
+        "tag_word": "person",
+        "src_word": "fighter",
+        "alternatives": "",
+        "all_preds": "fighter",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "money",
+        "source": "weapon",
+        "tag_word": "businessman",
+        "src_word": "fighter",
+        "alternatives": "",
+        "all_preds": "fighter",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "money",
+        "source": "weapon",
+        "tag_word": "trade",
+        "src_word": "war",
+        "alternatives": "",
+        "all_preds": "war",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "money",
+        "source": "weapon",
+        "tag_word": "business",
+        "src_word": "war",
+        "alternatives": "",
+        "all_preds": "war",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "skill",
+        "source": "possession",
+        "tag_word": "person",
+        "src_word": "owner",
+        "alternatives": "",
+        "all_preds": "owner",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "skill",
+        "source": "possession",
+        "tag_word": "learning",
+        "src_word": "acquisition",
+        "alternatives": "",
+        "all_preds": "acquisition",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "skill",
+        "source": "possession",
+        "tag_word": "education",
+        "src_word": "acquisition",
+        "alternatives": "",
+        "all_preds": "acquisition",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "skill",
+        "source": "possession",
+        "tag_word": "practice",
+        "src_word": "acquisition",
+        "alternatives": "",
+        "all_preds": "acquisition",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "competition",
+        "source": "race",
+        "tag_word": "competitor",
+        "src_word": "racer",
+        "alternatives": "",
+        "all_preds": "racer",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "competition",
+        "source": "race",
+        "tag_word": "business",
+        "src_word": "racer",
+        "alternatives": "",
+        "all_preds": "racer",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "competition",
+        "source": "race",
+        "tag_word": "market",
+        "src_word": "track",
+        "alternatives": "",
+        "all_preds": "track",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "competition",
+        "source": "race",
+        "tag_word": "success",
+        "src_word": "speed",
+        "alternatives": "finish",
+        "all_preds": "speed, finish",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "competition",
+        "source": "race",
+        "tag_word": "failure",
+        "src_word": "setback",
+        "alternatives": "lag",
+        "all_preds": "setback, lag",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sport",
+        "source": "war",
+        "tag_word": "team",
+        "src_word": "army",
+        "alternatives": "",
+        "all_preds": "army",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sport",
+        "source": "war",
+        "tag_word": "coach",
+        "src_word": "general",
+        "alternatives": "",
+        "all_preds": "general",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sport",
+        "source": "war",
+        "tag_word": "match",
+        "src_word": "battle",
+        "alternatives": "",
+        "all_preds": "battle",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sport",
+        "source": "war",
+        "tag_word": "game",
+        "src_word": "battle",
+        "alternatives": "",
+        "all_preds": "battle",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sport",
+        "source": "war",
+        "tag_word": "race",
+        "src_word": "battle",
+        "alternatives": "",
+        "all_preds": "battle",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sport",
+        "source": "war",
+        "tag_word": "sportsman",
+        "src_word": "soldier",
+        "alternatives": "",
+        "all_preds": "soldier",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sport",
+        "source": "war",
+        "tag_word": "footballer",
+        "src_word": "soldier",
+        "alternatives": "",
+        "all_preds": "soldier",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sport",
+        "source": "war",
+        "tag_word": "player",
+        "src_word": "soldier",
+        "alternatives": "",
+        "all_preds": "soldier",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sport",
+        "source": "war",
+        "tag_word": "field",
+        "src_word": "frontline",
+        "alternatives": "",
+        "all_preds": "frontline",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sport",
+        "source": "war",
+        "tag_word": "ball",
+        "src_word": "weapon",
+        "alternatives": "",
+        "all_preds": "weapon",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "money",
+        "source": "liquid",
+        "tag_word": "investing",
+        "src_word": "pouring",
+        "alternatives": "",
+        "all_preds": "pouring",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "money",
+        "source": "liquid",
+        "tag_word": "transfer",
+        "src_word": "flow",
+        "alternatives": "",
+        "all_preds": "flow",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "money",
+        "source": "liquid",
+        "tag_word": "income",
+        "src_word": "flux",
+        "alternatives": "influx, inflow",
+        "all_preds": "flux, influx, inflow",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "money",
+        "source": "liquid",
+        "tag_word": "profit",
+        "src_word": "flux",
+        "alternatives": "influx, inflow",
+        "all_preds": "flux, influx, inflow",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "money",
+        "source": "liquid",
+        "tag_word": "loss",
+        "src_word": "outflow",
+        "alternatives": "",
+        "all_preds": "outflow",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "money",
+        "source": "liquid",
+        "tag_word": "spending",
+        "src_word": "outflow",
+        "alternatives": "",
+        "all_preds": "outflow",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "money",
+        "source": "liquid",
+        "tag_word": "bank",
+        "src_word": "container",
+        "alternatives": "",
+        "all_preds": "container",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "money",
+        "source": "liquid",
+        "tag_word": "account",
+        "src_word": "container",
+        "alternatives": "container",
+        "all_preds": "container, container",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "money",
+        "source": "liquid",
+        "tag_word": "wealth",
+        "src_word": "sea",
+        "alternatives": "",
+        "all_preds": "sea",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "money",
+        "source": "liquid",
+        "tag_word": "salary",
+        "src_word": "source",
+        "alternatives": "",
+        "all_preds": "source",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "money",
+        "source": "liquid",
+        "tag_word": "capital",
+        "src_word": "pool",
+        "alternatives": "",
+        "all_preds": "pool",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "knowledge",
+        "source": "liquid",
+        "tag_word": "mind",
+        "src_word": "container",
+        "alternatives": "",
+        "all_preds": "container",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "knowledge",
+        "source": "liquid",
+        "tag_word": "memory",
+        "src_word": "container",
+        "alternatives": "glass, cup",
+        "all_preds": "container, glass, cup",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "knowledge",
+        "source": "liquid",
+        "tag_word": "conversation",
+        "src_word": "river",
+        "alternatives": "",
+        "all_preds": "river",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "knowledge",
+        "source": "liquid",
+        "tag_word": "forgetting",
+        "src_word": "emptiness",
+        "alternatives": "desert",
+        "all_preds": "emptiness, desert",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "knowledge",
+        "source": "liquid",
+        "tag_word": "repository",
+        "src_word": "pool",
+        "alternatives": "",
+        "all_preds": "pool",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "knowledge",
+        "source": "liquid",
+        "tag_word": "book",
+        "src_word": "pool",
+        "alternatives": "",
+        "all_preds": "pool",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "research",
+        "source": "hunt",
+        "tag_word": "idea",
+        "src_word": "prey",
+        "alternatives": "animal",
+        "all_preds": "prey, animal",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "research",
+        "source": "hunt",
+        "tag_word": "information",
+        "src_word": "prey",
+        "alternatives": "animal",
+        "all_preds": "prey, animal",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "research",
+        "source": "hunt",
+        "tag_word": "find",
+        "src_word": "slay",
+        "alternatives": "",
+        "all_preds": "slay",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "research",
+        "source": "hunt",
+        "tag_word": "laboratory",
+        "src_word": "field",
+        "alternatives": "",
+        "all_preds": "field",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "research",
+        "source": "hunt",
+        "tag_word": "researcher",
+        "src_word": "hunter",
+        "alternatives": "",
+        "all_preds": "hunter",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "research",
+        "source": "hunt",
+        "tag_word": "instrument",
+        "src_word": "weapon",
+        "alternatives": "",
+        "all_preds": "weapon",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "business",
+        "source": "hunt",
+        "tag_word": "client",
+        "src_word": "prey",
+        "alternatives": "",
+        "all_preds": "prey",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "business",
+        "source": "hunt",
+        "tag_word": "money",
+        "src_word": "prey",
+        "alternatives": "",
+        "all_preds": "prey",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "business",
+        "source": "hunt",
+        "tag_word": "profit",
+        "src_word": "prey",
+        "alternatives": "",
+        "all_preds": "prey",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "business",
+        "source": "hunt",
+        "tag_word": "market",
+        "src_word": "field",
+        "alternatives": "",
+        "all_preds": "field",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "business",
+        "source": "hunt",
+        "tag_word": "businessman",
+        "src_word": "hunter",
+        "alternatives": "",
+        "all_preds": "hunter",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "business",
+        "source": "hunt",
+        "tag_word": "product",
+        "src_word": "weapon",
+        "alternatives": "",
+        "all_preds": "weapon",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "marriage",
+        "source": "boat",
+        "tag_word": "spouse",
+        "src_word": "passenger",
+        "alternatives": "sailor, captain",
+        "all_preds": "passenger, sailor, captain",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "marriage",
+        "source": "boat",
+        "tag_word": "divorce",
+        "src_word": "shipwreck",
+        "alternatives": "",
+        "all_preds": "shipwreck",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "marriage",
+        "source": "boat",
+        "tag_word": "quarrel",
+        "src_word": "storm",
+        "alternatives": "",
+        "all_preds": "storm",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "marriage",
+        "source": "boat",
+        "tag_word": "anger",
+        "src_word": "storm",
+        "alternatives": "",
+        "all_preds": "storm",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "marriage",
+        "source": "boat",
+        "tag_word": "happiness",
+        "src_word": "sail",
+        "alternatives": "wind",
+        "all_preds": "sail, wind",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "marriage",
+        "source": "boat",
+        "tag_word": "love",
+        "src_word": "sail",
+        "alternatives": "wind",
+        "all_preds": "sail, wind",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "marriage",
+        "source": "boat",
+        "tag_word": "affair",
+        "src_word": "rock",
+        "alternatives": "",
+        "all_preds": "rock",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "marriage",
+        "source": "boat",
+        "tag_word": "problem",
+        "src_word": "rock",
+        "alternatives": "",
+        "all_preds": "rock",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "marriage",
+        "source": "boat",
+        "tag_word": "home",
+        "src_word": "anchor",
+        "alternatives": "dock, harbor",
+        "all_preds": "anchor, dock, harbor",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "argument",
+        "source": "war",
+        "tag_word": "topic",
+        "src_word": "battleground",
+        "alternatives": "",
+        "all_preds": "battleground",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "argument",
+        "source": "war",
+        "tag_word": "debater",
+        "src_word": "combatant",
+        "alternatives": "warrior",
+        "all_preds": "combatant, warrior",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "argument",
+        "source": "war",
+        "tag_word": "claim",
+        "src_word": "position",
+        "alternatives": "",
+        "all_preds": "position",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "argument",
+        "source": "war",
+        "tag_word": "criticize",
+        "src_word": "attack",
+        "alternatives": "",
+        "all_preds": "attack",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "argument",
+        "source": "war",
+        "tag_word": "rhetoric",
+        "src_word": "maneuver",
+        "alternatives": "",
+        "all_preds": "maneuver",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "argument",
+        "source": "war",
+        "tag_word": "retraction",
+        "src_word": "retreat",
+        "alternatives": "",
+        "all_preds": "retreat",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "argument",
+        "source": "war",
+        "tag_word": "loss",
+        "src_word": "surrender",
+        "alternatives": "",
+        "all_preds": "surrender",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "argument",
+        "source": "war",
+        "tag_word": "win",
+        "src_word": "victory",
+        "alternatives": "",
+        "all_preds": "victory",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nation",
+        "source": "ship",
+        "tag_word": "nation",
+        "src_word": "ship",
+        "alternatives": "",
+        "all_preds": "ship",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nation",
+        "source": "ship",
+        "tag_word": "president",
+        "src_word": "captain",
+        "alternatives": "",
+        "all_preds": "captain",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nation",
+        "source": "ship",
+        "tag_word": "congress",
+        "src_word": "crew",
+        "alternatives": "",
+        "all_preds": "crew",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nation",
+        "source": "ship",
+        "tag_word": "citizen",
+        "src_word": "passenger",
+        "alternatives": "",
+        "all_preds": "passenger",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nation",
+        "source": "ship",
+        "tag_word": "problem",
+        "src_word": "storm",
+        "alternatives": "",
+        "all_preds": "storm",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nation",
+        "source": "ship",
+        "tag_word": "outlook",
+        "src_word": "forecast",
+        "alternatives": "",
+        "all_preds": "forecast",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nation",
+        "source": "family",
+        "tag_word": "law",
+        "src_word": "father",
+        "alternatives": "rule",
+        "all_preds": "father, rule",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nation",
+        "source": "family",
+        "tag_word": "public ",
+        "src_word": "children",
+        "alternatives": "",
+        "all_preds": "children",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nation",
+        "source": "family",
+        "tag_word": "crime",
+        "src_word": "disobedience",
+        "alternatives": "",
+        "all_preds": "disobedience",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nation",
+        "source": "family",
+        "tag_word": "imprisonment",
+        "src_word": "punishment",
+        "alternatives": "",
+        "all_preds": "punishment",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nation",
+        "source": "family",
+        "tag_word": "aid",
+        "src_word": "nurture",
+        "alternatives": "",
+        "all_preds": "nurture",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "faith",
+        "source": "husbandry",
+        "tag_word": "pope",
+        "src_word": "herder",
+        "alternatives": "",
+        "all_preds": "herder",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "faith",
+        "source": "husbandry",
+        "tag_word": "follower",
+        "src_word": "sheep",
+        "alternatives": "",
+        "all_preds": "sheep",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "faith",
+        "source": "husbandry",
+        "tag_word": "omniscience",
+        "src_word": "mastery",
+        "alternatives": "",
+        "all_preds": "mastery",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "faith",
+        "source": "husbandry",
+        "tag_word": "atonement",
+        "src_word": "slaughter",
+        "alternatives": "",
+        "all_preds": "slaughter",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "faith",
+        "source": "husbandry",
+        "tag_word": "congregation",
+        "src_word": "herd",
+        "alternatives": "",
+        "all_preds": "herd",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "crime",
+        "source": "beast",
+        "tag_word": "criminal",
+        "src_word": "beast",
+        "alternatives": "",
+        "all_preds": "beast",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "crime",
+        "source": "beast",
+        "tag_word": "victim",
+        "src_word": "prey",
+        "alternatives": "",
+        "all_preds": "prey",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "crime",
+        "source": "beast",
+        "tag_word": "arrest",
+        "src_word": "capture",
+        "alternatives": "",
+        "all_preds": "capture",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "crime",
+        "source": "beast",
+        "tag_word": "jail",
+        "src_word": "cage",
+        "alternatives": "",
+        "all_preds": "cage",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "crime",
+        "source": "beast",
+        "tag_word": "investigation",
+        "src_word": "hunt",
+        "alternatives": "",
+        "all_preds": "hunt",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "crime",
+        "source": "beast",
+        "tag_word": "execution",
+        "src_word": "killing",
+        "alternatives": "",
+        "all_preds": "killing",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "crime",
+        "source": "virus",
+        "tag_word": "spree",
+        "src_word": "outbreak",
+        "alternatives": "infection",
+        "all_preds": "outbreak, infection",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "crime",
+        "source": "virus",
+        "tag_word": "spread",
+        "src_word": "epidemic",
+        "alternatives": "",
+        "all_preds": "epidemic",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "crime",
+        "source": "virus",
+        "tag_word": "information",
+        "src_word": "inoculation",
+        "alternatives": "",
+        "all_preds": "inoculation",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "crime",
+        "source": "virus",
+        "tag_word": "education",
+        "src_word": "prevention",
+        "alternatives": "",
+        "all_preds": "prevention",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "crime",
+        "source": "virus",
+        "tag_word": "poverty",
+        "src_word": "precursor",
+        "alternatives": "",
+        "all_preds": "precursor",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "illness",
+        "source": "battle",
+        "tag_word": "patient",
+        "src_word": "warrior",
+        "alternatives": "",
+        "all_preds": "warrior",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "illness",
+        "source": "battle",
+        "tag_word": "disease",
+        "src_word": "enemy",
+        "alternatives": "",
+        "all_preds": "enemy",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "illness",
+        "source": "battle",
+        "tag_word": "medicine",
+        "src_word": "weapon",
+        "alternatives": "",
+        "all_preds": "weapon",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "illness",
+        "source": "battle",
+        "tag_word": "health",
+        "src_word": "victory",
+        "alternatives": "",
+        "all_preds": "victory",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "illness",
+        "source": "battle",
+        "tag_word": "death",
+        "src_word": "surrender",
+        "alternatives": "",
+        "all_preds": "surrender",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "illness",
+        "source": "journey",
+        "tag_word": "patient",
+        "src_word": "traveler",
+        "alternatives": "",
+        "all_preds": "traveler",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "illness",
+        "source": "journey",
+        "tag_word": "virus",
+        "src_word": "vehicle",
+        "alternatives": "",
+        "all_preds": "vehicle",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "illness",
+        "source": "journey",
+        "tag_word": "disease",
+        "src_word": "vehicle",
+        "alternatives": "",
+        "all_preds": "vehicle",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "illness",
+        "source": "journey",
+        "tag_word": "diagnosis",
+        "src_word": "station",
+        "alternatives": "",
+        "all_preds": "station",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "illness",
+        "source": "journey",
+        "tag_word": "remission",
+        "src_word": "station",
+        "alternatives": "stop",
+        "all_preds": "station, stop",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "illness",
+        "source": "journey",
+        "tag_word": "course",
+        "src_word": "path",
+        "alternatives": "",
+        "all_preds": "path",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "illness",
+        "source": "journey",
+        "tag_word": "stage",
+        "src_word": "milestone",
+        "alternatives": "",
+        "all_preds": "milestone",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "illness",
+        "source": "journey",
+        "tag_word": "death",
+        "src_word": "destination",
+        "alternatives": "",
+        "all_preds": "destination",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "illness",
+        "source": "journey",
+        "tag_word": "health",
+        "src_word": "destination",
+        "alternatives": "",
+        "all_preds": "destination",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "illness",
+        "source": "journey",
+        "tag_word": "infection",
+        "src_word": "fuel",
+        "alternatives": "",
+        "all_preds": "fuel",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "theory",
+        "source": "building",
+        "tag_word": "axiom",
+        "src_word": "foundation",
+        "alternatives": "",
+        "all_preds": "foundation",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "theory",
+        "source": "building",
+        "tag_word": "proposition",
+        "src_word": "framework",
+        "alternatives": "",
+        "all_preds": "framework",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "theory",
+        "source": "building",
+        "tag_word": "logic",
+        "src_word": "framework",
+        "alternatives": "buttress",
+        "all_preds": "framework, buttress",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "theory",
+        "source": "building",
+        "tag_word": "scientist",
+        "src_word": "architect",
+        "alternatives": "",
+        "all_preds": "architect",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "love",
+        "source": "journey",
+        "tag_word": "lover",
+        "src_word": "traveler",
+        "alternatives": "",
+        "all_preds": "traveler",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "love",
+        "source": "journey",
+        "tag_word": "relationship",
+        "src_word": "road",
+        "alternatives": "vehicle",
+        "all_preds": "road, vehicle",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "love",
+        "source": "journey",
+        "tag_word": "happiness",
+        "src_word": "destination",
+        "alternatives": "",
+        "all_preds": "destination",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "love",
+        "source": "journey",
+        "tag_word": "separation",
+        "src_word": "destination",
+        "alternatives": "station",
+        "all_preds": "destination, station",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "love",
+        "source": "journey",
+        "tag_word": "improvement",
+        "src_word": "progress",
+        "alternatives": "",
+        "all_preds": "progress",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "love",
+        "source": "journey",
+        "tag_word": "stage",
+        "src_word": "milestone",
+        "alternatives": "",
+        "all_preds": "milestone",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "love",
+        "source": "journey",
+        "tag_word": "difficulty",
+        "src_word": "obstacle",
+        "alternatives": "",
+        "all_preds": "obstacle",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "mind",
+        "source": "computer",
+        "tag_word": "brain",
+        "src_word": "hardware",
+        "alternatives": "",
+        "all_preds": "hardware",
+        "analogy_type": "science"
+    },
+    {
+        "target": "mind",
+        "source": "computer",
+        "tag_word": "neuron",
+        "src_word": "hardware",
+        "alternatives": "wire",
+        "all_preds": "hardware, wire",
+        "analogy_type": "science"
+    },
+    {
+        "target": "mind",
+        "source": "computer",
+        "tag_word": "function",
+        "src_word": "software",
+        "alternatives": "",
+        "all_preds": "software",
+        "analogy_type": "science"
+    },
+    {
+        "target": "mind",
+        "source": "computer",
+        "tag_word": "consciousness",
+        "src_word": "CPU",
+        "alternatives": "",
+        "all_preds": "CPU",
+        "analogy_type": "science"
+    },
+    {
+        "target": "mind",
+        "source": "computer",
+        "tag_word": "memory",
+        "src_word": "RAM",
+        "alternatives": "",
+        "all_preds": "RAM",
+        "analogy_type": "science"
+    },
+    {
+        "target": "mind",
+        "source": "computer",
+        "tag_word": "input",
+        "src_word": "data",
+        "alternatives": "",
+        "all_preds": "data",
+        "analogy_type": "science"
+    },
+    {
+        "target": "idea",
+        "source": "food",
+        "tag_word": "curiosity",
+        "src_word": "appetite",
+        "alternatives": "hunger",
+        "all_preds": "appetite, hunger",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "idea",
+        "source": "food",
+        "tag_word": "interestingness",
+        "src_word": "flavor",
+        "alternatives": "",
+        "all_preds": "flavor",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "idea",
+        "source": "food",
+        "tag_word": "thinking",
+        "src_word": "cooking",
+        "alternatives": "",
+        "all_preds": "cooking",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "idea",
+        "source": "food",
+        "tag_word": "originality",
+        "src_word": "freshness",
+        "alternatives": "",
+        "all_preds": "freshness",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "idea",
+        "source": "food",
+        "tag_word": "irrelevance",
+        "src_word": "staleness",
+        "alternatives": "",
+        "all_preds": "staleness",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "idea",
+        "source": "food",
+        "tag_word": "provocation",
+        "src_word": "seasoning",
+        "alternatives": "",
+        "all_preds": "seasoning",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "idea",
+        "source": "food",
+        "tag_word": "learning",
+        "src_word": "nutrition",
+        "alternatives": "",
+        "all_preds": "nutrition",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ambition",
+        "source": "hunger",
+        "tag_word": "recognition",
+        "src_word": "food",
+        "alternatives": "nourishment",
+        "all_preds": "food, nourishment",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ambition",
+        "source": "hunger",
+        "tag_word": "nourishment",
+        "src_word": "food",
+        "alternatives": "",
+        "all_preds": "food",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ambition",
+        "source": "hunger",
+        "tag_word": "achievement",
+        "src_word": "satiation",
+        "alternatives": "",
+        "all_preds": "satiation",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ambition",
+        "source": "hunger",
+        "tag_word": "complacency",
+        "src_word": "satiation",
+        "alternatives": "",
+        "all_preds": "satiation",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ambition",
+        "source": "hunger",
+        "tag_word": "competition",
+        "src_word": "scarcity",
+        "alternatives": "",
+        "all_preds": "scarcity",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ambition",
+        "source": "hunger",
+        "tag_word": "failure",
+        "src_word": "starvation",
+        "alternatives": "",
+        "all_preds": "starvation",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "courtship",
+        "tag_word": "incumbent",
+        "src_word": "suitor",
+        "alternatives": "",
+        "all_preds": "suitor",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "courtship",
+        "tag_word": "politician",
+        "src_word": "suitor",
+        "alternatives": "",
+        "all_preds": "suitor",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "courtship",
+        "tag_word": "public",
+        "src_word": "woman",
+        "alternatives": "",
+        "all_preds": "woman",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "courtship",
+        "tag_word": "challenger",
+        "src_word": "rival",
+        "alternatives": "",
+        "all_preds": "rival",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "courtship",
+        "tag_word": "campaigning",
+        "src_word": "wooing",
+        "alternatives": "",
+        "all_preds": "wooing",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "code",
+        "source": "virus",
+        "tag_word": "malware",
+        "src_word": "virus",
+        "alternatives": "",
+        "all_preds": "virus",
+        "analogy_type": "science"
+    },
+    {
+        "target": "code",
+        "source": "virus",
+        "tag_word": "replication",
+        "src_word": "reproduction",
+        "alternatives": "",
+        "all_preds": "reproduction",
+        "analogy_type": "science"
+    },
+    {
+        "target": "code",
+        "source": "virus",
+        "tag_word": "installation",
+        "src_word": "infection",
+        "alternatives": "",
+        "all_preds": "infection",
+        "analogy_type": "science"
+    },
+    {
+        "target": "code",
+        "source": "virus",
+        "tag_word": "removal",
+        "src_word": "eradication",
+        "alternatives": "",
+        "all_preds": "eradication",
+        "analogy_type": "science"
+    },
+    {
+        "target": "code",
+        "source": "virus",
+        "tag_word": "antivirus",
+        "src_word": "vaccine",
+        "alternatives": "",
+        "all_preds": "vaccine",
+        "analogy_type": "science"
+    },
+    {
+        "target": "love",
+        "source": "commerce",
+        "tag_word": "person",
+        "src_word": "buyer",
+        "alternatives": "seller",
+        "all_preds": "buyer, seller",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "love",
+        "source": "commerce",
+        "tag_word": "attributes",
+        "src_word": "goods",
+        "alternatives": "currency",
+        "all_preds": "goods, currency",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "love",
+        "source": "commerce",
+        "tag_word": "commitment",
+        "src_word": "terms",
+        "alternatives": "",
+        "all_preds": "terms",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "society",
+        "source": "train",
+        "tag_word": "citizen",
+        "src_word": "passenger",
+        "alternatives": "",
+        "all_preds": "passenger",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "society",
+        "source": "train",
+        "tag_word": "people",
+        "src_word": "passengers",
+        "alternatives": "",
+        "all_preds": "passengers",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "society",
+        "source": "train",
+        "tag_word": "law",
+        "src_word": "tracks",
+        "alternatives": "",
+        "all_preds": "tracks",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "society",
+        "source": "train",
+        "tag_word": "constitution",
+        "src_word": "tracks",
+        "alternatives": "",
+        "all_preds": "tracks",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "society",
+        "source": "train",
+        "tag_word": "history",
+        "src_word": "route",
+        "alternatives": "itinerary",
+        "all_preds": "route, itinerary",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "society",
+        "source": "train",
+        "tag_word": "class",
+        "src_word": "coach",
+        "alternatives": "car",
+        "all_preds": "coach, car",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "society",
+        "source": "train",
+        "tag_word": "leader",
+        "src_word": "driver",
+        "alternatives": "",
+        "all_preds": "driver",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "society",
+        "source": "train",
+        "tag_word": "passport",
+        "src_word": "ticket",
+        "alternatives": "",
+        "all_preds": "ticket",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "society",
+        "source": "train",
+        "tag_word": "future",
+        "src_word": "destination",
+        "alternatives": "",
+        "all_preds": "destination",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "society",
+        "source": "train",
+        "tag_word": "budget",
+        "src_word": "fuel",
+        "alternatives": "",
+        "all_preds": "fuel",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "journey",
+        "tag_word": "education",
+        "src_word": "fuel",
+        "alternatives": "",
+        "all_preds": "fuel",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "journey",
+        "tag_word": "skill",
+        "src_word": "fuel",
+        "alternatives": "",
+        "all_preds": "fuel",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "journey",
+        "tag_word": "job",
+        "src_word": "transport",
+        "alternatives": "station",
+        "all_preds": "transport, station",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "journey",
+        "tag_word": "experience",
+        "src_word": "baggage",
+        "alternatives": "",
+        "all_preds": "baggage",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "journey",
+        "tag_word": "colleague",
+        "src_word": "traveller",
+        "alternatives": "",
+        "all_preds": "traveller",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "journey",
+        "tag_word": "worker",
+        "src_word": "traveller",
+        "alternatives": "",
+        "all_preds": "traveller",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "journey",
+        "tag_word": "retirement",
+        "src_word": "destination",
+        "alternatives": "arrival",
+        "all_preds": "destination, arrival",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "journey",
+        "tag_word": "office",
+        "src_word": "car",
+        "alternatives": "coach",
+        "all_preds": "car, coach",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "journey",
+        "tag_word": "boss",
+        "src_word": "guide ",
+        "alternatives": "",
+        "all_preds": "guide ",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "career",
+        "source": "journey",
+        "tag_word": "funding",
+        "src_word": "ticket",
+        "alternatives": "",
+        "all_preds": "ticket",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "state",
+        "source": "family",
+        "tag_word": "president",
+        "src_word": "father",
+        "alternatives": "",
+        "all_preds": "father",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "state",
+        "source": "family",
+        "tag_word": "governor",
+        "src_word": "father",
+        "alternatives": "",
+        "all_preds": "father",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "state",
+        "source": "family",
+        "tag_word": "citizen",
+        "src_word": "child",
+        "alternatives": "brother, relative",
+        "all_preds": "child, brother, relative",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "state",
+        "source": "family",
+        "tag_word": "law",
+        "src_word": "rule",
+        "alternatives": "",
+        "all_preds": "rule",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "state",
+        "source": "family",
+        "tag_word": "government",
+        "src_word": "parent",
+        "alternatives": "",
+        "all_preds": "parent",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "state",
+        "source": "family",
+        "tag_word": "subsidies",
+        "src_word": "food",
+        "alternatives": "nourishment",
+        "all_preds": "food, nourishment",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "state",
+        "source": "family",
+        "tag_word": "nation",
+        "src_word": "home",
+        "alternatives": "",
+        "all_preds": "home",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "game",
+        "tag_word": "politician",
+        "src_word": "player",
+        "alternatives": "",
+        "all_preds": "player",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "game",
+        "tag_word": "election",
+        "src_word": "bet",
+        "alternatives": "betting",
+        "all_preds": "bet, betting",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "game",
+        "tag_word": "law",
+        "src_word": "rules",
+        "alternatives": "",
+        "all_preds": "rules",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "game",
+        "tag_word": "parliament",
+        "src_word": "playground",
+        "alternatives": "",
+        "all_preds": "playground",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "game",
+        "tag_word": "press",
+        "src_word": "ball",
+        "alternatives": "",
+        "all_preds": "ball",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "game",
+        "tag_word": "citizen",
+        "src_word": "toy",
+        "alternatives": "",
+        "all_preds": "toy",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "theatre",
+        "tag_word": "politician",
+        "src_word": "actor",
+        "alternatives": "",
+        "all_preds": "actor",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "theatre",
+        "tag_word": "campaign",
+        "src_word": "performance",
+        "alternatives": "show",
+        "all_preds": "performance, show",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "theatre",
+        "tag_word": "parliament",
+        "src_word": "stage",
+        "alternatives": "",
+        "all_preds": "stage",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "theatre",
+        "tag_word": "press",
+        "src_word": "critic",
+        "alternatives": "playbill",
+        "all_preds": "critic, playbill",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "theatre",
+        "tag_word": "people",
+        "src_word": "audience",
+        "alternatives": "",
+        "all_preds": "audience",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "theatre",
+        "tag_word": "citizens",
+        "src_word": "audience",
+        "alternatives": "",
+        "all_preds": "audience",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "machine",
+        "tag_word": "politician",
+        "src_word": "politician",
+        "alternatives": "cog, part",
+        "all_preds": "politician, cog, part",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "machine",
+        "tag_word": "law",
+        "src_word": "algorithm",
+        "alternatives": "procedure, instruction",
+        "all_preds": "algorithm, procedure, instruction",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "machine",
+        "tag_word": "president",
+        "src_word": "operator",
+        "alternatives": "",
+        "all_preds": "operator",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "machine",
+        "tag_word": "press",
+        "src_word": "oil",
+        "alternatives": "fuel",
+        "all_preds": "oil, fuel",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "machine",
+        "tag_word": "campaign",
+        "src_word": "oil",
+        "alternatives": "fuel",
+        "all_preds": "oil, fuel",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "machine",
+        "tag_word": "money",
+        "src_word": "oil",
+        "alternatives": "fuel",
+        "all_preds": "oil, fuel",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "machine",
+        "tag_word": "crisis",
+        "src_word": "breakdown",
+        "alternatives": "",
+        "all_preds": "breakdown",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "politics",
+        "source": "machine",
+        "tag_word": "corruption",
+        "src_word": "rust",
+        "alternatives": "",
+        "all_preds": "rust",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "marriage",
+        "source": "game",
+        "tag_word": "spouse",
+        "src_word": "player",
+        "alternatives": "",
+        "all_preds": "player",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "marriage",
+        "source": "game",
+        "tag_word": "home",
+        "src_word": "playground",
+        "alternatives": "",
+        "all_preds": "playground",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "marriage",
+        "source": "game",
+        "tag_word": "argument",
+        "src_word": "match",
+        "alternatives": "",
+        "all_preds": "match",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "marriage",
+        "source": "game",
+        "tag_word": "divorce",
+        "src_word": "defeat",
+        "alternatives": "loss",
+        "all_preds": "defeat, loss",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "business",
+        "source": "war",
+        "tag_word": "competitor",
+        "src_word": "enemy",
+        "alternatives": "",
+        "all_preds": "enemy",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "business",
+        "source": "war",
+        "tag_word": "market",
+        "src_word": "battlefield",
+        "alternatives": "",
+        "all_preds": "battlefield",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "business",
+        "source": "war",
+        "tag_word": "money",
+        "src_word": "weapon",
+        "alternatives": "",
+        "all_preds": "weapon",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "business",
+        "source": "war",
+        "tag_word": "product",
+        "src_word": "weapon",
+        "alternatives": "",
+        "all_preds": "weapon",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "business",
+        "source": "war",
+        "tag_word": "lawyer",
+        "src_word": "weapon",
+        "alternatives": "soldier",
+        "all_preds": "weapon, soldier",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "business",
+        "source": "war",
+        "tag_word": "employee",
+        "src_word": "soldier",
+        "alternatives": "",
+        "all_preds": "soldier",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "business",
+        "source": "war",
+        "tag_word": "income",
+        "src_word": "trophy",
+        "alternatives": "",
+        "all_preds": "trophy",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "business",
+        "source": "war",
+        "tag_word": "profit",
+        "src_word": "trophy",
+        "alternatives": "",
+        "all_preds": "trophy",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "business",
+        "source": "war",
+        "tag_word": "client",
+        "src_word": "trophy",
+        "alternatives": "",
+        "all_preds": "trophy",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "business",
+        "source": "war",
+        "tag_word": "ceo",
+        "src_word": "general",
+        "alternatives": "",
+        "all_preds": "general",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "business",
+        "source": "war",
+        "tag_word": "company",
+        "src_word": "army",
+        "alternatives": "",
+        "all_preds": "army",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "business",
+        "source": "war",
+        "tag_word": "workers",
+        "src_word": "army",
+        "alternatives": "",
+        "all_preds": "army",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "crime",
+        "source": "disease",
+        "tag_word": "criminal",
+        "src_word": "virus",
+        "alternatives": "bacteria, parasite, sick",
+        "all_preds": "virus, bacteria, parasite, sick",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "crime",
+        "source": "disease",
+        "tag_word": "trial",
+        "src_word": "assessment",
+        "alternatives": "",
+        "all_preds": "assessment",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "crime",
+        "source": "disease",
+        "tag_word": "prison",
+        "src_word": "quarantine",
+        "alternatives": "",
+        "all_preds": "quarantine",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "crime",
+        "source": "disease",
+        "tag_word": "sentence",
+        "src_word": "diagnosis",
+        "alternatives": "",
+        "all_preds": "diagnosis",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "crime",
+        "source": "disease",
+        "tag_word": "punishment",
+        "src_word": "surgery",
+        "alternatives": "cure, remedy, medicine",
+        "all_preds": "surgery, cure, remedy, medicine",
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "crime",
+        "source": "disease",
+        "tag_word": "society",
+        "src_word": "patient",
+        "alternatives": "",
+        "all_preds": "patient",
+        "analogy_type": "metaphor"
+    }
+]

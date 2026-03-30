@@ -1,0 +1,26 @@
+[
+    {
+        "target": "hệ mặt trời",
+        "source": "nguyên tử",
+        "targ_word": "mặt trời",
+        "src_word": "hạt nhân",
+        "alternatives": "",
+        "all_preds": [
+            "mặt trời"
+        ],
+        "analogy_type": "khoa học"
+    },
+    {
+        "target": "âm thanh",
+        "source": "ánh sáng",
+        "targ_word": "im lặng",
+        "src_word": "mờ",
+        "alternatives": "yên lặng, yên tĩnh",
+        "all_preds": [
+            "im lặng",
+            "yên lặng",
+            " yên tĩnh"
+        ],
+        "analogy_type": "khoa học"
+    }
+]

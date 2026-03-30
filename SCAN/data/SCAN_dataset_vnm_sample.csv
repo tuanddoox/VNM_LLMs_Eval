@@ -1,0 +1,53 @@
+target,source,targ_word,src_word,alternatives,analogy_type
+nguyên tử,hệ mặt trời,hạt nhân,mặt trời,,khoa học
+nguyên tử,hệ mặt trời,điện tử,hành tinh,,khoa học
+nguyên tử,hệ mặt trời,điện tích,khối chất,,khoa học
+nguyên tử,hệ mặt trời,điện từ học,trọng lực,,khoa học
+truyền nhiệt,dòng nước chảy,sự truyền,sự chảy,,khoa học
+truyền nhiệt,dòng nước chảy,nhiệt độ,áp lực,,khoa học
+truyền nhiệt,dòng nước chảy,lò đốt,tháp nước,,khoa học
+truyền nhiệt,dòng nước chảy,ấm đun nước,xô,,khoa học
+truyền nhiệt,dòng nước chảy,làm nóng,làm đầy,,khoa học
+truyền nhiệt,dòng nước chảy,làm mát,làm rỗng,,khoa học
+truyền nhiệt,dòng nước chảy,nhiệt động lực học,thủy động lực học,,khoa học
+âm thanh,sóng,bức tường,bờ biển,,khoa học
+âm thanh,sóng,sự vang,sự phản xạ,,khoa học
+âm thanh,sóng,không khí,Nước,,khoa học
+âm thanh,sóng,sự cách nhiệt,sự chắn sóng,,khoa học
+âm thanh,sóng,yên tĩnh,bình tĩnh,,khoa học
+âm thanh,sóng,im lặng,điềm tĩnh,,khoa học
+âm thanh,sóng,sự rung động,sự va chạm,,khoa học
+sự hô hấp,sự đốt cháy,động vật,ngọn lửa,,khoa học
+sự hô hấp,sự đốt cháy,đồ ăn,nhiên liệu,,khoa học
+sự hô hấp,sự đốt cháy,sự thở,sự đốt,"đốt cháy, sự đốt cháy",khoa học
+sự hô hấp,sự đốt cháy,cuộc sống,nóng,,khoa học
+sự hô hấp,sự đốt cháy,mạnh mẽ,mãnh liệt,,khoa học
+sự hô hấp,sự đốt cháy,ôxy,ôxy,,khoa học
+sự hô hấp,sự đốt cháy,khí cacbonic,khí cacbonic,,khoa học
+ánh sáng,âm thanh,màu đỏ,thấp,,khoa học
+ánh sáng,âm thanh,màu tím,cao,,khoa học
+ánh sáng,âm thanh,sự phản xạ,sự vang,"tiếng vang",khoa học
+ánh sáng,âm thanh,sáng,ồn ào,,khoa học
+ánh sáng,âm thanh,mờ,im lặng,"yên lặng, yên tĩnh",khoa học
+ánh sáng,âm thanh,ống kính,còi,"cái còi",khoa học
+hành tinh,vật phóng đi,quỹ đạo,quỹ đạo,"đường đi",khoa học
+hành tinh,vật phóng đi,mặt trời,trái đất,,khoa học
+hành tinh,vật phóng đi,hình elip,hình parabol,,khoa học
+hành tinh,vật phóng đi,không gian,không khí,,khoa học
+hành tinh,vật phóng đi,trọng lực,trọng lực,,khoa học
+hành tinh,vật phóng đi,sự hút,sự hút,"hút",khoa học
+sự chọn lọc tự nhiên,sự chọn lọc nhân tạo,giống loài,giống loài,"giống",khoa học
+sự chọn lọc tự nhiên,sự chọn lọc nhân tạo,cạnh tranh trong tự nhiên,lựa chọn,"lựa chọn nhân tạo, chọn lựa, sự chọn lựa",khoa học
+sự chọn lọc tự nhiên,sự chọn lọc nhân tạo,sự thích nghi,sự phù hợp,,khoa học
+sự chọn lọc tự nhiên,sự chọn lọc nhân tạo,tự nhiên,nhân tạo,,khoa học
+sự chọn lọc tự nhiên,sự chọn lọc nhân tạo,sự thích hợp,sự phổ biến,,khoa học
+sự chọn lọc tự nhiên,sự chọn lọc nhân tạo,giao phối,gây giống,"sự gây giống",khoa học
+sự chọn lọc tự nhiên,sự chọn lọc nhân tạo,hoang dã,đã thuần hóa,"thuần hoá",khoa học
+phân tử khí,quả bóng bi-a,phân tử,quả bóng,,khoa học
+phân tử khí,quả bóng bi-a,khí,bi-a,,khoa học
+phân tử khí,quả bóng bi-a,nhiệt độ,tốc độ,,khoa học
+phân tử khí,quả bóng bi-a,bình chứa,bàn,"cái bàn",khoa học
+phân tử khí,quả bóng bi-a,ép,nảy lên,"nảy, sự nảy",khoa học
+phân tử khí,quả bóng bi-a,di chuyển,di chuyển,,khoa học
+phân tử khí,quả bóng bi-a,lạnh,chậm,,khoa học
+phân tử khí,quả bóng bi-a,nóng,nhanh,,khoa học

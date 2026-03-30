@@ -1,0 +1,4943 @@
+[
+    {
+        "target": "hệ mặt trời",
+        "source": "nguyên tử",
+        "targ_word": "mặt trời",
+        "src_word": "hạt nhân",
+        "alternatives": "",
+        "all_preds": [
+            "mặt trời"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "hệ mặt trời",
+        "source": "nguyên tử",
+        "targ_word": "hành tinh",
+        "src_word": "hạt electron",
+        "alternatives": "",
+        "all_preds": [
+            "hành tinh"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "hệ mặt trời",
+        "source": "nguyên tử",
+        "targ_word": "khối lượng",
+        "src_word": "điện tích",
+        "alternatives": "",
+        "all_preds": [
+            "khối lượng"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "hệ mặt trời",
+        "source": "nguyên tử",
+        "targ_word": "trọng lực",
+        "src_word": "điện từ học",
+        "alternatives": "",
+        "all_preds": [
+            "trọng lực"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "dòng nước chảy",
+        "source": "truyền nhiệt",
+        "targ_word": "sự chảy",
+        "src_word": "sự truyền",
+        "alternatives": "",
+        "all_preds": [
+            "sự chảy"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "dòng nước chảy",
+        "source": "truyền nhiệt",
+        "targ_word": "áp lực",
+        "src_word": "nhiệt độ",
+        "alternatives": "áp suất",
+        "all_preds": [
+            "áp lực",
+            "áp suất"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "dòng nước chảy",
+        "source": "truyền nhiệt",
+        "targ_word": "tháp nước",
+        "src_word": "lò đốt",
+        "alternatives": "",
+        "all_preds": [
+            "tháp nước"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "dòng nước chảy",
+        "source": "truyền nhiệt",
+        "targ_word": "cái xô",
+        "src_word": "ấm đun nước",
+        "alternatives": "",
+        "all_preds": [
+            "cái xô"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "dòng nước chảy",
+        "source": "truyền nhiệt",
+        "targ_word": "làm đầy",
+        "src_word": "làm nóng",
+        "alternatives": "",
+        "all_preds": [
+            "làm đầy"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "dòng nước chảy",
+        "source": "truyền nhiệt",
+        "targ_word": "làm rỗng",
+        "src_word": "làm mát",
+        "alternatives": "",
+        "all_preds": [
+            "làm rỗng"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "dòng nước chảy",
+        "source": "truyền nhiệt",
+        "targ_word": "thủy động lực học",
+        "src_word": "nhiệt động lực học",
+        "alternatives": "",
+        "all_preds": [
+            "thủy động lực học"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sóng",
+        "source": "âm thanh",
+        "targ_word": "bờ biển",
+        "src_word": "bức tường",
+        "alternatives": "",
+        "all_preds": [
+            "bờ biển"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sóng",
+        "source": "âm thanh",
+        "targ_word": "sự phản xạ",
+        "src_word": "sự vang",
+        "alternatives": "",
+        "all_preds": [
+            "sự phản xạ"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sóng",
+        "source": "âm thanh",
+        "targ_word": "nước",
+        "src_word": "không khí",
+        "alternatives": "",
+        "all_preds": [
+            "nước"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sóng",
+        "source": "âm thanh",
+        "targ_word": "đê chắn sóng",
+        "src_word": "sự cách âm",
+        "alternatives": "sự chắn sóng",
+        "all_preds": [
+            "đê chắn sóng",
+            "sự chắn sóng"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sóng",
+        "source": "âm thanh",
+        "targ_word": "mạnh",
+        "src_word": "to",
+        "alternatives": "dữ dội",
+        "all_preds": [
+            "mạnh",
+            "dữ dội"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sóng",
+        "source": "âm thanh",
+        "targ_word": "điềm tĩnh",
+        "src_word": "im lặng",
+        "alternatives": "",
+        "all_preds": [
+            "điềm tĩnh"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sóng",
+        "source": "âm thanh",
+        "targ_word": "sự vỗ",
+        "src_word": "sự dao động",
+        "alternatives": "sự đập",
+        "all_preds": [
+            "sự vỗ",
+            "sự đập"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sự đốt cháy",
+        "source": "sự hô hấp",
+        "targ_word": "ngọn lửa",
+        "src_word": "động vật",
+        "alternatives": "lửa",
+        "all_preds": [
+            "ngọn lửa",
+            "lửa"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sự đốt cháy",
+        "source": "sự hô hấp",
+        "targ_word": "nhiên liệu",
+        "src_word": "đồ ăn",
+        "alternatives": "",
+        "all_preds": [
+            "nhiên liệu"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sự đốt cháy",
+        "source": "sự hô hấp",
+        "targ_word": "sự đốt",
+        "src_word": "sự thở",
+        "alternatives": "đốt cháy,sự đốt cháy",
+        "all_preds": [
+            "sự đốt",
+            "đốt cháy",
+            "sự đốt cháy"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sự đốt cháy",
+        "source": "sự hô hấp",
+        "targ_word": "nóng",
+        "src_word": "đang sống",
+        "alternatives": "hừng hực",
+        "all_preds": [
+            "nóng",
+            "hừng hực"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sự đốt cháy",
+        "source": "sự hô hấp",
+        "targ_word": "mãnh liệt",
+        "src_word": "mạnh mẽ",
+        "alternatives": "",
+        "all_preds": [
+            "mãnh liệt"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "âm thanh",
+        "source": "ánh sáng",
+        "targ_word": "thấp",
+        "src_word": "màu đỏ",
+        "alternatives": "",
+        "all_preds": [
+            "thấp"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "âm thanh",
+        "source": "ánh sáng",
+        "targ_word": "cao",
+        "src_word": "màu tím",
+        "alternatives": "",
+        "all_preds": [
+            "cao"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "âm thanh",
+        "source": "ánh sáng",
+        "targ_word": "sự vang",
+        "src_word": "sự phản xạ",
+        "alternatives": "tiếng vang",
+        "all_preds": [
+            "sự vang",
+            "tiếng vang"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "âm thanh",
+        "source": "ánh sáng",
+        "targ_word": "ồn ào",
+        "src_word": "sáng",
+        "alternatives": "",
+        "all_preds": [
+            "ồn ào"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "âm thanh",
+        "source": "ánh sáng",
+        "targ_word": "im lặng",
+        "src_word": "mờ",
+        "alternatives": "yên lặng,yên tĩnh",
+        "all_preds": [
+            "im lặng",
+            "yên lặng",
+            "yên tĩnh"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "âm thanh",
+        "source": "ánh sáng",
+        "targ_word": "còi",
+        "src_word": "ống kính",
+        "alternatives": "cái còi",
+        "all_preds": [
+            "còi",
+            "cái còi"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "vật phóng đi",
+        "source": "hành tinh",
+        "targ_word": "đường đi",
+        "src_word": "quỹ đạo",
+        "alternatives": "quỹ đạo",
+        "all_preds": [
+            "đường đi",
+            "quỹ đạo"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "vật phóng đi",
+        "source": "hành tinh",
+        "targ_word": "trái đất",
+        "src_word": "mặt trời",
+        "alternatives": "",
+        "all_preds": [
+            "trái đất"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "vật phóng đi",
+        "source": "hành tinh",
+        "targ_word": "hình parabol",
+        "src_word": "hình elip",
+        "alternatives": "",
+        "all_preds": [
+            "hình parabol"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "vật phóng đi",
+        "source": "hành tinh",
+        "targ_word": "không trung",
+        "src_word": "không gian",
+        "alternatives": "",
+        "all_preds": [
+            "không trung"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sự chọn lọc nhân tạo",
+        "source": "sự chọn lọc tự nhiên",
+        "targ_word": "giống loài",
+        "src_word": "giống loài",
+        "alternatives": "giống",
+        "all_preds": [
+            "giống loài",
+            "giống"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sự chọn lọc nhân tạo",
+        "source": "sự chọn lọc tự nhiên",
+        "targ_word": "lựa chọn",
+        "src_word": "cạnh tranh trong tự nhiên",
+        "alternatives": "lựa chọn nhân tạo,chọn lựa,sự chọn lựa",
+        "all_preds": [
+            "lựa chọn",
+            "lựa chọn nhân tạo",
+            "chọn lựa",
+            "sự chọn lựa"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sự chọn lọc nhân tạo",
+        "source": "sự chọn lọc tự nhiên",
+        "targ_word": "sự phù hợp",
+        "src_word": "sự thích nghi",
+        "alternatives": "",
+        "all_preds": [
+            "sự phù hợp"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sự chọn lọc nhân tạo",
+        "source": "sự chọn lọc tự nhiên",
+        "targ_word": "nhân tạo",
+        "src_word": "tự nhiên",
+        "alternatives": "",
+        "all_preds": [
+            "nhân tạo"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sự chọn lọc nhân tạo",
+        "source": "sự chọn lọc tự nhiên",
+        "targ_word": "sự phổ biến",
+        "src_word": "sự thích hợp",
+        "alternatives": "",
+        "all_preds": [
+            "sự phổ biến"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sự chọn lọc nhân tạo",
+        "source": "sự chọn lọc tự nhiên",
+        "targ_word": "gây giống",
+        "src_word": "giao phối",
+        "alternatives": "sự gây giống",
+        "all_preds": [
+            "gây giống",
+            "sự gây giống"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sự chọn lọc nhân tạo",
+        "source": "sự chọn lọc tự nhiên",
+        "targ_word": "đã thuần hóa",
+        "src_word": "hoang dã",
+        "alternatives": "thuần hoá",
+        "all_preds": [
+            "đã thuần hóa",
+            "thuần hoá"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "quả bóng bi-a",
+        "source": "phân tử khí",
+        "targ_word": "quả bóng",
+        "src_word": "phân tử",
+        "alternatives": "",
+        "all_preds": [
+            "quả bóng"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "quả bóng bi-a",
+        "source": "phân tử khí",
+        "targ_word": "bi-a",
+        "src_word": "khí",
+        "alternatives": "",
+        "all_preds": [
+            "bi-a"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "quả bóng bi-a",
+        "source": "phân tử khí",
+        "targ_word": "tốc độ",
+        "src_word": "nhiệt độ",
+        "alternatives": "",
+        "all_preds": [
+            "tốc độ"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "quả bóng bi-a",
+        "source": "phân tử khí",
+        "targ_word": "bàn",
+        "src_word": "bình chứa",
+        "alternatives": "cái bàn",
+        "all_preds": [
+            "bàn",
+            "cái bàn"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "quả bóng bi-a",
+        "source": "phân tử khí",
+        "targ_word": "sự nảy",
+        "src_word": "sự ép",
+        "alternatives": "nảy,sự nảy lên",
+        "all_preds": [
+            "sự nảy",
+            "nảy",
+            "sự nảy lên"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "quả bóng bi-a",
+        "source": "phân tử khí",
+        "targ_word": "chậm",
+        "src_word": "lạnh",
+        "alternatives": "",
+        "all_preds": [
+            "chậm"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "quả bóng bi-a",
+        "source": "phân tử khí",
+        "targ_word": "nhanh",
+        "src_word": "nóng",
+        "alternatives": "",
+        "all_preds": [
+            "nhanh"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "máy tính",
+        "source": "tâm trí",
+        "targ_word": "xử lý",
+        "src_word": "suy nghĩ",
+        "alternatives": "",
+        "all_preds": [
+            "xử lý"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "máy tính",
+        "source": "tâm trí",
+        "targ_word": "sự xoá",
+        "src_word": "sự quên",
+        "alternatives": "",
+        "all_preds": [
+            "sự xoá"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "máy tính",
+        "source": "tâm trí",
+        "targ_word": "viết",
+        "src_word": "ghi nhớ",
+        "alternatives": "",
+        "all_preds": [
+            "viết"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "máy tính",
+        "source": "tâm trí",
+        "targ_word": "đọc",
+        "src_word": "nhớ",
+        "alternatives": "",
+        "all_preds": [
+            "đọc"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "máy tính",
+        "source": "tâm trí",
+        "targ_word": "bộ nhớ",
+        "src_word": "ký ức",
+        "alternatives": "dữ liệu",
+        "all_preds": [
+            "bộ nhớ",
+            "dữ liệu"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "máy tính",
+        "source": "tâm trí",
+        "targ_word": "đầu ra",
+        "src_word": "cơ bắp",
+        "alternatives": "",
+        "all_preds": [
+            "đầu ra"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "máy tính",
+        "source": "tâm trí",
+        "targ_word": "đầu vào",
+        "src_word": "giác quan",
+        "alternatives": "",
+        "all_preds": [
+            "đầu vào"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "máy tính",
+        "source": "tâm trí",
+        "targ_word": "lỗi",
+        "src_word": "sai lầm",
+        "alternatives": "",
+        "all_preds": [
+            "lỗi"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "máy đánh bạc",
+        "source": "sự đột biến vi khuẩn",
+        "targ_word": "máy đánh bạc",
+        "src_word": "vi khuẩn",
+        "alternatives": "",
+        "all_preds": [
+            "máy đánh bạc"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "máy đánh bạc",
+        "source": "sự đột biến vi khuẩn",
+        "targ_word": "cuộn",
+        "src_word": "gen",
+        "alternatives": "guồng,ống",
+        "all_preds": [
+            "cuộn",
+            "guồng",
+            "ống"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "máy đánh bạc",
+        "source": "sự đột biến vi khuẩn",
+        "targ_word": "sự quay",
+        "src_word": "sự đột biến",
+        "alternatives": "",
+        "all_preds": [
+            "sự quay"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "máy đánh bạc",
+        "source": "sự đột biến vi khuẩn",
+        "targ_word": "chiến thắng",
+        "src_word": "sinh sản",
+        "alternatives": "",
+        "all_preds": [
+            "chiến thắng"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "máy đánh bạc",
+        "source": "sự đột biến vi khuẩn",
+        "targ_word": "thua",
+        "src_word": "chết",
+        "alternatives": "sự thua,thua cuộc,sự thua cuộc",
+        "all_preds": [
+            "thua",
+            "sự thua",
+            "thua cuộc",
+            "sự thua cuộc"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "lý lẽ",
+        "targ_word": "lính",
+        "src_word": "người tranh luận",
+        "alternatives": "",
+        "all_preds": [
+            "lính"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "lý lẽ",
+        "targ_word": "sự hủy hoại",
+        "src_word": "sự bác bỏ",
+        "alternatives": "sự phá huỷ",
+        "all_preds": [
+            "sự hủy hoại",
+            "sự phá huỷ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "lý lẽ",
+        "targ_word": "sự chiến đấu",
+        "src_word": "sự lập luận",
+        "alternatives": "sự đấu tranh",
+        "all_preds": [
+            "sự chiến đấu",
+            "sự đấu tranh"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "lý lẽ",
+        "targ_word": "thất bại",
+        "src_word": "sự chấp nhận",
+        "alternatives": "sự thất bại",
+        "all_preds": [
+            "thất bại",
+            "sự thất bại"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "lý lẽ",
+        "targ_word": "tấn công",
+        "src_word": "sự chỉ trích",
+        "alternatives": "sự tấn công",
+        "all_preds": [
+            "tấn công",
+            "sự tấn công"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "lý lẽ",
+        "targ_word": "vũ khí",
+        "src_word": "lý luận",
+        "alternatives": "",
+        "all_preds": [
+            "vũ khí"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "việc mua một mặt hàng",
+        "source": "việc chấp nhận một niềm tin",
+        "targ_word": "người mua",
+        "src_word": "người tin tưởng",
+        "alternatives": "",
+        "all_preds": [
+            "người mua"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "việc mua một mặt hàng",
+        "source": "việc chấp nhận một niềm tin",
+        "targ_word": "hàng hóa",
+        "src_word": "niềm tin",
+        "alternatives": "",
+        "all_preds": [
+            "hàng hóa"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "việc mua một mặt hàng",
+        "source": "việc chấp nhận một niềm tin",
+        "targ_word": "mua",
+        "src_word": "chấp nhận",
+        "alternatives": "",
+        "all_preds": [
+            "mua"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "việc mua một mặt hàng",
+        "source": "việc chấp nhận một niềm tin",
+        "targ_word": "sự bán",
+        "src_word": "sự tán thành",
+        "alternatives": "",
+        "all_preds": [
+            "sự bán"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "việc mua một mặt hàng",
+        "source": "việc chấp nhận một niềm tin",
+        "targ_word": "sự trả",
+        "src_word": "sự từ chối",
+        "alternatives": "sự trả lại",
+        "all_preds": [
+            "sự trả",
+            "sự trả lại"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "việc mua một mặt hàng",
+        "source": "việc chấp nhận một niềm tin",
+        "targ_word": "có giá",
+        "src_word": "đúng đắn",
+        "alternatives": "đáng giá,có giá trị",
+        "all_preds": [
+            "có giá",
+            "đáng giá",
+            "có giá trị"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "việc mua một mặt hàng",
+        "source": "việc chấp nhận một niềm tin",
+        "targ_word": "vô giá trị",
+        "src_word": "sai",
+        "alternatives": "không có giá trị",
+        "all_preds": [
+            "vô giá trị",
+            "không có giá trị"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nền móng cho một tòa nhà",
+        "source": "lý do cho một lý thuyết",
+        "targ_word": "nền móng",
+        "src_word": "lý do",
+        "alternatives": "nền tảng,bệ đỡ,móng",
+        "all_preds": [
+            "nền móng",
+            "nền tảng",
+            "bệ đỡ",
+            "móng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nền móng cho một tòa nhà",
+        "source": "lý do cho một lý thuyết",
+        "targ_word": "các tòa nhà",
+        "src_word": "các lý thuyết",
+        "alternatives": "",
+        "all_preds": [
+            "các tòa nhà"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nền móng cho một tòa nhà",
+        "source": "lý do cho một lý thuyết",
+        "targ_word": "hỗ trợ",
+        "src_word": "xác nhận",
+        "alternatives": "",
+        "all_preds": [
+            "hỗ trợ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nền móng cho một tòa nhà",
+        "source": "lý do cho một lý thuyết",
+        "targ_word": "vững chắc",
+        "src_word": "hợp lý",
+        "alternatives": "vững chãi",
+        "all_preds": [
+            "vững chắc",
+            "vững chãi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nền móng cho một tòa nhà",
+        "source": "lý do cho một lý thuyết",
+        "targ_word": "yếu",
+        "src_word": "không đáng tin",
+        "alternatives": "",
+        "all_preds": [
+            "yếu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nền móng cho một tòa nhà",
+        "source": "lý do cho một lý thuyết",
+        "targ_word": "nứt",
+        "src_word": "khuyết điểm",
+        "alternatives": "vết nứt",
+        "all_preds": [
+            "nứt",
+            "vết nứt"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "những trở ngại trong việc đi lại",
+        "source": "những khó khăn",
+        "targ_word": "những cản trở",
+        "src_word": "những khó khăn",
+        "alternatives": "cản trở",
+        "all_preds": [
+            "những cản trở",
+            "cản trở"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "những trở ngại trong việc đi lại",
+        "source": "những khó khăn",
+        "targ_word": "điểm đến",
+        "src_word": "mục tiêu",
+        "alternatives": "",
+        "all_preds": [
+            "điểm đến"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "những trở ngại trong việc đi lại",
+        "source": "những khó khăn",
+        "targ_word": "tuyến đường",
+        "src_word": "kế hoạch",
+        "alternatives": "lối,lối đi",
+        "all_preds": [
+            "tuyến đường",
+            "lối",
+            "lối đi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "những trở ngại trong việc đi lại",
+        "source": "những khó khăn",
+        "targ_word": "người du lịch",
+        "src_word": "con người",
+        "alternatives": "",
+        "all_preds": [
+            "người du lịch"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "những trở ngại trong việc đi lại",
+        "source": "những khó khăn",
+        "targ_word": "du lịch",
+        "src_word": "giải quyết vấn đề",
+        "alternatives": "",
+        "all_preds": [
+            "du lịch"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "những trở ngại trong việc đi lại",
+        "source": "những khó khăn",
+        "targ_word": "bạn đồng hành",
+        "src_word": "cộng sự",
+        "alternatives": "người đồng hành",
+        "all_preds": [
+            "bạn đồng hành",
+            "người đồng hành"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "những trở ngại trong việc đi lại",
+        "source": "những khó khăn",
+        "targ_word": "việc đến đích",
+        "src_word": "việc vượt qua khó khăn",
+        "alternatives": "việc tới đích,việc về đích,việc tới nơi",
+        "all_preds": [
+            "việc đến đích",
+            "việc tới đích",
+            "việc về đích",
+            "việc tới nơi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "tiền bạc",
+        "source": "thời gian",
+        "targ_word": "phân bổ",
+        "src_word": "đầu tư",
+        "alternatives": "",
+        "all_preds": [
+            "phân bổ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "tiền bạc",
+        "source": "thời gian",
+        "targ_word": "ngân sách",
+        "src_word": "kế hoạch",
+        "alternatives": "",
+        "all_preds": [
+            "ngân sách"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "tiền bạc",
+        "source": "thời gian",
+        "targ_word": "hiệu quả",
+        "src_word": "có hiệu quả",
+        "alternatives": "",
+        "all_preds": [
+            "hiệu quả"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "tiền bạc",
+        "source": "thời gian",
+        "targ_word": "rẻ",
+        "src_word": "nhanh",
+        "alternatives": "",
+        "all_preds": [
+            "rẻ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "tiền bạc",
+        "source": "thời gian",
+        "targ_word": "đắt",
+        "src_word": "chậm",
+        "alternatives": "",
+        "all_preds": [
+            "đắt"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hạt giống",
+        "source": "ý tưởng",
+        "targ_word": "sự trồng",
+        "src_word": "sự khơi gợi cảm hứng",
+        "alternatives": "sự gieo trồng,sự gieo hạt",
+        "all_preds": [
+            "sự trồng",
+            "sự gieo trồng",
+            "sự gieo hạt"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hạt giống",
+        "source": "ý tưởng",
+        "targ_word": "có kết quả",
+        "src_word": "có năng suất",
+        "alternatives": "",
+        "all_preds": [
+            "có kết quả"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hạt giống",
+        "source": "ý tưởng",
+        "targ_word": "hoa quả",
+        "src_word": "sản phẩm",
+        "alternatives": "quả",
+        "all_preds": [
+            "hoa quả",
+            "quả"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hạt giống",
+        "source": "ý tưởng",
+        "targ_word": "phát triển",
+        "src_word": "phát triển",
+        "alternatives": "lớn lên,trồng",
+        "all_preds": [
+            "phát triển",
+            "lớn lên",
+            "trồng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hạt giống",
+        "source": "ý tưởng",
+        "targ_word": "héo úa",
+        "src_word": "thất bại",
+        "alternatives": "",
+        "all_preds": [
+            "héo úa"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hạt giống",
+        "source": "ý tưởng",
+        "targ_word": "nở hoa",
+        "src_word": "thành công",
+        "alternatives": "nở",
+        "all_preds": [
+            "nở hoa",
+            "nở"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "máy móc",
+        "source": "tâm trí",
+        "targ_word": "đang làm việc",
+        "src_word": "suy nghĩ",
+        "alternatives": "",
+        "all_preds": [
+            "đang làm việc"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "máy móc",
+        "source": "tâm trí",
+        "targ_word": "đã bật",
+        "src_word": "tỉnh táo",
+        "alternatives": "bật,đang chaỵ",
+        "all_preds": [
+            "đã bật",
+            "bật",
+            "đang chaỵ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "máy móc",
+        "source": "tâm trí",
+        "targ_word": "đã tắt",
+        "src_word": "buồn ngủ",
+        "alternatives": "tắt",
+        "all_preds": [
+            "đã tắt",
+            "tắt"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "máy móc",
+        "source": "tâm trí",
+        "targ_word": "hỏng",
+        "src_word": "bối rối",
+        "alternatives": "hỏng hóc",
+        "all_preds": [
+            "hỏng",
+            "hỏng hóc"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "máy móc",
+        "source": "tâm trí",
+        "targ_word": "năng lượng",
+        "src_word": "trí thông minh",
+        "alternatives": "",
+        "all_preds": [
+            "năng lượng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "máy móc",
+        "source": "tâm trí",
+        "targ_word": "sửa chữa",
+        "src_word": "tâm lý trị liệu",
+        "alternatives": "sửa",
+        "all_preds": [
+            "sửa chữa",
+            "sửa"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "một vật",
+        "source": "ý tưởng",
+        "targ_word": "cầm",
+        "src_word": "hiểu",
+        "alternatives": "cầm nắm,nắm",
+        "all_preds": [
+            "cầm",
+            "cầm nắm",
+            "nắm"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "một vật",
+        "source": "ý tưởng",
+        "targ_word": "cân",
+        "src_word": "cân nhắc",
+        "alternatives": "",
+        "all_preds": [
+            "cân"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "một vật",
+        "source": "ý tưởng",
+        "targ_word": "nặng",
+        "src_word": "quan trọng",
+        "alternatives": "",
+        "all_preds": [
+            "nặng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "một vật",
+        "source": "ý tưởng",
+        "targ_word": "nhẹ",
+        "src_word": "tầm thường",
+        "alternatives": "",
+        "all_preds": [
+            "nhẹ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự dõi theo",
+        "source": "sự hiểu biết",
+        "targ_word": "theo",
+        "src_word": "hiểu",
+        "alternatives": "",
+        "all_preds": [
+            "theo"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự dõi theo",
+        "source": "sự hiểu biết",
+        "targ_word": "người lãnh đạo",
+        "src_word": "người nói",
+        "alternatives": "",
+        "all_preds": [
+            "người lãnh đạo"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự dõi theo",
+        "source": "sự hiểu biết",
+        "targ_word": "con đường",
+        "src_word": "lập luận",
+        "alternatives": "",
+        "all_preds": [
+            "con đường"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự dõi theo",
+        "source": "sự hiểu biết",
+        "targ_word": "người theo dõi",
+        "src_word": "người nghe",
+        "alternatives": "",
+        "all_preds": [
+            "người theo dõi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự dõi theo",
+        "source": "sự hiểu biết",
+        "targ_word": "mất",
+        "src_word": "bị hiểu lầm",
+        "alternatives": "lạc",
+        "all_preds": [
+            "mất",
+            "lạc"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự dõi theo",
+        "source": "sự hiểu biết",
+        "targ_word": "lang thang",
+        "src_word": "lạc đề",
+        "alternatives": "",
+        "all_preds": [
+            "lang thang"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự dõi theo",
+        "source": "sự hiểu biết",
+        "targ_word": "xoắn",
+        "src_word": "phức tap",
+        "alternatives": "",
+        "all_preds": [
+            "xoắn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự dõi theo",
+        "source": "sự hiểu biết",
+        "targ_word": "thẳng",
+        "src_word": "đơn giản",
+        "alternatives": "",
+        "all_preds": [
+            "thẳng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự nhìn thấy",
+        "source": "sự hiểu biết",
+        "targ_word": "ánh sáng",
+        "src_word": "kiến thức",
+        "alternatives": "",
+        "all_preds": [
+            "ánh sáng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự nhìn thấy",
+        "source": "sự hiểu biết",
+        "targ_word": "chiếu sáng",
+        "src_word": "giải thích",
+        "alternatives": "",
+        "all_preds": [
+            "chiếu sáng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự nhìn thấy",
+        "source": "sự hiểu biết",
+        "targ_word": "bóng tối",
+        "src_word": "lú lẫn",
+        "alternatives": "",
+        "all_preds": [
+            "bóng tối"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự nhìn thấy",
+        "source": "sự hiểu biết",
+        "targ_word": "sự nhìn",
+        "src_word": "sự diễn giải",
+        "alternatives": "sự ngắm,sự ngắm nhìn,sự nhìn ngắm,sự xem",
+        "all_preds": [
+            "sự nhìn",
+            "sự ngắm",
+            "sự ngắm nhìn",
+            "sự nhìn ngắm",
+            "sự xem"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự nhìn thấy",
+        "source": "sự hiểu biết",
+        "targ_word": "ẩn giấu",
+        "src_word": "bí mật",
+        "alternatives": "",
+        "all_preds": [
+            "ẩn giấu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nhà hát",
+        "source": "cuộc sống",
+        "targ_word": "sân khấu",
+        "src_word": "thế giới",
+        "alternatives": "",
+        "all_preds": [
+            "sân khấu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nhà hát",
+        "source": "cuộc sống",
+        "targ_word": "diễn viên",
+        "src_word": "con người",
+        "alternatives": "",
+        "all_preds": [
+            "diễn viên"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nhà hát",
+        "source": "cuộc sống",
+        "targ_word": "diễn viên",
+        "src_word": "một người",
+        "alternatives": "",
+        "all_preds": [
+            "diễn viên"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nhà hát",
+        "source": "cuộc sống",
+        "targ_word": "kịch bản",
+        "src_word": "lịch sử",
+        "alternatives": "",
+        "all_preds": [
+            "kịch bản"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nhà hát",
+        "source": "cuộc sống",
+        "targ_word": "hành động",
+        "src_word": "sự kiện",
+        "alternatives": "",
+        "all_preds": [
+            "hành động"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nhà hát",
+        "source": "cuộc sống",
+        "targ_word": "hành động",
+        "src_word": "tuổi",
+        "alternatives": "",
+        "all_preds": [
+            "hành động"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nhà hát",
+        "source": "cuộc sống",
+        "targ_word": "vai trò",
+        "src_word": "số mệnh",
+        "alternatives": "kịch bản,vai diễn",
+        "all_preds": [
+            "vai trò",
+            "kịch bản",
+            "vai diễn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nhà hát",
+        "source": "cuộc sống",
+        "targ_word": "trang trí",
+        "src_word": "môi trường xung quanh",
+        "alternatives": "vật trang trí",
+        "all_preds": [
+            "trang trí",
+            "vật trang trí"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nhà hát",
+        "source": "cuộc sống",
+        "targ_word": "sân khấu",
+        "src_word": "xã hội",
+        "alternatives": "",
+        "all_preds": [
+            "sân khấu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hoa",
+        "source": "sự đổi mới",
+        "targ_word": "nước",
+        "src_word": "tài trợ",
+        "alternatives": "phân bón",
+        "all_preds": [
+            "nước",
+            "phân bón"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hoa",
+        "source": "sự đổi mới",
+        "targ_word": "thân cây",
+        "src_word": "nghiên cứu",
+        "alternatives": "",
+        "all_preds": [
+            "thân cây"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hoa",
+        "source": "sự đổi mới",
+        "targ_word": "đất",
+        "src_word": "phòng thí nghiệm",
+        "alternatives": "",
+        "all_preds": [
+            "đất"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hoa",
+        "source": "sự đổi mới",
+        "targ_word": "trồng trọt",
+        "src_word": "cuộc thí nghiệm",
+        "alternatives": "trồng,nuôi trồng",
+        "all_preds": [
+            "trồng trọt",
+            "trồng",
+            "nuôi trồng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hoa",
+        "source": "sự đổi mới",
+        "targ_word": "nở hoa",
+        "src_word": "ý tưởng",
+        "alternatives": "hoa,bông hoa",
+        "all_preds": [
+            "nở hoa",
+            "hoa",
+            "bông hoa"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hoa",
+        "source": "sự đổi mới",
+        "targ_word": "nhà kính",
+        "src_word": "hội nghị",
+        "alternatives": "",
+        "all_preds": [
+            "nhà kính"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hoa",
+        "source": "sự đổi mới",
+        "targ_word": "sự cộng sinh",
+        "src_word": "sự hợp tác",
+        "alternatives": "",
+        "all_preds": [
+            "sự cộng sinh"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ngọn núi",
+        "source": "sự nghiệp",
+        "targ_word": "sự leo",
+        "src_word": "thành công",
+        "alternatives": "sự đi lên,sự leo lên",
+        "all_preds": [
+            "sự leo",
+            "sự đi lên",
+            "sự leo lên"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ngọn núi",
+        "source": "sự nghiệp",
+        "targ_word": "sự đi xuống",
+        "src_word": "sự thất bại",
+        "alternatives": "ngã,vực thẳm",
+        "all_preds": [
+            "sự đi xuống",
+            "ngã",
+            "vực thẳm"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ngọn núi",
+        "source": "sự nghiệp",
+        "targ_word": "leo",
+        "src_word": "công việc",
+        "alternatives": "",
+        "all_preds": [
+            "leo"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ngọn núi",
+        "source": "sự nghiệp",
+        "targ_word": "lên xuống",
+        "src_word": "công việc",
+        "alternatives": "lên,leo",
+        "all_preds": [
+            "lên xuống",
+            "lên",
+            "leo"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ngọn núi",
+        "source": "sự nghiệp",
+        "targ_word": "hướng dẫn",
+        "src_word": "ông chủ",
+        "alternatives": "người hướng dẫn",
+        "all_preds": [
+            "hướng dẫn",
+            "người hướng dẫn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ngọn núi",
+        "source": "sự nghiệp",
+        "targ_word": "người leo núi",
+        "src_word": "người lao động",
+        "alternatives": "",
+        "all_preds": [
+            "người leo núi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ngọn đồi",
+        "source": "sự nghiệp",
+        "targ_word": "sự leo",
+        "src_word": "thành công",
+        "alternatives": "sự đi lên,sự leo lên",
+        "all_preds": [
+            "sự leo",
+            "sự đi lên",
+            "sự leo lên"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ngọn đồi",
+        "source": "sự nghiệp",
+        "targ_word": "sự đi xuống",
+        "src_word": "sự thất bại",
+        "alternatives": "ngã,vực thẳm",
+        "all_preds": [
+            "sự đi xuống",
+            "ngã",
+            "vực thẳm"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ngọn đồi",
+        "source": "sự nghiệp",
+        "targ_word": "leo",
+        "src_word": "công việc",
+        "alternatives": "",
+        "all_preds": [
+            "leo"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ngọn đồi",
+        "source": "sự nghiệp",
+        "targ_word": "lên xuống",
+        "src_word": "công việc",
+        "alternatives": "lên,leo",
+        "all_preds": [
+            "lên xuống",
+            "lên",
+            "leo"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ngọn đồi",
+        "source": "sự nghiệp",
+        "targ_word": "hướng dẫn",
+        "src_word": "ông chủ",
+        "alternatives": "người hướng dẫn",
+        "all_preds": [
+            "hướng dẫn",
+            "người hướng dẫn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "ngọn đồi",
+        "source": "sự nghiệp",
+        "targ_word": "người leo núi",
+        "src_word": "người lao động",
+        "alternatives": "",
+        "all_preds": [
+            "người leo núi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "con dốc",
+        "source": "sự nghiệp",
+        "targ_word": "sự đi lên",
+        "src_word": "thành công",
+        "alternatives": "lên dốc,sự lên dốc",
+        "all_preds": [
+            "sự đi lên",
+            "lên dốc",
+            "sự lên dốc"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "con dốc",
+        "source": "sự nghiệp",
+        "targ_word": "sự đi xuống xuống",
+        "src_word": "sự thất bại",
+        "alternatives": "ngã,trượt",
+        "all_preds": [
+            "sự đi xuống xuống",
+            "ngã",
+            "trượt"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "con dốc",
+        "source": "sự nghiệp",
+        "targ_word": "leo",
+        "src_word": "công việc",
+        "alternatives": "lên,lên dốc",
+        "all_preds": [
+            "leo",
+            "lên",
+            "lên dốc"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sinh vật",
+        "source": "xã hội",
+        "targ_word": "tế bào",
+        "src_word": "con người",
+        "alternatives": "",
+        "all_preds": [
+            "tế bào"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sinh vật",
+        "source": "xã hội",
+        "targ_word": "tế bào",
+        "src_word": "công dân",
+        "alternatives": "",
+        "all_preds": [
+            "tế bào"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sinh vật",
+        "source": "xã hội",
+        "targ_word": "cơ quan",
+        "src_word": "tổ chức",
+        "alternatives": "",
+        "all_preds": [
+            "cơ quan"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sinh vật",
+        "source": "xã hội",
+        "targ_word": "mô",
+        "src_word": "con người",
+        "alternatives": "",
+        "all_preds": [
+            "mô"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sinh vật",
+        "source": "xã hội",
+        "targ_word": "tĩnh mạch",
+        "src_word": "giao tiếp",
+        "alternatives": "",
+        "all_preds": [
+            "tĩnh mạch"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hộ gia đình",
+        "source": "chính phủ",
+        "targ_word": "căn nhà",
+        "src_word": "quốc hội",
+        "alternatives": "",
+        "all_preds": [
+            "căn nhà"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hộ gia đình",
+        "source": "chính phủ",
+        "targ_word": "bố",
+        "src_word": "chủ tịch",
+        "alternatives": "",
+        "all_preds": [
+            "bố"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hộ gia đình",
+        "source": "chính phủ",
+        "targ_word": "người ở",
+        "src_word": "chính trị gia",
+        "alternatives": "người hầu,người phục vụ",
+        "all_preds": [
+            "người ở",
+            "người hầu",
+            "người phục vụ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hộ gia đình",
+        "source": "chính phủ",
+        "targ_word": "bố",
+        "src_word": "thống đốc",
+        "alternatives": "",
+        "all_preds": [
+            "bố"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hộ gia đình",
+        "source": "chính phủ",
+        "targ_word": "bố",
+        "src_word": "thị trưởng",
+        "alternatives": "",
+        "all_preds": [
+            "bố"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hộ gia đình",
+        "source": "chính phủ",
+        "targ_word": "người quản gia",
+        "src_word": "thư ký",
+        "alternatives": "",
+        "all_preds": [
+            "người quản gia"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "căn bệnh",
+        "source": "sự nghèo đói",
+        "targ_word": "bác sĩ",
+        "src_word": "chính trị gia",
+        "alternatives": "",
+        "all_preds": [
+            "bác sĩ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "căn bệnh",
+        "source": "sự nghèo đói",
+        "targ_word": "bác sĩ",
+        "src_word": "người làm ơn",
+        "alternatives": "",
+        "all_preds": [
+            "bác sĩ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "căn bệnh",
+        "source": "sự nghèo đói",
+        "targ_word": "bệnh nhân",
+        "src_word": "công dân",
+        "alternatives": "",
+        "all_preds": [
+            "bệnh nhân"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "căn bệnh",
+        "source": "sự nghèo đói",
+        "targ_word": "bệnh viện",
+        "src_word": "nhà nước",
+        "alternatives": "",
+        "all_preds": [
+            "bệnh viện"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "căn bệnh",
+        "source": "sự nghèo đói",
+        "targ_word": "thuốc",
+        "src_word": "sự trợ cấp",
+        "alternatives": "thuốc thang,chữa trị,sự chữa trị",
+        "all_preds": [
+            "thuốc",
+            "thuốc thang",
+            "chữa trị",
+            "sự chữa trị"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "căn bệnh",
+        "source": "sự nghèo đói",
+        "targ_word": "thuốc",
+        "src_word": "sự chi trả",
+        "alternatives": "thuốc thang,chữa trị,sự chữa trị",
+        "all_preds": [
+            "thuốc",
+            "thuốc thang",
+            "chữa trị",
+            "sự chữa trị"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "căn bệnh",
+        "source": "sự nghèo đói",
+        "targ_word": "sự chữa bệnh",
+        "src_word": "tiền",
+        "alternatives": "",
+        "all_preds": [
+            "sự chữa bệnh"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "giáo dục",
+        "targ_word": "trạm dừng",
+        "src_word": "bài thi",
+        "alternatives": "trạm nghỉ",
+        "all_preds": [
+            "trạm dừng",
+            "trạm nghỉ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "giáo dục",
+        "targ_word": "nhà ga",
+        "src_word": "lớp học",
+        "alternatives": "chuyến đi",
+        "all_preds": [
+            "nhà ga",
+            "chuyến đi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "giáo dục",
+        "targ_word": "phương tiện",
+        "src_word": "bài giảng",
+        "alternatives": "",
+        "all_preds": [
+            "phương tiện"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "giáo dục",
+        "targ_word": "phương tiện",
+        "src_word": "đọc",
+        "alternatives": "",
+        "all_preds": [
+            "phương tiện"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "giáo dục",
+        "targ_word": "phương tiện",
+        "src_word": "sách giáo khoa",
+        "alternatives": "",
+        "all_preds": [
+            "phương tiện"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "giáo dục",
+        "targ_word": "phương tiện",
+        "src_word": "sách",
+        "alternatives": "",
+        "all_preds": [
+            "phương tiện"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "giáo dục",
+        "targ_word": "phong cảnh",
+        "src_word": "kiến thức",
+        "alternatives": "điểm đến",
+        "all_preds": [
+            "phong cảnh",
+            "điểm đến"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "giáo dục",
+        "targ_word": "điểm đến",
+        "src_word": "kỹ năng",
+        "alternatives": "",
+        "all_preds": [
+            "điểm đến"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "giáo dục",
+        "targ_word": "người du lịch",
+        "src_word": "học sinh",
+        "alternatives": "hành khách,lữ khách",
+        "all_preds": [
+            "người du lịch",
+            "hành khách",
+            "lữ khách"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "giáo dục",
+        "targ_word": "người hướng dẫn",
+        "src_word": "giáo viên",
+        "alternatives": "hướng dẫn viên,tài xế",
+        "all_preds": [
+            "người hướng dẫn",
+            "hướng dẫn viên",
+            "tài xế"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "giáo dục",
+        "targ_word": "tài xế",
+        "src_word": "giáo sư",
+        "alternatives": "",
+        "all_preds": [
+            "tài xế"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "giáo dục",
+        "targ_word": "nhiên liệu",
+        "src_word": "học bổng",
+        "alternatives": "",
+        "all_preds": [
+            "nhiên liệu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "giáo dục",
+        "targ_word": "người chỉ huy",
+        "src_word": "giám khảo",
+        "alternatives": "",
+        "all_preds": [
+            "người chỉ huy"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "đồ ăn",
+        "source": "ý tưởng",
+        "targ_word": "sự ăn uống",
+        "src_word": "sự hiểu biết",
+        "alternatives": "sự tiêu thụ,sự tiêu hóa",
+        "all_preds": [
+            "sự ăn uống",
+            "sự tiêu thụ",
+            "sự tiêu hóa"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "đồ ăn",
+        "source": "ý tưởng",
+        "targ_word": "sự tiêu hóa",
+        "src_word": "sự thông hiểu",
+        "alternatives": "sự tiêu thụ",
+        "all_preds": [
+            "sự tiêu hóa",
+            "sự tiêu thụ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "đồ ăn",
+        "source": "ý tưởng",
+        "targ_word": "sự cho ăn",
+        "src_word": "sự giảng dạy",
+        "alternatives": "",
+        "all_preds": [
+            "sự cho ăn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "đồ ăn",
+        "source": "ý tưởng",
+        "targ_word": "sự cho ăn",
+        "src_word": "sự thuyết phục",
+        "alternatives": "",
+        "all_preds": [
+            "sự cho ăn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "đồ ăn",
+        "source": "ý tưởng",
+        "targ_word": "đồ ăn",
+        "src_word": "lý thuyết",
+        "alternatives": "",
+        "all_preds": [
+            "đồ ăn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "đồ ăn",
+        "source": "ý tưởng",
+        "targ_word": "nấu ăn",
+        "src_word": "sự sáng tạo",
+        "alternatives": "sự nấu ăn",
+        "all_preds": [
+            "nấu ăn",
+            "sự nấu ăn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "toà nhà",
+        "source": "lý thuyết",
+        "targ_word": "sự thi công",
+        "src_word": "phỏng đoán",
+        "alternatives": "",
+        "all_preds": [
+            "sự thi công"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "toà nhà",
+        "source": "lý thuyết",
+        "targ_word": "sự thi công",
+        "src_word": "ý tưởng",
+        "alternatives": "trụ cột,nền tảng",
+        "all_preds": [
+            "sự thi công",
+            "trụ cột",
+            "nền tảng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "toà nhà",
+        "source": "lý thuyết",
+        "targ_word": "nền móng",
+        "src_word": "dữ liệu",
+        "alternatives": "nền tảng",
+        "all_preds": [
+            "nền móng",
+            "nền tảng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "toà nhà",
+        "source": "lý thuyết",
+        "targ_word": "nền móng",
+        "src_word": "chứng cớ",
+        "alternatives": "ủng hộ,hỗ trợ",
+        "all_preds": [
+            "nền móng",
+            "ủng hộ",
+            "hỗ trợ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "toà nhà",
+        "source": "lý thuyết",
+        "targ_word": "xi măng",
+        "src_word": "mối quan hệ",
+        "alternatives": "",
+        "all_preds": [
+            "xi măng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "toà nhà",
+        "source": "lý thuyết",
+        "targ_word": "khối",
+        "src_word": "ý tưởng",
+        "alternatives": "",
+        "all_preds": [
+            "khối"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "toà nhà",
+        "source": "gia đình",
+        "targ_word": "nền móng",
+        "src_word": "tình yêu",
+        "alternatives": "trụ,xi măng,nền tảng",
+        "all_preds": [
+            "nền móng",
+            "trụ",
+            "xi măng",
+            "nền tảng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "toà nhà",
+        "source": "gia đình",
+        "targ_word": "xi măng",
+        "src_word": "sự thấu hiểu",
+        "alternatives": "gạch vữa",
+        "all_preds": [
+            "xi măng",
+            "gạch vữa"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trận đánh",
+        "source": "tranh luận",
+        "targ_word": "quân lính",
+        "src_word": "người phản bác",
+        "alternatives": "chiến binh,kẻ thù",
+        "all_preds": [
+            "quân lính",
+            "chiến binh",
+            "kẻ thù"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trận đánh",
+        "source": "tranh luận",
+        "targ_word": "chiến trường",
+        "src_word": "ý kiến",
+        "alternatives": "",
+        "all_preds": [
+            "chiến trường"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trận đánh",
+        "source": "tranh luận",
+        "targ_word": "chiến trường",
+        "src_word": "lập trường",
+        "alternatives": "",
+        "all_preds": [
+            "chiến trường"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trận đánh",
+        "source": "tranh luận",
+        "targ_word": "vũ khí",
+        "src_word": "lý lẽ",
+        "alternatives": "",
+        "all_preds": [
+            "vũ khí"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trận đánh",
+        "source": "tranh luận",
+        "targ_word": "vũ khí",
+        "src_word": "kiến thức",
+        "alternatives": "",
+        "all_preds": [
+            "vũ khí"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trận đánh",
+        "source": "tranh luận",
+        "targ_word": "vũ khí",
+        "src_word": "trí tuệ",
+        "alternatives": "",
+        "all_preds": [
+            "vũ khí"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trận đánh",
+        "source": "tranh luận",
+        "targ_word": "chiến trường",
+        "src_word": "đề tài",
+        "alternatives": "",
+        "all_preds": [
+            "chiến trường"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trận đánh",
+        "source": "tranh luận",
+        "targ_word": "chiến trường",
+        "src_word": "vấn đề",
+        "alternatives": "",
+        "all_preds": [
+            "chiến trường"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trận đánh",
+        "source": "tranh luận",
+        "targ_word": "chiến thắng",
+        "src_word": "thuyết phục",
+        "alternatives": "",
+        "all_preds": [
+            "chiến thắng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trận đánh",
+        "source": "tranh luận",
+        "targ_word": "chiến thuật",
+        "src_word": "sự tranh luận",
+        "alternatives": "chiến lược",
+        "all_preds": [
+            "chiến thuật",
+            "chiến lược"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "vũ khí",
+        "source": "tiền bạc",
+        "targ_word": "chiến sĩ",
+        "src_word": "con người",
+        "alternatives": "chiến binh,người chiến đấu",
+        "all_preds": [
+            "chiến sĩ",
+            "chiến binh",
+            "người chiến đấu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "vũ khí",
+        "source": "tiền bạc",
+        "targ_word": "chiến sĩ",
+        "src_word": "doanh nhân",
+        "alternatives": "chiến binh,người chiến đấu",
+        "all_preds": [
+            "chiến sĩ",
+            "chiến binh",
+            "người chiến đấu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "vũ khí",
+        "source": "tiền bạc",
+        "targ_word": "chiến tranh",
+        "src_word": "buôn bán",
+        "alternatives": "",
+        "all_preds": [
+            "chiến tranh"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "vũ khí",
+        "source": "tiền bạc",
+        "targ_word": "chiến tranh",
+        "src_word": "kinh doanh",
+        "alternatives": "",
+        "all_preds": [
+            "chiến tranh"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiếm hữu",
+        "source": "kỹ năng",
+        "targ_word": "người sở hữu",
+        "src_word": "con người",
+        "alternatives": "",
+        "all_preds": [
+            "người sở hữu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiếm hữu",
+        "source": "kỹ năng",
+        "targ_word": "sự thu nạp",
+        "src_word": "giáo dục",
+        "alternatives": "",
+        "all_preds": [
+            "sự thu nạp"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiếm hữu",
+        "source": "kỹ năng",
+        "targ_word": "sự thu nạp",
+        "src_word": "giáo dục",
+        "alternatives": "",
+        "all_preds": [
+            "sự thu nạp"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiếm hữu",
+        "source": "kỹ năng",
+        "targ_word": "sự thu nạp",
+        "src_word": "luyện tập",
+        "alternatives": "",
+        "all_preds": [
+            "sự thu nạp"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "cuộc đua",
+        "source": "cuộc thi",
+        "targ_word": "tay đua",
+        "src_word": "đối thủ",
+        "alternatives": "người đua",
+        "all_preds": [
+            "tay đua",
+            "người đua"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "cuộc đua",
+        "source": "cuộc thi",
+        "targ_word": "tay đua",
+        "src_word": "việc kinh doanh",
+        "alternatives": "người đua",
+        "all_preds": [
+            "tay đua",
+            "người đua"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "cuộc đua",
+        "source": "cuộc thi",
+        "targ_word": "đường đua",
+        "src_word": "thị trường",
+        "alternatives": "",
+        "all_preds": [
+            "đường đua"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "cuộc đua",
+        "source": "cuộc thi",
+        "targ_word": "tốc độ",
+        "src_word": "thành công",
+        "alternatives": "hoàn thành",
+        "all_preds": [
+            "tốc độ",
+            "hoàn thành"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "cuộc đua",
+        "source": "cuộc thi",
+        "targ_word": "sự thụt lùi",
+        "src_word": "thất bại",
+        "alternatives": "trễ,chậm,thụt lùi",
+        "all_preds": [
+            "sự thụt lùi",
+            "trễ",
+            "chậm",
+            "thụt lùi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "thể thao",
+        "targ_word": "quân đội",
+        "src_word": "đội tuyển",
+        "alternatives": "",
+        "all_preds": [
+            "quân đội"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "thể thao",
+        "targ_word": "tướng",
+        "src_word": "huấn luyện viên",
+        "alternatives": "chỉ huy,người chỉ huy",
+        "all_preds": [
+            "tướng",
+            "chỉ huy",
+            "người chỉ huy"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "thể thao",
+        "targ_word": "trận đánh",
+        "src_word": "cuộc thi đấu",
+        "alternatives": "",
+        "all_preds": [
+            "trận đánh"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "thể thao",
+        "targ_word": "trận đánh",
+        "src_word": "trò chơi",
+        "alternatives": "",
+        "all_preds": [
+            "trận đánh"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "thể thao",
+        "targ_word": "trận đánh",
+        "src_word": "cuộc đua",
+        "alternatives": "",
+        "all_preds": [
+            "trận đánh"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "thể thao",
+        "targ_word": "lính",
+        "src_word": "vận động viên",
+        "alternatives": "",
+        "all_preds": [
+            "lính"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "thể thao",
+        "targ_word": "lính",
+        "src_word": "cầu thủ bóng đá",
+        "alternatives": "",
+        "all_preds": [
+            "lính"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "thể thao",
+        "targ_word": "lính",
+        "src_word": "người chơi",
+        "alternatives": "",
+        "all_preds": [
+            "lính"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "thể thao",
+        "targ_word": "tiền tuyến",
+        "src_word": "sân bóng",
+        "alternatives": "",
+        "all_preds": [
+            "tiền tuyến"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "thể thao",
+        "targ_word": "vũ khí",
+        "src_word": "quả bóng",
+        "alternatives": "",
+        "all_preds": [
+            "vũ khí"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chất lỏng",
+        "source": "tiền bạc",
+        "targ_word": "đổ",
+        "src_word": "đầu tư",
+        "alternatives": "",
+        "all_preds": [
+            "đổ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chất lỏng",
+        "source": "tiền bạc",
+        "targ_word": "chảy",
+        "src_word": "chuyển khoản",
+        "alternatives": "",
+        "all_preds": [
+            "chảy"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chất lỏng",
+        "source": "tiền bạc",
+        "targ_word": "dòng chảy",
+        "src_word": "thu nhập",
+        "alternatives": "chảy vào,dòng chảy vào",
+        "all_preds": [
+            "dòng chảy",
+            "chảy vào",
+            "dòng chảy vào"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chất lỏng",
+        "source": "tiền bạc",
+        "targ_word": "dòng chảy",
+        "src_word": "lợi nhuận",
+        "alternatives": "chảy vào,dòng chảy vào",
+        "all_preds": [
+            "dòng chảy",
+            "chảy vào",
+            "dòng chảy vào"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chất lỏng",
+        "source": "tiền bạc",
+        "targ_word": "chảy ra",
+        "src_word": "sự lỗ",
+        "alternatives": "dòng chảy ra,sự mất,sự thoát",
+        "all_preds": [
+            "chảy ra",
+            "dòng chảy ra",
+            "sự mất",
+            "sự thoát"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chất lỏng",
+        "source": "tiền bạc",
+        "targ_word": "chảy ra",
+        "src_word": "chi tiêu",
+        "alternatives": "dòng chảy ra,sự mất,sự thoát",
+        "all_preds": [
+            "chảy ra",
+            "dòng chảy ra",
+            "sự mất",
+            "sự thoát"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chất lỏng",
+        "source": "tiền bạc",
+        "targ_word": "thùng chứa",
+        "src_word": "ngân hàng",
+        "alternatives": "",
+        "all_preds": [
+            "thùng chứa"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chất lỏng",
+        "source": "tiền bạc",
+        "targ_word": "thùng chứa",
+        "src_word": "tài khoản",
+        "alternatives": "",
+        "all_preds": [
+            "thùng chứa"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chất lỏng",
+        "source": "tiền bạc",
+        "targ_word": "biển",
+        "src_word": "sự giàu có",
+        "alternatives": "",
+        "all_preds": [
+            "biển"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chất lỏng",
+        "source": "tiền bạc",
+        "targ_word": "nguồn",
+        "src_word": "lương",
+        "alternatives": "",
+        "all_preds": [
+            "nguồn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chất lỏng",
+        "source": "tiền bạc",
+        "targ_word": "hồ bơi",
+        "src_word": "vốn tư bản",
+        "alternatives": "bể bơi",
+        "all_preds": [
+            "hồ bơi",
+            "bể bơi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chất lỏng",
+        "source": "kiến thức",
+        "targ_word": "thùng chứa",
+        "src_word": "tâm trí",
+        "alternatives": "",
+        "all_preds": [
+            "thùng chứa"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chất lỏng",
+        "source": "kiến thức",
+        "targ_word": "thùng chứa",
+        "src_word": "ký ức",
+        "alternatives": "ly,cốc",
+        "all_preds": [
+            "thùng chứa",
+            "ly",
+            "cốc"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chất lỏng",
+        "source": "kiến thức",
+        "targ_word": "dòng sông",
+        "src_word": "cuộc hội thoại",
+        "alternatives": "",
+        "all_preds": [
+            "dòng sông"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chất lỏng",
+        "source": "kiến thức",
+        "targ_word": "sự làm rỗng",
+        "src_word": "sự quên lãng",
+        "alternatives": "sa mạc,hoang mạc,làm rỗng,đổ ra",
+        "all_preds": [
+            "sự làm rỗng",
+            "sa mạc",
+            "hoang mạc",
+            "làm rỗng",
+            "đổ ra"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chất lỏng",
+        "source": "kiến thức",
+        "targ_word": "hồ bơi",
+        "src_word": "kho lưu trữ",
+        "alternatives": "bể chứa",
+        "all_preds": [
+            "hồ bơi",
+            "bể chứa"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chất lỏng",
+        "source": "kiến thức",
+        "targ_word": "hồ bơi",
+        "src_word": "sách",
+        "alternatives": "bể chứa",
+        "all_preds": [
+            "hồ bơi",
+            "bể chứa"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "săn bắt",
+        "source": "nghiên cứu",
+        "targ_word": "con mồi",
+        "src_word": "ý tưởng",
+        "alternatives": "động vật",
+        "all_preds": [
+            "con mồi",
+            "động vật"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "săn bắt",
+        "source": "nghiên cứu",
+        "targ_word": "con mồi",
+        "src_word": "thông tin",
+        "alternatives": "động vật",
+        "all_preds": [
+            "con mồi",
+            "động vật"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "săn bắt",
+        "source": "nghiên cứu",
+        "targ_word": "săn giết",
+        "src_word": "tìm thấy",
+        "alternatives": "giết chết",
+        "all_preds": [
+            "săn giết",
+            "giết chết"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "săn bắt",
+        "source": "nghiên cứu",
+        "targ_word": "cánh đồng",
+        "src_word": "phòng thí nghiệm",
+        "alternatives": "",
+        "all_preds": [
+            "cánh đồng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "săn bắt",
+        "source": "nghiên cứu",
+        "targ_word": "thợ săn",
+        "src_word": "nhà nghiên cứu",
+        "alternatives": "",
+        "all_preds": [
+            "thợ săn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "săn bắt",
+        "source": "nghiên cứu",
+        "targ_word": "vũ khí",
+        "src_word": "dụng cụ",
+        "alternatives": "",
+        "all_preds": [
+            "vũ khí"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "săn bắt",
+        "source": "việc kinh doanh",
+        "targ_word": "con mồi",
+        "src_word": "khách hàng",
+        "alternatives": "",
+        "all_preds": [
+            "con mồi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "săn bắt",
+        "source": "việc kinh doanh",
+        "targ_word": "con mồi",
+        "src_word": "tiền bạc",
+        "alternatives": "",
+        "all_preds": [
+            "con mồi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "săn bắt",
+        "source": "việc kinh doanh",
+        "targ_word": "con mồi",
+        "src_word": "lợi nhuận",
+        "alternatives": "",
+        "all_preds": [
+            "con mồi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "săn bắt",
+        "source": "việc kinh doanh",
+        "targ_word": "cánh đồng",
+        "src_word": "thị trường",
+        "alternatives": "",
+        "all_preds": [
+            "cánh đồng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "săn bắt",
+        "source": "việc kinh doanh",
+        "targ_word": "thợ săn",
+        "src_word": "doanh nhân",
+        "alternatives": "",
+        "all_preds": [
+            "thợ săn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "săn bắt",
+        "source": "việc kinh doanh",
+        "targ_word": "vũ khí",
+        "src_word": "sản phẩm",
+        "alternatives": "",
+        "all_preds": [
+            "vũ khí"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "thuyền",
+        "source": "kết hôn",
+        "targ_word": "hành khách",
+        "src_word": "vợ chồng",
+        "alternatives": "thủy thủ,thuyền trưởng",
+        "all_preds": [
+            "hành khách",
+            "thủy thủ",
+            "thuyền trưởng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "thuyền",
+        "source": "kết hôn",
+        "targ_word": "đắm tàu",
+        "src_word": "ly hôn",
+        "alternatives": "",
+        "all_preds": [
+            "đắm tàu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "thuyền",
+        "source": "kết hôn",
+        "targ_word": "bão",
+        "src_word": "cãi nhau",
+        "alternatives": "",
+        "all_preds": [
+            "bão"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "thuyền",
+        "source": "kết hôn",
+        "targ_word": "cơn bão",
+        "src_word": "sự tức giận",
+        "alternatives": "",
+        "all_preds": [
+            "cơn bão"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "thuyền",
+        "source": "kết hôn",
+        "targ_word": "cánh buồm",
+        "src_word": "niềm hạnh phúc",
+        "alternatives": "gió",
+        "all_preds": [
+            "cánh buồm",
+            "gió"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "thuyền",
+        "source": "kết hôn",
+        "targ_word": "cánh buồm",
+        "src_word": "yêu",
+        "alternatives": "gió",
+        "all_preds": [
+            "cánh buồm",
+            "gió"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "thuyền",
+        "source": "kết hôn",
+        "targ_word": "tảng đá",
+        "src_word": "ngoại tình",
+        "alternatives": "cản trở",
+        "all_preds": [
+            "tảng đá",
+            "cản trở"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "thuyền",
+        "source": "kết hôn",
+        "targ_word": "đá",
+        "src_word": "vấn đề",
+        "alternatives": "",
+        "all_preds": [
+            "đá"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "thuyền",
+        "source": "kết hôn",
+        "targ_word": "bến neo",
+        "src_word": "ngôi nhà",
+        "alternatives": "bến tàu,bến cảng,nơi đỗ",
+        "all_preds": [
+            "bến neo",
+            "bến tàu",
+            "bến cảng",
+            "nơi đỗ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "lý lẽ",
+        "targ_word": "chiến trường",
+        "src_word": "đề tài",
+        "alternatives": "",
+        "all_preds": [
+            "chiến trường"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "lý lẽ",
+        "targ_word": "chiến binh",
+        "src_word": "người tranh luận",
+        "alternatives": "",
+        "all_preds": [
+            "chiến binh"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "lý lẽ",
+        "targ_word": "vị trí",
+        "src_word": "lời tuyên bố",
+        "alternatives": "",
+        "all_preds": [
+            "vị trí"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "lý lẽ",
+        "targ_word": "tấn công",
+        "src_word": "chỉ trích",
+        "alternatives": "",
+        "all_preds": [
+            "tấn công"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "lý lẽ",
+        "targ_word": "điều động",
+        "src_word": "tu từ học",
+        "alternatives": "",
+        "all_preds": [
+            "điều động"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "lý lẽ",
+        "targ_word": "rút lui",
+        "src_word": "sự rút lại",
+        "alternatives": "",
+        "all_preds": [
+            "rút lui"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "lý lẽ",
+        "targ_word": "đầu hàng",
+        "src_word": "sự mất mát",
+        "alternatives": "",
+        "all_preds": [
+            "đầu hàng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "lý lẽ",
+        "targ_word": "chiến thắng",
+        "src_word": "thắng",
+        "alternatives": "",
+        "all_preds": [
+            "chiến thắng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "tàu thủy",
+        "source": "quốc gia",
+        "targ_word": "thuyền trưởng",
+        "src_word": "chủ tịch",
+        "alternatives": "",
+        "all_preds": [
+            "thuyền trưởng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "tàu thủy",
+        "source": "quốc gia",
+        "targ_word": "phi hành đoàn",
+        "src_word": "đại hội",
+        "alternatives": "",
+        "all_preds": [
+            "phi hành đoàn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "tàu thủy",
+        "source": "quốc gia",
+        "targ_word": "hành khách",
+        "src_word": "công dân",
+        "alternatives": "",
+        "all_preds": [
+            "hành khách"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "tàu thủy",
+        "source": "quốc gia",
+        "targ_word": "cơn bão",
+        "src_word": "vấn đề",
+        "alternatives": "bão",
+        "all_preds": [
+            "cơn bão",
+            "bão"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "tàu thủy",
+        "source": "quốc gia",
+        "targ_word": "dự báo",
+        "src_word": "triển vọng",
+        "alternatives": "",
+        "all_preds": [
+            "dự báo"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "gia đình",
+        "source": "quốc gia",
+        "targ_word": "bố",
+        "src_word": "pháp luật",
+        "alternatives": "luật lệ",
+        "all_preds": [
+            "bố",
+            "luật lệ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "gia đình",
+        "source": "quốc gia",
+        "targ_word": "những đứa trẻ",
+        "src_word": "công chúng",
+        "alternatives": "đứa trẻ,thành viên",
+        "all_preds": [
+            "những đứa trẻ",
+            "đứa trẻ",
+            "thành viên"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "gia đình",
+        "source": "quốc gia",
+        "targ_word": "sự bất tuân",
+        "src_word": "tội phạm",
+        "alternatives": "",
+        "all_preds": [
+            "sự bất tuân"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "gia đình",
+        "source": "quốc gia",
+        "targ_word": "hình phạt",
+        "src_word": "sự giam cầm",
+        "alternatives": "trừng trị",
+        "all_preds": [
+            "hình phạt",
+            "trừng trị"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "gia đình",
+        "source": "quốc gia",
+        "targ_word": "nuôi dưỡng",
+        "src_word": "sự giúp đỡ",
+        "alternatives": "",
+        "all_preds": [
+            "nuôi dưỡng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nghề nông",
+        "source": "đức tin",
+        "targ_word": "người chăn nuôi",
+        "src_word": "giáo hoàng",
+        "alternatives": "người nông dân,nông dân",
+        "all_preds": [
+            "người chăn nuôi",
+            "người nông dân",
+            "nông dân"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nghề nông",
+        "source": "đức tin",
+        "targ_word": "con cừu",
+        "src_word": "tín đồ",
+        "alternatives": "",
+        "all_preds": [
+            "con cừu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nghề nông",
+        "source": "đức tin",
+        "targ_word": "sự thành thạo",
+        "src_word": "sự thông suốt",
+        "alternatives": "",
+        "all_preds": [
+            "sự thành thạo"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nghề nông",
+        "source": "đức tin",
+        "targ_word": "giết mổ",
+        "src_word": "sự chuộc tội",
+        "alternatives": "",
+        "all_preds": [
+            "giết mổ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nghề nông",
+        "source": "đức tin",
+        "targ_word": "bầy đàn",
+        "src_word": "giáo đoàn",
+        "alternatives": "",
+        "all_preds": [
+            "bầy đàn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "thú vật",
+        "source": "tội phạm",
+        "targ_word": "thú vật",
+        "src_word": "người phạm tội",
+        "alternatives": "",
+        "all_preds": [
+            "thú vật"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "thú vật",
+        "source": "tội phạm",
+        "targ_word": "con mồi",
+        "src_word": "nạn nhân",
+        "alternatives": "",
+        "all_preds": [
+            "con mồi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "thú vật",
+        "source": "tội phạm",
+        "targ_word": "chiếm đoạt",
+        "src_word": "bắt giữ",
+        "alternatives": "chiếm lấy",
+        "all_preds": [
+            "chiếm đoạt",
+            "chiếm lấy"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "thú vật",
+        "source": "tội phạm",
+        "targ_word": "lồng",
+        "src_word": "nhà giam",
+        "alternatives": "lồng nhốt",
+        "all_preds": [
+            "lồng",
+            "lồng nhốt"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "thú vật",
+        "source": "tội phạm",
+        "targ_word": "cuộc săn bắt",
+        "src_word": "cuộc điều tra",
+        "alternatives": "săn lùng",
+        "all_preds": [
+            "cuộc săn bắt",
+            "săn lùng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "thú vật",
+        "source": "tội phạm",
+        "targ_word": "sự giết",
+        "src_word": "sự hành quyết",
+        "alternatives": "giết chết",
+        "all_preds": [
+            "sự giết",
+            "giết chết"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "vi-rút",
+        "source": "tội phạm",
+        "targ_word": "sự bùng phát",
+        "src_word": "chuỗi phạm tội",
+        "alternatives": "sự nhiễm trùng",
+        "all_preds": [
+            "sự bùng phát",
+            "sự nhiễm trùng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "vi-rút",
+        "source": "tội phạm",
+        "targ_word": "bệnh dịch",
+        "src_word": "lây lan",
+        "alternatives": "",
+        "all_preds": [
+            "bệnh dịch"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "vi-rút",
+        "source": "tội phạm",
+        "targ_word": "tiêm chủng",
+        "src_word": "thông tin",
+        "alternatives": "",
+        "all_preds": [
+            "tiêm chủng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "vi-rút",
+        "source": "tội phạm",
+        "targ_word": "phòng ngừa",
+        "src_word": "giáo dục",
+        "alternatives": "",
+        "all_preds": [
+            "phòng ngừa"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "vi-rút",
+        "source": "tội phạm",
+        "targ_word": "dấu hiệu",
+        "src_word": "nghèo",
+        "alternatives": "chỉ dấu,tiền thân",
+        "all_preds": [
+            "dấu hiệu",
+            "chỉ dấu",
+            "tiền thân"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trận đánh",
+        "source": "sự ốm yếu",
+        "targ_word": "chiến binh",
+        "src_word": "bệnh nhân",
+        "alternatives": "",
+        "all_preds": [
+            "chiến binh"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trận đánh",
+        "source": "sự ốm yếu",
+        "targ_word": "kẻ thù",
+        "src_word": "bệnh tật",
+        "alternatives": "",
+        "all_preds": [
+            "kẻ thù"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trận đánh",
+        "source": "sự ốm yếu",
+        "targ_word": "vũ khí",
+        "src_word": "thuốc",
+        "alternatives": "",
+        "all_preds": [
+            "vũ khí"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trận đánh",
+        "source": "sự ốm yếu",
+        "targ_word": "chiến thắng",
+        "src_word": "khoẻ mạnh",
+        "alternatives": "",
+        "all_preds": [
+            "chiến thắng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trận đánh",
+        "source": "sự ốm yếu",
+        "targ_word": "đầu hàng",
+        "src_word": "cái chết",
+        "alternatives": "",
+        "all_preds": [
+            "đầu hàng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự ốm yếu",
+        "targ_word": "lữ khách",
+        "src_word": "kiên nhẫn",
+        "alternatives": "người du lịch",
+        "all_preds": [
+            "lữ khách",
+            "người du lịch"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự ốm yếu",
+        "targ_word": "phương tiện",
+        "src_word": "vi-rút",
+        "alternatives": "",
+        "all_preds": [
+            "phương tiện"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự ốm yếu",
+        "targ_word": "phương tiện",
+        "src_word": "bệnh dịch",
+        "alternatives": "",
+        "all_preds": [
+            "phương tiện"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự ốm yếu",
+        "targ_word": "trạm dừng",
+        "src_word": "chẩn đoán",
+        "alternatives": "",
+        "all_preds": [
+            "trạm dừng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự ốm yếu",
+        "targ_word": "trạm dừng",
+        "src_word": "sự thuyên giảm",
+        "alternatives": "dừng lại",
+        "all_preds": [
+            "trạm dừng",
+            "dừng lại"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự ốm yếu",
+        "targ_word": "con đường",
+        "src_word": "diễn tiến",
+        "alternatives": "",
+        "all_preds": [
+            "con đường"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự ốm yếu",
+        "targ_word": "cột mốc",
+        "src_word": "tình trạng",
+        "alternatives": "",
+        "all_preds": [
+            "cột mốc"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự ốm yếu",
+        "targ_word": "điểm đến",
+        "src_word": "cái chết",
+        "alternatives": "",
+        "all_preds": [
+            "điểm đến"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự ốm yếu",
+        "targ_word": "điểm đến",
+        "src_word": "khỏe mạnh",
+        "alternatives": "",
+        "all_preds": [
+            "điểm đến"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự ốm yếu",
+        "targ_word": "nhiên liệu",
+        "src_word": "sự nhiễm trùng",
+        "alternatives": "",
+        "all_preds": [
+            "nhiên liệu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "toà nhà",
+        "source": "lý thuyết",
+        "targ_word": "nền móng",
+        "src_word": "tiên đề",
+        "alternatives": "nền tảng,móng",
+        "all_preds": [
+            "nền móng",
+            "nền tảng",
+            "móng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "toà nhà",
+        "source": "lý thuyết",
+        "targ_word": "khung",
+        "src_word": "định đề",
+        "alternatives": "bộ khung",
+        "all_preds": [
+            "khung",
+            "bộ khung"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "toà nhà",
+        "source": "lý thuyết",
+        "targ_word": "khung",
+        "src_word": "lập luận logic",
+        "alternatives": "trụ chống đỡ,cột trụ",
+        "all_preds": [
+            "khung",
+            "trụ chống đỡ",
+            "cột trụ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "toà nhà",
+        "source": "lý thuyết",
+        "targ_word": "kiến trúc sư",
+        "src_word": "nhà khoa học",
+        "alternatives": "",
+        "all_preds": [
+            "kiến trúc sư"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "tình yêu",
+        "targ_word": "lữ khách",
+        "src_word": "người yêu",
+        "alternatives": "người du lịch",
+        "all_preds": [
+            "lữ khách",
+            "người du lịch"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "tình yêu",
+        "targ_word": "con đường",
+        "src_word": "mối quan hệ",
+        "alternatives": "phương tiện",
+        "all_preds": [
+            "con đường",
+            "phương tiện"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "tình yêu",
+        "targ_word": "điểm đến",
+        "src_word": "sự hạnh phúc",
+        "alternatives": "",
+        "all_preds": [
+            "điểm đến"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "tình yêu",
+        "targ_word": "điểm đến",
+        "src_word": "sự chia ly",
+        "alternatives": "trạm dừng",
+        "all_preds": [
+            "điểm đến",
+            "trạm dừng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "tình yêu",
+        "targ_word": "tiến triển",
+        "src_word": "sự phát triển",
+        "alternatives": "",
+        "all_preds": [
+            "tiến triển"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "tình yêu",
+        "targ_word": "cột mốc",
+        "src_word": "tình trạng",
+        "alternatives": "",
+        "all_preds": [
+            "cột mốc"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "tình yêu",
+        "targ_word": "trở ngại",
+        "src_word": "khó khăn",
+        "alternatives": "",
+        "all_preds": [
+            "trở ngại"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "máy tính",
+        "source": "tâm trí",
+        "targ_word": "phần cứng",
+        "src_word": "não",
+        "alternatives": "",
+        "all_preds": [
+            "phần cứng"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "máy tính",
+        "source": "tâm trí",
+        "targ_word": "phần cứng",
+        "src_word": "tế bào thần kinh",
+        "alternatives": "dây điện",
+        "all_preds": [
+            "phần cứng",
+            "dây điện"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "máy tính",
+        "source": "tâm trí",
+        "targ_word": "phần mềm",
+        "src_word": "chức năng",
+        "alternatives": "",
+        "all_preds": [
+            "phần mềm"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "máy tính",
+        "source": "tâm trí",
+        "targ_word": "vi xử lý",
+        "src_word": "suy nghĩ ý thức",
+        "alternatives": "CPU,bộ xử lý",
+        "all_preds": [
+            "vi xử lý",
+            "CPU",
+            "bộ xử lý"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "máy tính",
+        "source": "tâm trí",
+        "targ_word": "RAM",
+        "src_word": "ký ức",
+        "alternatives": "bộ nhớ truy xuất,bộ nhớ tạm,bộ nhớ",
+        "all_preds": [
+            "RAM",
+            "bộ nhớ truy xuất",
+            "bộ nhớ tạm",
+            "bộ nhớ"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "máy tính",
+        "source": "tâm trí",
+        "targ_word": "dữ liệu",
+        "src_word": "đầu vào",
+        "alternatives": "",
+        "all_preds": [
+            "dữ liệu"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "đồ ăn",
+        "source": "ý tưởng",
+        "targ_word": "sự thèm ăn",
+        "src_word": "sự tò mò",
+        "alternatives": "sự đói",
+        "all_preds": [
+            "sự thèm ăn",
+            "sự đói"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "đồ ăn",
+        "source": "ý tưởng",
+        "targ_word": "hương vị",
+        "src_word": "sự thú vị",
+        "alternatives": "",
+        "all_preds": [
+            "hương vị"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "đồ ăn",
+        "source": "ý tưởng",
+        "targ_word": "sự nấu",
+        "src_word": "sự suy nghĩ",
+        "alternatives": "",
+        "all_preds": [
+            "sự nấu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "đồ ăn",
+        "source": "ý tưởng",
+        "targ_word": "sự tươi",
+        "src_word": "tính nguyên bản",
+        "alternatives": "",
+        "all_preds": [
+            "sự tươi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "đồ ăn",
+        "source": "ý tưởng",
+        "targ_word": "sự cũ",
+        "src_word": "sự không thích hợp",
+        "alternatives": "sự hỏng,sự ôi thiu",
+        "all_preds": [
+            "sự cũ",
+            "sự hỏng",
+            "sự ôi thiu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "đồ ăn",
+        "source": "ý tưởng",
+        "targ_word": "sự nêm nếm gia vị",
+        "src_word": "sự khiêu khích",
+        "alternatives": "sự nêm nếm",
+        "all_preds": [
+            "sự nêm nếm gia vị",
+            "sự nêm nếm"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "đồ ăn",
+        "source": "ý tưởng",
+        "targ_word": "dinh dưỡng",
+        "src_word": "học hỏi",
+        "alternatives": "",
+        "all_preds": [
+            "dinh dưỡng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự đói",
+        "source": "tham vọng",
+        "targ_word": "đồ ăn",
+        "src_word": "sự công nhận",
+        "alternatives": "dinh dưỡng",
+        "all_preds": [
+            "đồ ăn",
+            "dinh dưỡng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự đói",
+        "source": "tham vọng",
+        "targ_word": "đồ ăn",
+        "src_word": "sự nuôi dưỡng",
+        "alternatives": "",
+        "all_preds": [
+            "đồ ăn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự đói",
+        "source": "tham vọng",
+        "targ_word": "sự no đủ",
+        "src_word": "thành tựu",
+        "alternatives": "",
+        "all_preds": [
+            "sự no đủ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự đói",
+        "source": "tham vọng",
+        "targ_word": "sự no đủ",
+        "src_word": "sự tự mãn",
+        "alternatives": "",
+        "all_preds": [
+            "sự no đủ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự đói",
+        "source": "tham vọng",
+        "targ_word": "sự khan hiếm",
+        "src_word": "sự cạnh tranh",
+        "alternatives": "",
+        "all_preds": [
+            "sự khan hiếm"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự đói",
+        "source": "tham vọng",
+        "targ_word": "nạn đói",
+        "src_word": "sự thất bại",
+        "alternatives": "",
+        "all_preds": [
+            "nạn đói"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự tán tỉnh",
+        "source": "chính trị",
+        "targ_word": "người cầu hôn",
+        "src_word": "đương nhiệm",
+        "alternatives": "",
+        "all_preds": [
+            "người cầu hôn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự tán tỉnh",
+        "source": "chính trị",
+        "targ_word": "người cầu hôn",
+        "src_word": "chính trị gia",
+        "alternatives": "",
+        "all_preds": [
+            "người cầu hôn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự tán tỉnh",
+        "source": "chính trị",
+        "targ_word": "đàn bà",
+        "src_word": "công chúng",
+        "alternatives": "",
+        "all_preds": [
+            "đàn bà"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự tán tỉnh",
+        "source": "chính trị",
+        "targ_word": "đối thủ",
+        "src_word": "người thách đấu",
+        "alternatives": "",
+        "all_preds": [
+            "đối thủ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự tán tỉnh",
+        "source": "chính trị",
+        "targ_word": "đang ve vãn",
+        "src_word": "vận động",
+        "alternatives": "",
+        "all_preds": [
+            "đang ve vãn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "vi-rút",
+        "source": "dòng code",
+        "targ_word": "vi-rút",
+        "src_word": "phần mềm độc hại",
+        "alternatives": "",
+        "all_preds": [
+            "vi-rút"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "vi-rút",
+        "source": "dòng code",
+        "targ_word": "sự sinh sản",
+        "src_word": "sự sao chép",
+        "alternatives": "",
+        "all_preds": [
+            "sự sinh sản"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "vi-rút",
+        "source": "dòng code",
+        "targ_word": "sự nhiễm trùng",
+        "src_word": "sự cài đặt",
+        "alternatives": "",
+        "all_preds": [
+            "sự nhiễm trùng"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "vi-rút",
+        "source": "dòng code",
+        "targ_word": "sự diệt trừ",
+        "src_word": "sự xoá bỏ",
+        "alternatives": "",
+        "all_preds": [
+            "sự diệt trừ"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "vi-rút",
+        "source": "dòng code",
+        "targ_word": "vắc-xin",
+        "src_word": "phần mềm diệt vi-rút",
+        "alternatives": "",
+        "all_preds": [
+            "vắc-xin"
+        ],
+        "analogy_type": "science"
+    },
+    {
+        "target": "sự buôn bán",
+        "source": "tình yêu",
+        "targ_word": "người mua",
+        "src_word": "con người",
+        "alternatives": "người bán",
+        "all_preds": [
+            "người mua",
+            "người bán"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự buôn bán",
+        "source": "tình yêu",
+        "targ_word": "hàng hóa",
+        "src_word": "thuộc tính",
+        "alternatives": "tiền tệ,đồng tiền",
+        "all_preds": [
+            "hàng hóa",
+            "tiền tệ",
+            "đồng tiền"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "sự buôn bán",
+        "source": "tình yêu",
+        "targ_word": "điều khoản",
+        "src_word": "sự cam kết",
+        "alternatives": "",
+        "all_preds": [
+            "điều khoản"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "xe lửa",
+        "source": "xã hội",
+        "targ_word": "hành khách",
+        "src_word": "công dân",
+        "alternatives": "",
+        "all_preds": [
+            "hành khách"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "xe lửa",
+        "source": "xã hội",
+        "targ_word": "hành khách",
+        "src_word": "mọi người",
+        "alternatives": "",
+        "all_preds": [
+            "hành khách"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "xe lửa",
+        "source": "xã hội",
+        "targ_word": "đường ray",
+        "src_word": "pháp luật",
+        "alternatives": "",
+        "all_preds": [
+            "đường ray"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "xe lửa",
+        "source": "xã hội",
+        "targ_word": "đường ray",
+        "src_word": "hiến pháp",
+        "alternatives": "",
+        "all_preds": [
+            "đường ray"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "xe lửa",
+        "source": "xã hội",
+        "targ_word": "tuyến đường",
+        "src_word": "lịch sử",
+        "alternatives": "hành trình",
+        "all_preds": [
+            "tuyến đường",
+            "hành trình"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "xe lửa",
+        "source": "xã hội",
+        "targ_word": "toa tàu",
+        "src_word": "giai cấp",
+        "alternatives": "toa xe,toa",
+        "all_preds": [
+            "toa tàu",
+            "toa xe",
+            "toa"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "xe lửa",
+        "source": "xã hội",
+        "targ_word": "người lái",
+        "src_word": "nhà lãnh đạo",
+        "alternatives": "người lái tàu,lái tàu,tài xế",
+        "all_preds": [
+            "người lái",
+            "người lái tàu",
+            "lái tàu",
+            "tài xế"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "xe lửa",
+        "source": "xã hội",
+        "targ_word": "vé",
+        "src_word": "hộ chiếu",
+        "alternatives": "giấy thông hành",
+        "all_preds": [
+            "vé",
+            "giấy thông hành"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "xe lửa",
+        "source": "xã hội",
+        "targ_word": "điểm đến",
+        "src_word": "tương lai",
+        "alternatives": "",
+        "all_preds": [
+            "điểm đến"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "xe lửa",
+        "source": "xã hội",
+        "targ_word": "nhiên liệu",
+        "src_word": "ngân sách",
+        "alternatives": "",
+        "all_preds": [
+            "nhiên liệu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự nghiệp",
+        "targ_word": "nhiên liệu",
+        "src_word": "giáo dục",
+        "alternatives": "",
+        "all_preds": [
+            "nhiên liệu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự nghiệp",
+        "targ_word": "nhiên liệu",
+        "src_word": "kỹ năng",
+        "alternatives": "",
+        "all_preds": [
+            "nhiên liệu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự nghiệp",
+        "targ_word": "chuyên chở",
+        "src_word": "công việc",
+        "alternatives": "nhà ga",
+        "all_preds": [
+            "chuyên chở",
+            "nhà ga"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự nghiệp",
+        "targ_word": "hành lý",
+        "src_word": "kinh nghiệm",
+        "alternatives": "",
+        "all_preds": [
+            "hành lý"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự nghiệp",
+        "targ_word": "lữ khách",
+        "src_word": "đồng nghiệp",
+        "alternatives": "người du lịch",
+        "all_preds": [
+            "lữ khách",
+            "người du lịch"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự nghiệp",
+        "targ_word": "lữ khách",
+        "src_word": "người lao động",
+        "alternatives": "người du lịch",
+        "all_preds": [
+            "lữ khách",
+            "người du lịch"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự nghiệp",
+        "targ_word": "điểm đến",
+        "src_word": "nghỉ hưu",
+        "alternatives": "đích đến",
+        "all_preds": [
+            "điểm đến",
+            "đích đến"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự nghiệp",
+        "targ_word": "toa xe",
+        "src_word": "văn phòng",
+        "alternatives": "",
+        "all_preds": [
+            "toa xe"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự nghiệp",
+        "targ_word": "người hướng dẫn",
+        "src_word": "ông chủ",
+        "alternatives": "",
+        "all_preds": [
+            "người hướng dẫn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "hành trình",
+        "source": "sự nghiệp",
+        "targ_word": "tấm vé",
+        "src_word": "sự tài trợ vốn",
+        "alternatives": "thông hành",
+        "all_preds": [
+            "tấm vé",
+            "thông hành"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "gia đình",
+        "source": "nhà nước",
+        "targ_word": "bố",
+        "src_word": "chủ tịch",
+        "alternatives": "",
+        "all_preds": [
+            "bố"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "gia đình",
+        "source": "nhà nước",
+        "targ_word": "bố",
+        "src_word": "thống đốc",
+        "alternatives": "",
+        "all_preds": [
+            "bố"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "gia đình",
+        "source": "nhà nước",
+        "targ_word": "đứa trẻ",
+        "src_word": "công dân",
+        "alternatives": "anh em,họ hàng",
+        "all_preds": [
+            "đứa trẻ",
+            "anh em",
+            "họ hàng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "gia đình",
+        "source": "nhà nước",
+        "targ_word": "quy tắc",
+        "src_word": "pháp luật",
+        "alternatives": "luật lệ",
+        "all_preds": [
+            "quy tắc",
+            "luật lệ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "gia đình",
+        "source": "nhà nước",
+        "targ_word": "cha mẹ",
+        "src_word": "chính phủ",
+        "alternatives": "",
+        "all_preds": [
+            "cha mẹ"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "gia đình",
+        "source": "nhà nước",
+        "targ_word": "đồ ăn",
+        "src_word": "trợ cấp",
+        "alternatives": "dinh dưỡng",
+        "all_preds": [
+            "đồ ăn",
+            "dinh dưỡng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "gia đình",
+        "source": "nhà nước",
+        "targ_word": "nhà",
+        "src_word": "đất nước",
+        "alternatives": "",
+        "all_preds": [
+            "nhà"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trò chơi",
+        "source": "chính trị",
+        "targ_word": "người chơi",
+        "src_word": "chính trị gia",
+        "alternatives": "",
+        "all_preds": [
+            "người chơi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trò chơi",
+        "source": "chính trị",
+        "targ_word": "cược",
+        "src_word": "cuộc bầu cử",
+        "alternatives": "cá cược",
+        "all_preds": [
+            "cược",
+            "cá cược"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trò chơi",
+        "source": "chính trị",
+        "targ_word": "quy tắc",
+        "src_word": "pháp luật",
+        "alternatives": "",
+        "all_preds": [
+            "quy tắc"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trò chơi",
+        "source": "chính trị",
+        "targ_word": "sân chơi",
+        "src_word": "quốc hội",
+        "alternatives": "",
+        "all_preds": [
+            "sân chơi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trò chơi",
+        "source": "chính trị",
+        "targ_word": "quả bóng",
+        "src_word": "báo chí truyền thông",
+        "alternatives": "",
+        "all_preds": [
+            "quả bóng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trò chơi",
+        "source": "chính trị",
+        "targ_word": "món đồ chơi",
+        "src_word": "công dân",
+        "alternatives": "",
+        "all_preds": [
+            "món đồ chơi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nhà hát",
+        "source": "chính trị",
+        "targ_word": "diễn viên",
+        "src_word": "chính trị gia",
+        "alternatives": "",
+        "all_preds": [
+            "diễn viên"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nhà hát",
+        "source": "chính trị",
+        "targ_word": "hiệu suất",
+        "src_word": "chiến dịch",
+        "alternatives": "trình diễn",
+        "all_preds": [
+            "hiệu suất",
+            "trình diễn"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nhà hát",
+        "source": "chính trị",
+        "targ_word": "sân khấu",
+        "src_word": "quốc hội",
+        "alternatives": "",
+        "all_preds": [
+            "sân khấu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nhà hát",
+        "source": "chính trị",
+        "targ_word": "nhà phê bình",
+        "src_word": "báo chí truyền thông",
+        "alternatives": "tờ quảng cáo",
+        "all_preds": [
+            "nhà phê bình",
+            "tờ quảng cáo"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nhà hát",
+        "source": "chính trị",
+        "targ_word": "khán giả",
+        "src_word": "quần chúng",
+        "alternatives": "",
+        "all_preds": [
+            "khán giả"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "nhà hát",
+        "source": "chính trị",
+        "targ_word": "khán giả",
+        "src_word": "công dân",
+        "alternatives": "",
+        "all_preds": [
+            "khán giả"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "máy móc",
+        "source": "chính trị",
+        "targ_word": "thuật toán",
+        "src_word": "pháp luật",
+        "alternatives": "thủ tục,hướng dẫn,quy trình",
+        "all_preds": [
+            "thuật toán",
+            "thủ tục",
+            "hướng dẫn",
+            "quy trình"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "máy móc",
+        "source": "chính trị",
+        "targ_word": "người điều hành",
+        "src_word": "chủ tịch",
+        "alternatives": "",
+        "all_preds": [
+            "người điều hành"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "máy móc",
+        "source": "chính trị",
+        "targ_word": "dầu",
+        "src_word": "báo chí truyền thông",
+        "alternatives": "nhiên liệu",
+        "all_preds": [
+            "dầu",
+            "nhiên liệu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "máy móc",
+        "source": "chính trị",
+        "targ_word": "dầu",
+        "src_word": "chiến dịch",
+        "alternatives": "nhiên liệu",
+        "all_preds": [
+            "dầu",
+            "nhiên liệu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "máy móc",
+        "source": "chính trị",
+        "targ_word": "dầu",
+        "src_word": "tiền bạc",
+        "alternatives": "nhiên liệu",
+        "all_preds": [
+            "dầu",
+            "nhiên liệu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "máy móc",
+        "source": "chính trị",
+        "targ_word": "sự cố",
+        "src_word": "khủng hoảng",
+        "alternatives": "",
+        "all_preds": [
+            "sự cố"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "máy móc",
+        "source": "chính trị",
+        "targ_word": "rỉ sét",
+        "src_word": "tham nhũng",
+        "alternatives": "",
+        "all_preds": [
+            "rỉ sét"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trò chơi",
+        "source": "kết hôn",
+        "targ_word": "người chơi",
+        "src_word": "vợ chồng",
+        "alternatives": "",
+        "all_preds": [
+            "người chơi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trò chơi",
+        "source": "kết hôn",
+        "targ_word": "sân chơi",
+        "src_word": "nhà",
+        "alternatives": "",
+        "all_preds": [
+            "sân chơi"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trò chơi",
+        "source": "kết hôn",
+        "targ_word": "cuộc thi đấu",
+        "src_word": "cuộc cãi vã",
+        "alternatives": "",
+        "all_preds": [
+            "cuộc thi đấu"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "trò chơi",
+        "source": "kết hôn",
+        "targ_word": "sự đánh bại",
+        "src_word": "ly hôn",
+        "alternatives": "sự mất mát,thất bại",
+        "all_preds": [
+            "sự đánh bại",
+            "sự mất mát",
+            "thất bại"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "việc kinh doanh",
+        "targ_word": "kẻ thù",
+        "src_word": "đối thủ cạnh tranh",
+        "alternatives": "",
+        "all_preds": [
+            "kẻ thù"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "việc kinh doanh",
+        "targ_word": "chiến trường",
+        "src_word": "thị trường",
+        "alternatives": "",
+        "all_preds": [
+            "chiến trường"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "việc kinh doanh",
+        "targ_word": "vũ khí",
+        "src_word": "tiền bạc",
+        "alternatives": "",
+        "all_preds": [
+            "vũ khí"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "việc kinh doanh",
+        "targ_word": "vũ khí",
+        "src_word": "sản phẩm",
+        "alternatives": "",
+        "all_preds": [
+            "vũ khí"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "việc kinh doanh",
+        "targ_word": "vũ khí",
+        "src_word": "luật sư",
+        "alternatives": "lính",
+        "all_preds": [
+            "vũ khí",
+            "lính"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "việc kinh doanh",
+        "targ_word": "lính",
+        "src_word": "người lao động",
+        "alternatives": "",
+        "all_preds": [
+            "lính"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "việc kinh doanh",
+        "targ_word": "chiến tích",
+        "src_word": "thu nhập",
+        "alternatives": "chiến lợi phẩm",
+        "all_preds": [
+            "chiến tích",
+            "chiến lợi phẩm"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "việc kinh doanh",
+        "targ_word": "chiến tích",
+        "src_word": "lợi nhuận",
+        "alternatives": "chiến lợi phẩm",
+        "all_preds": [
+            "chiến tích",
+            "chiến lợi phẩm"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "việc kinh doanh",
+        "targ_word": "chiến tích",
+        "src_word": "khách hàng",
+        "alternatives": "chiến lợi phẩm",
+        "all_preds": [
+            "chiến tích",
+            "chiến lợi phẩm"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "việc kinh doanh",
+        "targ_word": "tướng",
+        "src_word": "giám đốc điều hành",
+        "alternatives": "",
+        "all_preds": [
+            "tướng"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "việc kinh doanh",
+        "targ_word": "quân đội",
+        "src_word": "công ty",
+        "alternatives": "",
+        "all_preds": [
+            "quân đội"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "chiến tranh",
+        "source": "việc kinh doanh",
+        "targ_word": "quân đội",
+        "src_word": "người lao động",
+        "alternatives": "đội quân",
+        "all_preds": [
+            "quân đội",
+            "đội quân"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "bệnh tật",
+        "source": "tội phạm",
+        "targ_word": "vi-rút",
+        "src_word": "kẻ phạm tội",
+        "alternatives": "vi khuẩn,ký sinh trùng,bệnh tật",
+        "all_preds": [
+            "vi-rút",
+            "vi khuẩn",
+            "ký sinh trùng",
+            "bệnh tật"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "bệnh tật",
+        "source": "tội phạm",
+        "targ_word": "sự đánh giá",
+        "src_word": "việc xét xử",
+        "alternatives": "",
+        "all_preds": [
+            "sự đánh giá"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "bệnh tật",
+        "source": "tội phạm",
+        "targ_word": "cách ly",
+        "src_word": "nhà tù",
+        "alternatives": "khu trú",
+        "all_preds": [
+            "cách ly",
+            "khu trú"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "bệnh tật",
+        "source": "tội phạm",
+        "targ_word": "chẩn đoán",
+        "src_word": "lời tuyên án",
+        "alternatives": "",
+        "all_preds": [
+            "chẩn đoán"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "bệnh tật",
+        "source": "tội phạm",
+        "targ_word": "ca phẫu thuật",
+        "src_word": "hình phạt",
+        "alternatives": "chữa bệnh,phương thuốc,thuốc men",
+        "all_preds": [
+            "ca phẫu thuật",
+            "chữa bệnh",
+            "phương thuốc",
+            "thuốc men"
+        ],
+        "analogy_type": "metaphor"
+    },
+    {
+        "target": "bệnh tật",
+        "source": "tội phạm",
+        "targ_word": "bệnh nhân",
+        "src_word": "xã hội",
+        "alternatives": "",
+        "all_preds": [
+            "bệnh nhân"
+        ],
+        "analogy_type": "metaphor"
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "analogy": "Nếu nguyên tử tương ứng với hệ mặt trời, thì hạt nhân tương ứng với ....",
+        "true_preds": "mặt trời",
+        "src_word": "mặt trời",
+        "alternative_preds": "",
+        "analogy_category": "khoa học",
+        "prompt": " Trả lời câu hỏi: Nếu nguyên tử tương ứng với hệ mặt trời, thì hạt nhân tương ứng với ..... Đưa ra đáp án cuối cùng theo cấu trúc “Câu trả lời là …”."
+    },
+    {
+        "id": 2,
+        "analogy": "Nếu ý tưởng tương ứng với đồ ăn, thì hiểu biết tương ứng với ....",
+        "true_preds": "ăn uống, tiêu thụ, tiêu hóa",
+        "src_word": "ăn uống",
+        "alternative_preds": "tiêu thụ, tiêu hóa",
+        "analogy_category": "ẩn dụ",
+        "prompt": " Trả lời câu hỏi: Nếu ý tưởng tương ứng với đồ ăn, thì hiểu biết tương ứng với ..... Đưa ra đáp án cuối cùng theo cấu trúc “Câu trả lời là …”."
+    }
+]

@@ -1,0 +1,251 @@
+{
+    "source_eng": "afraid",
+    "target_eng": "terrified/horrified/scared/stiff/petrified/fearful/panicky",
+    "source_vnm": "sợ",
+    "target_vnm": "sợ khiếp/kinh hãi/hóa đá/cứng đờ/hoảng loạn/sợ hãi/kinh hoàng"
+}{
+    "source_eng": "angry",
+    "target_eng": "furious/enraged/outraged/aggrivated/irate/seething",
+    "source_vnm": "tức giận",
+    "target_vnm": "bực tức/phẫn nộ/tức giận/sôi sục/giận dữ"
+}{
+    "source_eng": "ask",
+    "target_eng": "beg/implore/pray/entreat/supplicate/insist",
+    "source_vnm": "hỏi",
+    "target_vnm": "van nài/khẩn cầu/cầu nguyện/năn nỉ/cầu khẩn/cầu xin"
+}{
+    "source_eng": "bad",
+    "target_eng": "awful/atrocious/abominable/dreadful/painful/terrible/unspeakable",
+    "source_vnm": "xấu",
+    "target_vnm": "tàn bạo/không thể diễn tả được/ghê tởm/đau đớn/khủng khiếp/kinh hoàng"
+}{
+    "source_eng": "boring",
+    "target_eng": "tedious/deadening/dull/ho-hum/irksome/tiresome/wearisome",
+    "source_vnm": "chán nản",
+    "target_vnm": "mệt mỏi/nhạt nhẽo/chán/buồn chán/buồn tẻ/làm tê liệt/tẻ nhạt/khó chịu"
+}{
+    "source_eng": "cat",
+    "target_eng": "lion/tiger/leopard/panther/jaguar",
+    "source_vnm": "con mèo",
+    "target_vnm": "báo đen/báo/báo đốm/hổ/sư tử/báo"
+}{
+    "source_eng": "chuckle",
+    "target_eng": "laugh/guffaw/chortle/guffaw/snicker/snigger/titter/roar",
+    "source_vnm": "cười khúc khích",
+    "target_vnm": "cười/cười lớn/cười khúc khích/gầm rú"
+}{
+    "source_eng": "confused",
+    "target_eng": "lost/bewildered/trapped/desperate",
+    "source_vnm": "bối rối",
+    "target_vnm": "lạc lối/hoang mang/tuyệt vọng/bị mắc kẹt"
+}{
+    "source_eng": "creative",
+    "target_eng": "ingenious/inventive/demiurgic/deviceful/innovational/innovative/innovatory/original/originative",
+    "source_vnm": "sáng tạo",
+    "target_vnm": "thiết bị/siêu sáng tạo/gốc/sáng tạo/khéo léo"
+}{
+    "source_eng": "cry",
+    "target_eng": "scream/shriek/screech/screeching",
+    "source_vnm": "khóc",
+    "target_vnm": "la hét"
+}{
+    "source_eng": "damp",
+    "target_eng": "drenched/dripping/saturated/soaked/soaking/sodden/sopping/soppy/soused/wringing-wet",
+    "source_vnm": "ẩm ướt",
+    "target_vnm": "ngâm/ướt đẫm/ướt/ướt sũng/nhỏ giọt/vắt ướt/bão hòa"
+}{
+    "source_eng": "dinner",
+    "target_eng": "feast/banquet/fiesta",
+    "source_vnm": "bữa tối",
+    "target_vnm": "lễ hội/tiệc"
+}{
+    "source_eng": "dislike",
+    "target_eng": "hate/abhor/detest/loathe/abominate/execrate/contemn/despise/scorn/disdain",
+    "source_vnm": "không thích",
+    "target_vnm": "chê bai/ghê tởm/khinh bỉ/ghét/khinh thường/khinh thị"
+}{
+    "source_eng": "doze",
+    "target_eng": "sleep/slumber",
+    "source_vnm": "ngủ gật",
+    "target_vnm": "ngủ/ngủ gật"
+}{
+    "source_eng": "drizzle",
+    "target_eng": "rain/shower/raifall/deluge",
+    "source_vnm": "mưa phùn",
+    "target_vnm": "mưa rào/mưa/lũ lụt/mưa lớn"
+}{
+    "source_eng": "excited",
+    "target_eng": "agitated/nervous",
+    "source_vnm": "hào hứng",
+    "target_vnm": "bồn chồn/lo lắng/lo/lo âu/hồi hộp"
+}{
+    "source_eng": "faith",
+    "target_eng": "fanatism/fanaticism/zealotry",
+    "source_vnm": "sự tin tưởng",
+    "target_vnm": "sự cuồng tín/sự quá khích/cuồng tín/quá khích"
+}{
+    "source_eng": "giggle",
+    "target_eng": "laugh/guffaw/chortle/guffaw/snicker/snigger/titter/roar",
+    "source_vnm": "cười khúc khích",
+    "target_vnm": "cười/cười lớn/cười khúc khích/gầm rú"
+}{
+    "source_eng": "guilty",
+    "target_eng": "remorseful/sorrowful/unworthy",
+    "source_vnm": "tội lỗi",
+    "target_vnm": "không xứng đáng/buồn bã/hối hận"
+}{
+    "source_eng": "happy",
+    "target_eng": "ecstatic/enraptured/rapturous/rapt/rhapsodic",
+    "source_vnm": "vui mừng",
+    "target_vnm": "hết sức phấn khích/vui sướng tột độ/hết sức say mê/sung sướng"
+}{
+    "source_eng": "house",
+    "target_eng": "palace/castle",
+    "source_vnm": "căn nhà",
+    "target_vnm": "lâu đài/cung điện"
+}{
+    "source_eng": "hungry",
+    "target_eng": "starving/famished/peckish/ravenous/starved",
+    "source_vnm": "đói bụng",
+    "target_vnm": "đói bụng/đói/đói khát"
+}{
+    "source_eng": "indulge",
+    "target_eng": "pamper/spoil/coddle",
+    "source_vnm": "nuông chiều",
+    "target_vnm": "chiều chuộng/nuông chiều"
+}{
+    "source_eng": "interesting",
+    "target_eng": "exciting/exhilarant/exhilarating/exhilarative/eye-popping/inspiring/intoxicating/rousing/stimulating/stirring/arresting/interesting/intriguing/moving/provocative/heady/thrilling",
+    "source_vnm": "hấp dẫn",
+    "target_vnm": "lôi cuốn/hấp dẫn/làm mắt mở to/gây phấn khích/khuấy động/bắt giữ/say sưa/thú vị/gây say/truyền cảm hứng/phấn khích/gây xúc động/gây kích thích/bắt mắt/cảm động/gây tò mò/kích thích"
+}{
+    "source_eng": "irritate",
+    "target_eng": "enrage/incense/infuriate/ire/mad/madden/steam/umbrage",
+    "source_vnm": "làm phiền",
+    "target_vnm": "nổi giận/làm tức giận/bực tức/điên tiết/giận dữ/bực bội"
+}{
+    "source_eng": "jog",
+    "target_eng": "run/scarper/flee/fly",
+    "source_vnm": "chạy bộ",
+    "target_vnm": "bay/chạy"
+}{
+    "source_eng": "lake",
+    "target_eng": "sea/ocean",
+    "source_vnm": "hồ",
+    "target_vnm": "biển/đại dương"
+}{
+    "source_eng": "like",
+    "target_eng": "love/care/fond/crush/infatuate",
+    "source_vnm": "giống",
+    "target_vnm": "say mê/phải lòng/quan tâm/yêu/thích"
+}{
+    "source_eng": "love",
+    "target_eng": "adore/fetishize/idolize/idolise/worship/hero-worship/revere",
+    "source_vnm": "yêu",
+    "target_vnm": "tôn kính/thần tượng hóa/tôn thờ/thờ phượng/thờ phượng anh hùng"
+}{
+    "source_eng": "monkey",
+    "target_eng": "gorilla",
+    "source_vnm": "con khỉ",
+    "target_vnm": "khỉ đột"
+}{
+    "source_eng": "nap",
+    "target_eng": "sleep/slumber",
+    "source_vnm": "ngủ trưa",
+    "target_vnm": "ngủ/ngủ gật"
+}{
+    "source_eng": "necessary",
+    "target_eng": "essential/indispensable/vital/required",
+    "source_vnm": "cần thiết",
+    "target_vnm": "quan trọng/cần thiết/thiết yếu/không thể thiếu"
+}{
+    "source_eng": "opposed",
+    "target_eng": "averse/antipathetic/antipathetical/indisposed/loath/loth",
+    "source_vnm": "phản đối",
+    "target_vnm": "ghét bỏ/không thích/ghét/phản cảm"
+}{
+    "source_eng": "pain",
+    "target_eng": "torment/torture/agony",
+    "source_vnm": "nỗi đau",
+    "target_vnm": "tra tấn/sự dày vò/đau đớn"
+}{
+    "source_eng": "pony",
+    "target_eng": "horse",
+    "source_vnm": "ngựa con",
+    "target_vnm": "ngựa"
+}{
+    "source_eng": "poorly",
+    "target_eng": "afflicted/sick/ill/stricken",
+    "source_vnm": "kém",
+    "target_vnm": "bị đau đớn/ốm/ốm đau"
+}{
+    "source_eng": "rain",
+    "target_eng": "deluge/shower",
+    "source_vnm": "cơn mưa",
+    "target_vnm": "mưa rào/trận mưa rào"
+}{
+    "source_eng": "sad",
+    "target_eng": "desparate/despondent/despairing/desponding/forlorn/hopeless/melancholy",
+    "source_vnm": "buồn",
+    "target_vnm": "buồn bã/tuyệt vọng/vô vọng/chán nản"
+}{
+    "source_eng": "sea",
+    "target_eng": "ocean",
+    "source_vnm": "biển",
+    "target_vnm": "đại dương"
+}{
+    "source_eng": "snack",
+    "target_eng": "meal/eat",
+    "source_vnm": "đồ ăn vặt",
+    "target_vnm": "ăn/bữa ăn"
+}{
+    "source_eng": "sniffles",
+    "target_eng": "pneumonia",
+    "source_vnm": "hắt hơi",
+    "target_vnm": "viêm phổi"
+}{
+    "source_eng": "soon",
+    "target_eng": "immediately/promptly/straightaway",
+    "source_vnm": "sớm",
+    "target_vnm": "ngay lập tức/nhanh chóng"
+}{
+    "source_eng": "strong",
+    "target_eng": "powerful/forceful/super/potent",
+    "source_vnm": "mạnh",
+    "target_vnm": "có năng lực/siêu việt/mạnh mẽ"
+}{
+    "source_eng": "tasty",
+    "target_eng": "delicious/delectable/luscious/pleasant-tasting/scrumptious/toothsome/yummy/mouth-watering/ambrosial/heavenly",
+    "source_vnm": "ngon",
+    "target_vnm": "mềm mại/ngon miệng/ngon tuyệt/ngon/vị ngon/thơm ngon tuyệt vời/thơm ngon"
+}{
+    "source_eng": "tired",
+    "target_eng": "exhausted/drained",
+    "source_vnm": "mệt",
+    "target_vnm": "kiệt sức/cạn kiệt"
+}{
+    "source_eng": "unfortunate",
+    "target_eng": "tragic/woeful/grievous/wretched/miserable/awful/lamentable/regrettable/desperate/hopeless/disastrous",
+    "source_vnm": "không may",
+    "target_vnm": "thảm họa/bi thảm/tiếc nuối/tuyệt vọng/đáng thương/khốn khổ/khủng khiếp/thương tâm/đáng tiếc/vô vọng/đau buồn/khốn nạn"
+}{
+    "source_eng": "unhappy",
+    "target_eng": "miserable/suffering/wretched",
+    "source_vnm": "không vui",
+    "target_vnm": "khốn khổ/đau khổ"
+}{
+    "source_eng": "want",
+    "target_eng": "crave/hunger/thirst/starve/lust",
+    "source_vnm": "muốn",
+    "target_vnm": "đói/thèm khát/khát/ham muốn"
+}{
+    "source_eng": "warm",
+    "target_eng": "hot/fiery/flaming/heated/red-hot/sizzling/sensual/sultry/torrid/white-hot",
+    "source_vnm": "ấm",
+    "target_vnm": "rực lửa/nóng đỏ/bốc lửa/nóng rực/gợi cảm/nóng ran/nóng bỏng/nóng/nóng trắng"
+}{
+    "source_eng": "well",
+    "target_eng": "flourishing/robust/booming/prospering/prosperous/thriving",
+    "source_vnm": "tốt",
+    "target_vnm": "thịnh vượng/mạnh mẽ/phát triển mạnh mẽ/bùng nổ/phát đạt"
+}

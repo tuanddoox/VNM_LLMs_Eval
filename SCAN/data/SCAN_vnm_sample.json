@@ -1,0 +1,20 @@
+[
+    {
+        "target": "nguyên tử",
+        "source": "hệ mặt trời",
+        "targ_word": "hạt nhân",
+        "src_word": "mặt trời",
+        "alternatives": "",
+        "all_preds": "mặt trời",
+        "analogy_type": "khoa học"
+    },
+    {
+        "target": "ý tưởng",
+        "source": "đồ ăn",
+        "targ_word": "hiểu biết",
+        "src_word": "ăn uống",
+        "alternatives": "tiêu thụ, tiêu hóa",
+        "all_preds": "ăn uống, tiêu thụ, tiêu hóa",
+        "analogy_type": "ẩn dụ"
+    }
+]

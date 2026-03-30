@@ -1,0 +1,251 @@
+{
+    "source_eng": "acrobat",
+    "target_eng": "troupe",
+    "source_vnm": "người nhào lộn",
+    "target_vnm": "đoàn kịch"
+}{
+    "source_eng": "antelope",
+    "target_eng": "herd",
+    "source_vnm": "linh dương",
+    "target_vnm": "bầy đàn"
+}{
+    "source_eng": "bee",
+    "target_eng": "swarm/hive/colony/drift/cast/nest/rabble/stand",
+    "source_vnm": "con ong",
+    "target_vnm": "bầy/tổ ong/tổ/bầy đàn/làm tổ/đổ ra/đám đông/đàn"
+}{
+    "source_eng": "bird",
+    "target_eng": "flock",
+    "source_vnm": "chim",
+    "target_vnm": "đàn"
+}{
+    "source_eng": "book",
+    "target_eng": "library/shelf/collection/accounting/accounting system/method of accounting",
+    "source_vnm": "sách",
+    "target_vnm": "hệ thống kế toán/phương pháp kế toán/kệ/kế toán/bộ sưu tập/sưu tầm/thư viện"
+}{
+    "source_eng": "calf",
+    "target_eng": "cattle/herd",
+    "source_vnm": "bê",
+    "target_vnm": "gia súc/bầy đàn/bầy"
+}{
+    "source_eng": "car",
+    "target_eng": "train/procession",
+    "source_vnm": "xe hơi",
+    "target_vnm": "đoàn tàu/đoàn diễu hành/đám rước"
+}{
+    "source_eng": "cat",
+    "target_eng": "clowder/glaring/clutter/pounce",
+    "source_vnm": "con mèo",
+    "target_vnm": "đông đúc/vồ mồi/lộn xộn/ồn ào/vồ chụp/vồ"
+}{
+    "source_eng": "cattle",
+    "target_eng": "herd",
+    "source_vnm": "gia súc",
+    "target_vnm": "bầy đàn"
+}{
+    "source_eng": "christian",
+    "target_eng": "congregation/church/parish",
+    "source_vnm": "người theo đạo thiên chúa",
+    "target_vnm": "nhà thờ/giáo xứ/giáo đoàn"
+}{
+    "source_eng": "citizen",
+    "target_eng": "citizenry/country/state",
+    "source_vnm": "công dân",
+    "target_vnm": "tiểu bang/công dân/đất nước/bang/quốc gia"
+}{
+    "source_eng": "college",
+    "target_eng": "university",
+    "source_vnm": "trường cao đẳng",
+    "target_vnm": "trường đại học/trường"
+}{
+    "source_eng": "county",
+    "target_eng": "state/country",
+    "source_vnm": "quận",
+    "target_vnm": "quốc gia/tiểu bang"
+}{
+    "source_eng": "cow",
+    "target_eng": "herd",
+    "source_vnm": "con bò",
+    "target_vnm": "bầy đàn"
+}{
+    "source_eng": "crow",
+    "target_eng": "murder",
+    "source_vnm": "con quạ",
+    "target_vnm": "giết người"
+}{
+    "source_eng": "division",
+    "target_eng": "company/business/platoon/battle group",
+    "source_vnm": "phân công",
+    "target_vnm": "nhóm chiến đấu/doanh nghiệp/trung đội/công ty"
+}{
+    "source_eng": "elephant",
+    "target_eng": "herd",
+    "source_vnm": "con voi",
+    "target_vnm": "bầy đàn/bầy"
+}{
+    "source_eng": "employee",
+    "target_eng": "staff/company",
+    "source_vnm": "người lao động",
+    "target_vnm": "công ty/nhân viên"
+}{
+    "source_eng": "fish",
+    "target_eng": "school",
+    "source_vnm": "cá",
+    "target_vnm": "trường học"
+}{
+    "source_eng": "flower",
+    "target_eng": "bouquet/bunch",
+    "source_vnm": "hoa",
+    "target_vnm": "bó hoa/bó"
+}{
+    "source_eng": "galaxy",
+    "target_eng": "universe",
+    "source_vnm": "thiên hà",
+    "target_vnm": "vũ trụ"
+}{
+    "source_eng": "goose",
+    "target_eng": "gaggle",
+    "source_vnm": "ngỗng",
+    "target_vnm": "đàn chen chúc/đàn"
+}{
+    "source_eng": "juror",
+    "target_eng": "jury",
+    "source_vnm": "bồi thẩm đoàn viên",
+    "target_vnm": "bồi thẩm đoàn"
+}{
+    "source_eng": "kitten",
+    "target_eng": "litter",
+    "source_vnm": "mèo con",
+    "target_vnm": "lứa/lứa đẻ"
+}{
+    "source_eng": "letter",
+    "target_eng": "alphabet",
+    "source_vnm": "thư",
+    "target_vnm": "bảng chữ cái"
+}{
+    "source_eng": "lion",
+    "target_eng": "pride",
+    "source_vnm": "con sư tử",
+    "target_vnm": "kiêu hãnh"
+}{
+    "source_eng": "listener",
+    "target_eng": "audience",
+    "source_vnm": "người nghe",
+    "target_vnm": "khán giả"
+}{
+    "source_eng": "member",
+    "target_eng": "club/team/group/band/community",
+    "source_vnm": "thành viên",
+    "target_vnm": "nhóm/ban nhạc/cộng đồng/đội/câu lạc bộ"
+}{
+    "source_eng": "musician",
+    "target_eng": "orchestra/band",
+    "source_vnm": "nhạc sĩ",
+    "target_vnm": "ban nhạc/dàn nhạc"
+}{
+    "source_eng": "nomad",
+    "target_eng": "horde",
+    "source_vnm": "dân du mục",
+    "target_vnm": "bầy đàn"
+}{
+    "source_eng": "page",
+    "target_eng": "book/notebook/website/web-site",
+    "source_vnm": "trang",
+    "target_vnm": "sách/trang web/sổ tay"
+}{
+    "source_eng": "parishioner",
+    "target_eng": "parish/church",
+    "source_vnm": "giáo dân",
+    "target_vnm": "nhà thờ/giáo xứ"
+}{
+    "source_eng": "person",
+    "target_eng": "society/company/party/world",
+    "source_vnm": "người",
+    "target_vnm": "bữa tiệc/xã hội/công ty/thế giới"
+}{
+    "source_eng": "photo",
+    "target_eng": "album/collection/library",
+    "source_vnm": "ảnh",
+    "target_vnm": "thư viện/bộ sưu tập/album"
+}{
+    "source_eng": "player",
+    "target_eng": "team/group/orchestra",
+    "source_vnm": "người chơi",
+    "target_vnm": "đội/nhóm/dàn nhạc"
+}{
+    "source_eng": "policeman",
+    "target_eng": "police",
+    "source_vnm": "cảnh sát viên",
+    "target_vnm": "cảnh sát"
+}{
+    "source_eng": "secretary",
+    "target_eng": "staff",
+    "source_vnm": "thư ký",
+    "target_vnm": "nhân viên"
+}{
+    "source_eng": "senator",
+    "target_eng": "senate/house",
+    "source_vnm": "thượng nghị sĩ",
+    "target_vnm": "viện/hạ viện"
+}{
+    "source_eng": "sheep",
+    "target_eng": "flock",
+    "source_vnm": "con cừu",
+    "target_vnm": "đàn"
+}{
+    "source_eng": "shrub",
+    "target_eng": "shrubbery",
+    "source_vnm": "cây bụi",
+    "target_vnm": "cây dâu"
+}{
+    "source_eng": "singer",
+    "target_eng": "choir/band/duo/trio/quartet",
+    "source_vnm": "ca sĩ",
+    "target_vnm": "ban nhạc/tam ca/song ca/tứ ca/hợp xướng"
+}{
+    "source_eng": "soldier",
+    "target_eng": "army/unit/division/troop",
+    "source_vnm": "lính",
+    "target_vnm": "đơn vị/binh đoàn/sư đoàn/quân đội"
+}{
+    "source_eng": "song",
+    "target_eng": "album/collection/antology/library",
+    "source_vnm": "bài hát",
+    "target_vnm": "tuyển tập/thư viện/bộ sưu tập/album"
+}{
+    "source_eng": "spouse",
+    "target_eng": "couple/relationship/family",
+    "source_vnm": "vợ chồng",
+    "target_vnm": "cặp đôi/gia đình/mối quan hệ"
+}{
+    "source_eng": "star",
+    "target_eng": "constellation/galaxy",
+    "source_vnm": "ngôi sao",
+    "target_vnm": "chòm sao/thiên hà"
+}{
+    "source_eng": "state",
+    "target_eng": "country/province",
+    "source_vnm": "tiểu bang",
+    "target_vnm": "tỉnh/quốc gia"
+}{
+    "source_eng": "student",
+    "target_eng": "class/school",
+    "source_vnm": "học sinh",
+    "target_vnm": "trường/lớp"
+}{
+    "source_eng": "tree",
+    "target_eng": "forest/wood/grove",
+    "source_vnm": "cây",
+    "target_vnm": "rừng nhỏ/gỗ/rừng"
+}{
+    "source_eng": "wolf",
+    "target_eng": "pack",
+    "source_vnm": "sói",
+    "target_vnm": "đóng gói"
+}{
+    "source_eng": "word",
+    "target_eng": "paragraph/sentence/text",
+    "source_vnm": "từ",
+    "target_vnm": "đoạn văn/câu/văn bản"
+}

@@ -1,0 +1,4087 @@
+{
+    "id": 1,
+    "analogy": "Nếu nguyên tử tương ứng với hệ mặt trời, thì hạt nhân tương ứng với ...?.",
+    "true_preds": [
+        "mặt trời"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu nguyên tử tương ứng với hệ mặt trời, thì hạt nhân tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Mặt trời"
+}
+{
+    "id": 2,
+    "analogy": "Nếu nguyên tử tương ứng với hệ mặt trời, thì hạt electron tương ứng với ...?.",
+    "true_preds": [
+        "hành tinh"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu nguyên tử tương ứng với hệ mặt trời, thì hạt electron tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Mặt Trời"
+}
+{
+    "id": 3,
+    "analogy": "Nếu nguyên tử tương ứng với hệ mặt trời, thì điện tích tương ứng với ...?.",
+    "true_preds": [
+        "khối lượng"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu nguyên tử tương ứng với hệ mặt trời, thì điện tích tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Mặt trời"
+}
+{
+    "id": 4,
+    "analogy": "Nếu nguyên tử tương ứng với hệ mặt trời, thì điện từ học tương ứng với ...?.",
+    "true_preds": [
+        "trọng lực"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu nguyên tử tương ứng với hệ mặt trời, thì điện từ học tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Mặt Trời"
+}
+{
+    "id": 5,
+    "analogy": "Nếu truyền nhiệt tương ứng với dòng nước chảy, thì sự truyền tương ứng với ...?.",
+    "true_preds": [
+        "sự chảy"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu truyền nhiệt tương ứng với dòng nước chảy, thì sự truyền tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  dòng điện"
+}
+{
+    "id": 6,
+    "analogy": "Nếu truyền nhiệt tương ứng với dòng nước chảy, thì nhiệt độ tương ứng với ...?.",
+    "true_preds": [
+        "áp lực",
+        "áp suất"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu truyền nhiệt tương ứng với dòng nước chảy, thì nhiệt độ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  dòng nước chảy"
+}
+{
+    "id": 7,
+    "analogy": "Nếu truyền nhiệt tương ứng với dòng nước chảy, thì lò đốt tương ứng với ...?.",
+    "true_preds": [
+        "tháp nước"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu truyền nhiệt tương ứng với dòng nước chảy, thì lò đốt tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  dòng điện"
+}
+{
+    "id": 8,
+    "analogy": "Nếu truyền nhiệt tương ứng với dòng nước chảy, thì ấm đun nước tương ứng với ...?.",
+    "true_preds": [
+        "cái xô"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu truyền nhiệt tương ứng với dòng nước chảy, thì ấm đun nước tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  dòng điện"
+}
+{
+    "id": 9,
+    "analogy": "Nếu truyền nhiệt tương ứng với dòng nước chảy, thì làm nóng tương ứng với ...?.",
+    "true_preds": [
+        "làm đầy"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu truyền nhiệt tương ứng với dòng nước chảy, thì làm nóng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  dòng điện"
+}
+{
+    "id": 10,
+    "analogy": "Nếu truyền nhiệt tương ứng với dòng nước chảy, thì làm mát tương ứng với ...?.",
+    "true_preds": [
+        "làm rỗng"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu truyền nhiệt tương ứng với dòng nước chảy, thì làm mát tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  dòng điện"
+}
+{
+    "id": 11,
+    "analogy": "Nếu truyền nhiệt tương ứng với dòng nước chảy, thì nhiệt động lực học tương ứng với ...?.",
+    "true_preds": [
+        "thủy động lực học"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu truyền nhiệt tương ứng với dòng nước chảy, thì nhiệt động lực học tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  dòng nước chảy"
+}
+{
+    "id": 12,
+    "analogy": "Nếu âm thanh tương ứng với sóng, thì bức tường tương ứng với ...?.",
+    "true_preds": [
+        "bờ biển"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu âm thanh tương ứng với sóng, thì bức tường tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sóng"
+}
+{
+    "id": 13,
+    "analogy": "Nếu âm thanh tương ứng với sóng, thì sự vang tương ứng với ...?.",
+    "true_preds": [
+        "sự phản xạ"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu âm thanh tương ứng với sóng, thì sự vang tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự vang là gì?"
+}
+{
+    "id": 14,
+    "analogy": "Nếu âm thanh tương ứng với sóng, thì không khí tương ứng với ...?.",
+    "true_preds": [
+        "nước"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu âm thanh tương ứng với sóng, thì không khí tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sóng"
+}
+{
+    "id": 15,
+    "analogy": "Nếu âm thanh tương ứng với sóng, thì sự cách âm tương ứng với ...?.",
+    "true_preds": [
+        "đê chắn sóng",
+        "sự chắn sóng"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu âm thanh tương ứng với sóng, thì sự cách âm tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sóng"
+}
+{
+    "id": 16,
+    "analogy": "Nếu âm thanh tương ứng với sóng, thì to tương ứng với ...?.",
+    "true_preds": [
+        "mạnh",
+        "dữ dội"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu âm thanh tương ứng với sóng, thì to tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  cao"
+}
+{
+    "id": 17,
+    "analogy": "Nếu âm thanh tương ứng với sóng, thì im lặng tương ứng với ...?.",
+    "true_preds": [
+        "điềm tĩnh"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu âm thanh tương ứng với sóng, thì im lặng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sóng"
+}
+{
+    "id": 18,
+    "analogy": "Nếu âm thanh tương ứng với sóng, thì sự dao động tương ứng với ...?.",
+    "true_preds": [
+        "sự vỗ",
+        "sự đập"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu âm thanh tương ứng với sóng, thì sự dao động tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự dao động tương ứng với tần số của sóng"
+}
+{
+    "id": 19,
+    "analogy": "Nếu sự hô hấp tương ứng với sự đốt cháy, thì động vật tương ứng với ...?.",
+    "true_preds": [
+        "ngọn lửa",
+        "lửa"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu sự hô hấp tương ứng với sự đốt cháy, thì động vật tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự hô hấp"
+}
+{
+    "id": 20,
+    "analogy": "Nếu sự hô hấp tương ứng với sự đốt cháy, thì đồ ăn tương ứng với ...?.",
+    "true_preds": [
+        "nhiên liệu"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu sự hô hấp tương ứng với sự đốt cháy, thì đồ ăn tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự hô hấp tương ứng với sự đốt cháy"
+}
+{
+    "id": 21,
+    "analogy": "Nếu sự hô hấp tương ứng với sự đốt cháy, thì sự thở tương ứng với ...?.",
+    "true_preds": [
+        "sự đốt",
+        "đốt cháy",
+        "sự đốt cháy"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu sự hô hấp tương ứng với sự đốt cháy, thì sự thở tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự đốt cháy"
+}
+{
+    "id": 22,
+    "analogy": "Nếu sự hô hấp tương ứng với sự đốt cháy, thì đang sống tương ứng với ...?.",
+    "true_preds": [
+        "nóng",
+        "hừng hực"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu sự hô hấp tương ứng với sự đốt cháy, thì đang sống tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự hô hấp tương ứng với sự đốt cháy, thì đang sống tương ứng với sự sống."
+}
+{
+    "id": 23,
+    "analogy": "Nếu sự hô hấp tương ứng với sự đốt cháy, thì mạnh mẽ tương ứng với ...?.",
+    "true_preds": [
+        "mãnh liệt"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu sự hô hấp tương ứng với sự đốt cháy, thì mạnh mẽ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  mạnh mẽ tương ứng với sự đốt cháy"
+}
+{
+    "id": 24,
+    "analogy": "Nếu ánh sáng tương ứng với âm thanh, thì màu đỏ tương ứng với ...?.",
+    "true_preds": [
+        "thấp"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu ánh sáng tương ứng với âm thanh, thì màu đỏ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  âm thanh mạnh"
+}
+{
+    "id": 25,
+    "analogy": "Nếu ánh sáng tương ứng với âm thanh, thì màu tím tương ứng với ...?.",
+    "true_preds": [
+        "cao"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu ánh sáng tương ứng với âm thanh, thì màu tím tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  màu tím"
+}
+{
+    "id": 26,
+    "analogy": "Nếu ánh sáng tương ứng với âm thanh, thì sự phản xạ tương ứng với ...?.",
+    "true_preds": [
+        "sự vang",
+        "tiếng vang"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu ánh sáng tương ứng với âm thanh, thì sự phản xạ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự phản xạ"
+}
+{
+    "id": 27,
+    "analogy": "Nếu ánh sáng tương ứng với âm thanh, thì sáng tương ứng với ...?.",
+    "true_preds": [
+        "ồn ào"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu ánh sáng tương ứng với âm thanh, thì sáng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  âm thanh"
+}
+{
+    "id": 28,
+    "analogy": "Nếu ánh sáng tương ứng với âm thanh, thì mờ tương ứng với ...?.",
+    "true_preds": [
+        "im lặng",
+        "yên lặng",
+        "yên tĩnh"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu ánh sáng tương ứng với âm thanh, thì mờ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  âm thanh"
+}
+{
+    "id": 29,
+    "analogy": "Nếu ánh sáng tương ứng với âm thanh, thì ống kính tương ứng với ...?.",
+    "true_preds": [
+        "còi",
+        "cái còi"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu ánh sáng tương ứng với âm thanh, thì ống kính tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  âm thanh"
+}
+{
+    "id": 30,
+    "analogy": "Nếu hành tinh tương ứng với vật phóng đi, thì quỹ đạo tương ứng với ...?.",
+    "true_preds": [
+        "đường đi",
+        "quỹ đạo"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu hành tinh tương ứng với vật phóng đi, thì quỹ đạo tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  vật phóng đi"
+}
+{
+    "id": 31,
+    "analogy": "Nếu hành tinh tương ứng với vật phóng đi, thì mặt trời tương ứng với ...?.",
+    "true_preds": [
+        "trái đất"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu hành tinh tương ứng với vật phóng đi, thì mặt trời tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  vật phóng đi"
+}
+{
+    "id": 32,
+    "analogy": "Nếu hành tinh tương ứng với vật phóng đi, thì hình elip tương ứng với ...?.",
+    "true_preds": [
+        "hình parabol"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu hành tinh tương ứng với vật phóng đi, thì hình elip tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  vật phóng đi"
+}
+{
+    "id": 33,
+    "analogy": "Nếu hành tinh tương ứng với vật phóng đi, thì không gian tương ứng với ...?.",
+    "true_preds": [
+        "không trung"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu hành tinh tương ứng với vật phóng đi, thì không gian tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  không gian"
+}
+{
+    "id": 34,
+    "analogy": "Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì giống loài tương ứng với ...?.",
+    "true_preds": [
+        "giống loài",
+        "giống"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì giống loài tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  giống loài tương ứng với sự chọn lọc nhân tạo"
+}
+{
+    "id": 35,
+    "analogy": "Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì cạnh tranh trong tự nhiên tương ứng với ...?.",
+    "true_preds": [
+        "lựa chọn",
+        "lựa chọn nhân tạo",
+        "chọn lựa",
+        "sự chọn lựa"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì cạnh tranh trong tự nhiên tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự cạnh tranh trong tự nhiên tương ứng với sự cạnh tranh trong nhân tạo"
+}
+{
+    "id": 36,
+    "analogy": "Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì sự thích nghi tương ứng với ...?.",
+    "true_preds": [
+        "sự phù hợp"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì sự thích nghi tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự thích nghi"
+}
+{
+    "id": 37,
+    "analogy": "Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì tự nhiên tương ứng với ...?.",
+    "true_preds": [
+        "nhân tạo"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì tự nhiên tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  nhân tạo"
+}
+{
+    "id": 38,
+    "analogy": "Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì sự thích hợp tương ứng với ...?.",
+    "true_preds": [
+        "sự phổ biến"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì sự thích hợp tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự thích hợp tương ứng với sự chọn lọc nhân tạo"
+}
+{
+    "id": 39,
+    "analogy": "Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì giao phối tương ứng với ...?.",
+    "true_preds": [
+        "gây giống",
+        "sự gây giống"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì giao phối tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự chọn lọc nhân tạo"
+}
+{
+    "id": 40,
+    "analogy": "Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì hoang dã tương ứng với ...?.",
+    "true_preds": [
+        "đã thuần hóa",
+        "thuần hoá"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu sự chọn lọc tự nhiên tương ứng với sự chọn lọc nhân tạo, thì hoang dã tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hoang dã tương ứng với sự chọn lọc nhân tạo"
+}
+{
+    "id": 41,
+    "analogy": "Nếu phân tử khí tương ứng với quả bóng bi-a, thì phân tử tương ứng với ...?.",
+    "true_preds": [
+        "quả bóng"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu phân tử khí tương ứng với quả bóng bi-a, thì phân tử tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  bóng bi-a"
+}
+{
+    "id": 42,
+    "analogy": "Nếu phân tử khí tương ứng với quả bóng bi-a, thì khí tương ứng với ...?.",
+    "true_preds": [
+        "bi-a"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu phân tử khí tương ứng với quả bóng bi-a, thì khí tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Quả bóng bi-a"
+}
+{
+    "id": 43,
+    "analogy": "Nếu phân tử khí tương ứng với quả bóng bi-a, thì nhiệt độ tương ứng với ...?.",
+    "true_preds": [
+        "tốc độ"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu phân tử khí tương ứng với quả bóng bi-a, thì nhiệt độ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Nhiệt độ tương ứng với áp suất"
+}
+{
+    "id": 44,
+    "analogy": "Nếu phân tử khí tương ứng với quả bóng bi-a, thì bình chứa tương ứng với ...?.",
+    "true_preds": [
+        "bàn",
+        "cái bàn"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu phân tử khí tương ứng với quả bóng bi-a, thì bình chứa tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  bể chứa"
+}
+{
+    "id": 45,
+    "analogy": "Nếu phân tử khí tương ứng với quả bóng bi-a, thì sự ép tương ứng với ...?.",
+    "true_preds": [
+        "sự nảy",
+        "nảy",
+        "sự nảy lên"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu phân tử khí tương ứng với quả bóng bi-a, thì sự ép tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự ép tương ứng với áp suất"
+}
+{
+    "id": 46,
+    "analogy": "Nếu phân tử khí tương ứng với quả bóng bi-a, thì lạnh tương ứng với ...?.",
+    "true_preds": [
+        "chậm"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu phân tử khí tương ứng với quả bóng bi-a, thì lạnh tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  bóng bi-a"
+}
+{
+    "id": 47,
+    "analogy": "Nếu phân tử khí tương ứng với quả bóng bi-a, thì nóng tương ứng với ...?.",
+    "true_preds": [
+        "nhanh"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu phân tử khí tương ứng với quả bóng bi-a, thì nóng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  nhiệt độ"
+}
+{
+    "id": 48,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì suy nghĩ tương ứng với ...?.",
+    "true_preds": [
+        "xử lý"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì suy nghĩ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  máy tính"
+}
+{
+    "id": 49,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì sự quên tương ứng với ...?.",
+    "true_preds": [
+        "sự xoá"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì sự quên tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  quên"
+}
+{
+    "id": 50,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì ghi nhớ tương ứng với ...?.",
+    "true_preds": [
+        "viết"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì ghi nhớ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  ghi nhớ"
+}
+{
+    "id": 51,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì nhớ tương ứng với ...?.",
+    "true_preds": [
+        "đọc"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì nhớ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  nhớ tương ứng với... bộ nhớ"
+}
+{
+    "id": 52,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì ký ức tương ứng với ...?.",
+    "true_preds": [
+        "bộ nhớ",
+        "dữ liệu"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì ký ức tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chữ cái"
+}
+{
+    "id": 53,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì cơ bắp tương ứng với ...?.",
+    "true_preds": [
+        "đầu ra"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì cơ bắp tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Máy tính"
+}
+{
+    "id": 54,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì giác quan tương ứng với ...?.",
+    "true_preds": [
+        "đầu vào"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì giác quan tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  máy tính"
+}
+{
+    "id": 55,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì sai lầm tương ứng với ...?.",
+    "true_preds": [
+        "lỗi"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì sai lầm tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sai lầm"
+}
+{
+    "id": 56,
+    "analogy": "Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì vi khuẩn tương ứng với ...?.",
+    "true_preds": [
+        "máy đánh bạc"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì vi khuẩn tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  máy đánh bạc"
+}
+{
+    "id": 57,
+    "analogy": "Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì gen tương ứng với ...?.",
+    "true_preds": [
+        "cuộn",
+        "guồng",
+        "ống"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì gen tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự đột biến vi khuẩn"
+}
+{
+    "id": 58,
+    "analogy": "Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì sự đột biến tương ứng với ...?.",
+    "true_preds": [
+        "sự quay"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì sự đột biến tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự đột biến tương ứng với máy đánh bạc"
+}
+{
+    "id": 59,
+    "analogy": "Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì sinh sản tương ứng với ...?.",
+    "true_preds": [
+        "chiến thắng"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì sinh sản tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự phân tách"
+}
+{
+    "id": 60,
+    "analogy": "Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì chết tương ứng với ...?.",
+    "true_preds": [
+        "thua",
+        "sự thua",
+        "thua cuộc",
+        "sự thua cuộc"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu sự đột biến vi khuẩn tương ứng với máy đánh bạc, thì chết tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chết tương ứng với ...?"
+}
+{
+    "id": 61,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì người tranh luận tương ứng với ...?.",
+    "true_preds": [
+        "lính"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì người tranh luận tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 62,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì sự bác bỏ tương ứng với ...?.",
+    "true_preds": [
+        "sự hủy hoại",
+        "sự phá huỷ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì sự bác bỏ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự bác bỏ tương ứng với chiến tranh"
+}
+{
+    "id": 63,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì sự lập luận tương ứng với ...?.",
+    "true_preds": [
+        "sự chiến đấu",
+        "sự đấu tranh"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì sự lập luận tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 64,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì sự chấp nhận tương ứng với ...?.",
+    "true_preds": [
+        "thất bại",
+        "sự thất bại"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì sự chấp nhận tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự chấp nhận tương ứng với chiến tranh"
+}
+{
+    "id": 65,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì sự chỉ trích tương ứng với ...?.",
+    "true_preds": [
+        "tấn công",
+        "sự tấn công"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì sự chỉ trích tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 66,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì lý luận tương ứng với ...?.",
+    "true_preds": [
+        "vũ khí"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì lý luận tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  với hòa bình"
+}
+{
+    "id": 67,
+    "analogy": "Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì người tin tưởng tương ứng với ...?.",
+    "true_preds": [
+        "người mua"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì người tin tưởng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  người mua hàng"
+}
+{
+    "id": 68,
+    "analogy": "Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì niềm tin tương ứng với ...?.",
+    "true_preds": [
+        "hàng hóa"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì niềm tin tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  mua một mặt hàng"
+}
+{
+    "id": 69,
+    "analogy": "Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì chấp nhận tương ứng với ...?.",
+    "true_preds": [
+        "mua"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì chấp nhận tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  việc mua một mặt hàng"
+}
+{
+    "id": 70,
+    "analogy": "Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì sự tán thành tương ứng với ...?.",
+    "true_preds": [
+        "sự bán"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì sự tán thành tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  việc mua một mặt hàng"
+}
+{
+    "id": 71,
+    "analogy": "Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì sự từ chối tương ứng với ...?.",
+    "true_preds": [
+        "sự trả",
+        "sự trả lại"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì sự từ chối tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  việc bán hàng"
+}
+{
+    "id": 72,
+    "analogy": "Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì đúng đắn tương ứng với ...?.",
+    "true_preds": [
+        "có giá",
+        "đáng giá",
+        "có giá trị"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì đúng đắn tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  đúng đắn tương ứng với sự mua bán"
+}
+{
+    "id": 73,
+    "analogy": "Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì sai tương ứng với ...?.",
+    "true_preds": [
+        "vô giá trị",
+        "không có giá trị"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc chấp nhận một niềm tin tương ứng với việc mua một mặt hàng, thì sai tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sai trái"
+}
+{
+    "id": 74,
+    "analogy": "Nếu lý do cho một lý thuyết tương ứng với nền móng cho một tòa nhà, thì lý do tương ứng với ...?.",
+    "true_preds": [
+        "nền móng",
+        "nền tảng",
+        "bệ đỡ",
+        "móng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý do cho một lý thuyết tương ứng với nền móng cho một tòa nhà, thì lý do tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  lý do tương ứng với một lý thuyết"
+}
+{
+    "id": 75,
+    "analogy": "Nếu lý do cho một lý thuyết tương ứng với nền móng cho một tòa nhà, thì các lý thuyết tương ứng với ...?.",
+    "true_preds": [
+        "các tòa nhà"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý do cho một lý thuyết tương ứng với nền móng cho một tòa nhà, thì các lý thuyết tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  một tòa nhà"
+}
+{
+    "id": 76,
+    "analogy": "Nếu lý do cho một lý thuyết tương ứng với nền móng cho một tòa nhà, thì xác nhận tương ứng với ...?.",
+    "true_preds": [
+        "hỗ trợ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý do cho một lý thuyết tương ứng với nền móng cho một tòa nhà, thì xác nhận tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Xác nhận tương ứng với lý thuyết"
+}
+{
+    "id": 77,
+    "analogy": "Nếu lý do cho một lý thuyết tương ứng với nền móng cho một tòa nhà, thì hợp lý tương ứng với ...?.",
+    "true_preds": [
+        "vững chắc",
+        "vững chãi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý do cho một lý thuyết tương ứng với nền móng cho một tòa nhà, thì hợp lý tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  một tòa nhà"
+}
+{
+    "id": 78,
+    "analogy": "Nếu lý do cho một lý thuyết tương ứng với nền móng cho một tòa nhà, thì không đáng tin tương ứng với ...?.",
+    "true_preds": [
+        "yếu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý do cho một lý thuyết tương ứng với nền móng cho một tòa nhà, thì không đáng tin tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  không đáng tin tương ứng với lý do"
+}
+{
+    "id": 79,
+    "analogy": "Nếu lý do cho một lý thuyết tương ứng với nền móng cho một tòa nhà, thì khuyết điểm tương ứng với ...?.",
+    "true_preds": [
+        "nứt",
+        "vết nứt"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý do cho một lý thuyết tương ứng với nền móng cho một tòa nhà, thì khuyết điểm tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  khuyết điểm"
+}
+{
+    "id": 80,
+    "analogy": "Nếu những khó khăn tương ứng với những trở ngại trong việc đi lại, thì những khó khăn tương ứng với ...?.",
+    "true_preds": [
+        "những cản trở",
+        "cản trở"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu những khó khăn tương ứng với những trở ngại trong việc đi lại, thì những khó khăn tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  khó khăn tương ứng với những trở ngại trong việc đi lại"
+}
+{
+    "id": 81,
+    "analogy": "Nếu những khó khăn tương ứng với những trở ngại trong việc đi lại, thì mục tiêu tương ứng với ...?.",
+    "true_preds": [
+        "điểm đến"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu những khó khăn tương ứng với những trở ngại trong việc đi lại, thì mục tiêu tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  khó khăn"
+}
+{
+    "id": 82,
+    "analogy": "Nếu những khó khăn tương ứng với những trở ngại trong việc đi lại, thì kế hoạch tương ứng với ...?.",
+    "true_preds": [
+        "tuyến đường",
+        "lối",
+        "lối đi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu những khó khăn tương ứng với những trở ngại trong việc đi lại, thì kế hoạch tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  khó khăn"
+}
+{
+    "id": 83,
+    "analogy": "Nếu những khó khăn tương ứng với những trở ngại trong việc đi lại, thì con người tương ứng với ...?.",
+    "true_preds": [
+        "người du lịch"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu những khó khăn tương ứng với những trở ngại trong việc đi lại, thì con người tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  những trở ngại"
+}
+{
+    "id": 84,
+    "analogy": "Nếu những khó khăn tương ứng với những trở ngại trong việc đi lại, thì giải quyết vấn đề tương ứng với ...?.",
+    "true_preds": [
+        "du lịch"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu những khó khăn tương ứng với những trở ngại trong việc đi lại, thì giải quyết vấn đề tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  giải quyết vấn đề tương ứng với những khó khăn"
+}
+{
+    "id": 85,
+    "analogy": "Nếu những khó khăn tương ứng với những trở ngại trong việc đi lại, thì cộng sự tương ứng với ...?.",
+    "true_preds": [
+        "bạn đồng hành",
+        "người đồng hành"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu những khó khăn tương ứng với những trở ngại trong việc đi lại, thì cộng sự tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  khó khăn"
+}
+{
+    "id": 86,
+    "analogy": "Nếu những khó khăn tương ứng với những trở ngại trong việc đi lại, thì việc vượt qua khó khăn tương ứng với ...?.",
+    "true_preds": [
+        "việc đến đích",
+        "việc tới đích",
+        "việc về đích",
+        "việc tới nơi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu những khó khăn tương ứng với những trở ngại trong việc đi lại, thì việc vượt qua khó khăn tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  vượt qua trở ngại"
+}
+{
+    "id": 87,
+    "analogy": "Nếu thời gian tương ứng với tiền bạc, thì đầu tư tương ứng với ...?.",
+    "true_preds": [
+        "phân bổ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu thời gian tương ứng với tiền bạc, thì đầu tư tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  đầu tư"
+}
+{
+    "id": 88,
+    "analogy": "Nếu thời gian tương ứng với tiền bạc, thì kế hoạch tương ứng với ...?.",
+    "true_preds": [
+        "ngân sách"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu thời gian tương ứng với tiền bạc, thì kế hoạch tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  thời gian"
+}
+{
+    "id": 89,
+    "analogy": "Nếu thời gian tương ứng với tiền bạc, thì có hiệu quả tương ứng với ...?.",
+    "true_preds": [
+        "hiệu quả"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu thời gian tương ứng với tiền bạc, thì có hiệu quả tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hiệu quả tương ứng với tiền bạc"
+}
+{
+    "id": 90,
+    "analogy": "Nếu thời gian tương ứng với tiền bạc, thì nhanh tương ứng với ...?.",
+    "true_preds": [
+        "rẻ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu thời gian tương ứng với tiền bạc, thì nhanh tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tiền bạc"
+}
+{
+    "id": 91,
+    "analogy": "Nếu thời gian tương ứng với tiền bạc, thì chậm tương ứng với ...?.",
+    "true_preds": [
+        "đắt"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu thời gian tương ứng với tiền bạc, thì chậm tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tiền bạc"
+}
+{
+    "id": 92,
+    "analogy": "Nếu ý tưởng tương ứng với hạt giống, thì sự khơi gợi cảm hứng tương ứng với ...?.",
+    "true_preds": [
+        "sự trồng",
+        "sự gieo trồng",
+        "sự gieo hạt"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với hạt giống, thì sự khơi gợi cảm hứng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự khơi gợi cảm hứng tương ứng với hạt giống"
+}
+{
+    "id": 93,
+    "analogy": "Nếu ý tưởng tương ứng với hạt giống, thì có năng suất tương ứng với ...?.",
+    "true_preds": [
+        "có kết quả"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với hạt giống, thì có năng suất tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  năng suất tương ứng với hạt giống"
+}
+{
+    "id": 94,
+    "analogy": "Nếu ý tưởng tương ứng với hạt giống, thì sản phẩm tương ứng với ...?.",
+    "true_preds": [
+        "hoa quả",
+        "quả"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với hạt giống, thì sản phẩm tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sản phẩm tương ứng với hạt giống"
+}
+{
+    "id": 95,
+    "analogy": "Nếu ý tưởng tương ứng với hạt giống, thì phát triển tương ứng với ...?.",
+    "true_preds": [
+        "phát triển",
+        "lớn lên",
+        "trồng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với hạt giống, thì phát triển tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hạt giống"
+}
+{
+    "id": 96,
+    "analogy": "Nếu ý tưởng tương ứng với hạt giống, thì thất bại tương ứng với ...?.",
+    "true_preds": [
+        "héo úa"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với hạt giống, thì thất bại tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hạt giống"
+}
+{
+    "id": 97,
+    "analogy": "Nếu ý tưởng tương ứng với hạt giống, thì thành công tương ứng với ...?.",
+    "true_preds": [
+        "nở hoa",
+        "nở"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với hạt giống, thì thành công tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự thành công"
+}
+{
+    "id": 98,
+    "analogy": "Nếu tâm trí tương ứng với máy móc, thì suy nghĩ tương ứng với ...?.",
+    "true_preds": [
+        "đang làm việc"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy móc, thì suy nghĩ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  máy móc"
+}
+{
+    "id": 99,
+    "analogy": "Nếu tâm trí tương ứng với máy móc, thì tỉnh táo tương ứng với ...?.",
+    "true_preds": [
+        "đã bật",
+        "bật",
+        "đang chaỵ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy móc, thì tỉnh táo tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  máy móc"
+}
+{
+    "id": 100,
+    "analogy": "Nếu tâm trí tương ứng với máy móc, thì buồn ngủ tương ứng với ...?.",
+    "true_preds": [
+        "đã tắt",
+        "tắt"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy móc, thì buồn ngủ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  máy móc"
+}
+{
+    "id": 101,
+    "analogy": "Nếu tâm trí tương ứng với máy móc, thì bối rối tương ứng với ...?.",
+    "true_preds": [
+        "hỏng",
+        "hỏng hóc"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy móc, thì bối rối tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  bối rối"
+}
+{
+    "id": 102,
+    "analogy": "Nếu tâm trí tương ứng với máy móc, thì trí thông minh tương ứng với ...?.",
+    "true_preds": [
+        "năng lượng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy móc, thì trí thông minh tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  máy móc"
+}
+{
+    "id": 103,
+    "analogy": "Nếu tâm trí tương ứng với máy móc, thì tâm lý trị liệu tương ứng với ...?.",
+    "true_preds": [
+        "sửa chữa",
+        "sửa"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy móc, thì tâm lý trị liệu tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  máy móc"
+}
+{
+    "id": 104,
+    "analogy": "Nếu ý tưởng tương ứng với một vật, thì hiểu tương ứng với ...?.",
+    "true_preds": [
+        "cầm",
+        "cầm nắm",
+        "nắm"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với một vật, thì hiểu tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Ý tưởng"
+}
+{
+    "id": 105,
+    "analogy": "Nếu ý tưởng tương ứng với một vật, thì cân nhắc tương ứng với ...?.",
+    "true_preds": [
+        "cân"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với một vật, thì cân nhắc tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  với một vật"
+}
+{
+    "id": 106,
+    "analogy": "Nếu ý tưởng tương ứng với một vật, thì quan trọng tương ứng với ...?.",
+    "true_preds": [
+        "nặng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với một vật, thì quan trọng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Ý tưởng"
+}
+{
+    "id": 107,
+    "analogy": "Nếu ý tưởng tương ứng với một vật, thì tầm thường tương ứng với ...?.",
+    "true_preds": [
+        "nhẹ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với một vật, thì tầm thường tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tầm thường"
+}
+{
+    "id": 108,
+    "analogy": "Nếu sự hiểu biết tương ứng với sự dõi theo, thì hiểu tương ứng với ...?.",
+    "true_preds": [
+        "theo"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự hiểu biết tương ứng với sự dõi theo, thì hiểu tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Theo dõi"
+}
+{
+    "id": 109,
+    "analogy": "Nếu sự hiểu biết tương ứng với sự dõi theo, thì người nói tương ứng với ...?.",
+    "true_preds": [
+        "người lãnh đạo"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự hiểu biết tương ứng với sự dõi theo, thì người nói tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  người nói tương ứng với sự hiểu biết"
+}
+{
+    "id": 110,
+    "analogy": "Nếu sự hiểu biết tương ứng với sự dõi theo, thì lập luận tương ứng với ...?.",
+    "true_preds": [
+        "con đường"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự hiểu biết tương ứng với sự dõi theo, thì lập luận tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự suy luận"
+}
+{
+    "id": 111,
+    "analogy": "Nếu sự hiểu biết tương ứng với sự dõi theo, thì người nghe tương ứng với ...?.",
+    "true_preds": [
+        "người theo dõi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự hiểu biết tương ứng với sự dõi theo, thì người nghe tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  người nghe tương ứng với sự hiểu biết"
+}
+{
+    "id": 112,
+    "analogy": "Nếu sự hiểu biết tương ứng với sự dõi theo, thì bị hiểu lầm tương ứng với ...?.",
+    "true_preds": [
+        "mất",
+        "lạc"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự hiểu biết tương ứng với sự dõi theo, thì bị hiểu lầm tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự hiểu lầm"
+}
+{
+    "id": 113,
+    "analogy": "Nếu sự hiểu biết tương ứng với sự dõi theo, thì lạc đề tương ứng với ...?.",
+    "true_preds": [
+        "lang thang"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự hiểu biết tương ứng với sự dõi theo, thì lạc đề tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự hiểu biết"
+}
+{
+    "id": 114,
+    "analogy": "Nếu sự hiểu biết tương ứng với sự dõi theo, thì phức tap tương ứng với ...?.",
+    "true_preds": [
+        "xoắn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự hiểu biết tương ứng với sự dõi theo, thì phức tap tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự tiếp tục"
+}
+{
+    "id": 115,
+    "analogy": "Nếu sự hiểu biết tương ứng với sự dõi theo, thì đơn giản tương ứng với ...?.",
+    "true_preds": [
+        "thẳng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự hiểu biết tương ứng với sự dõi theo, thì đơn giản tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự hiểu biết"
+}
+{
+    "id": 116,
+    "analogy": "Nếu sự hiểu biết tương ứng với sự nhìn thấy, thì kiến thức tương ứng với ...?.",
+    "true_preds": [
+        "ánh sáng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự hiểu biết tương ứng với sự nhìn thấy, thì kiến thức tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự hiểu biết"
+}
+{
+    "id": 117,
+    "analogy": "Nếu sự hiểu biết tương ứng với sự nhìn thấy, thì giải thích tương ứng với ...?.",
+    "true_preds": [
+        "chiếu sáng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự hiểu biết tương ứng với sự nhìn thấy, thì giải thích tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự hiểu biết"
+}
+{
+    "id": 118,
+    "analogy": "Nếu sự hiểu biết tương ứng với sự nhìn thấy, thì lú lẫn tương ứng với ...?.",
+    "true_preds": [
+        "bóng tối"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự hiểu biết tương ứng với sự nhìn thấy, thì lú lẫn tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự mù lòa"
+}
+{
+    "id": 119,
+    "analogy": "Nếu sự hiểu biết tương ứng với sự nhìn thấy, thì sự diễn giải tương ứng với ...?.",
+    "true_preds": [
+        "sự nhìn",
+        "sự ngắm",
+        "sự ngắm nhìn",
+        "sự nhìn ngắm",
+        "sự xem"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự hiểu biết tương ứng với sự nhìn thấy, thì sự diễn giải tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự hiểu biết"
+}
+{
+    "id": 120,
+    "analogy": "Nếu sự hiểu biết tương ứng với sự nhìn thấy, thì bí mật tương ứng với ...?.",
+    "true_preds": [
+        "ẩn giấu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự hiểu biết tương ứng với sự nhìn thấy, thì bí mật tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự hiểu biết"
+}
+{
+    "id": 121,
+    "analogy": "Nếu cuộc sống tương ứng với nhà hát, thì thế giới tương ứng với ...?.",
+    "true_preds": [
+        "sân khấu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu cuộc sống tương ứng với nhà hát, thì thế giới tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  kịch"
+}
+{
+    "id": 122,
+    "analogy": "Nếu cuộc sống tương ứng với nhà hát, thì con người tương ứng với ...?.",
+    "true_preds": [
+        "diễn viên"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu cuộc sống tương ứng với nhà hát, thì con người tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  diễn viên"
+}
+{
+    "id": 123,
+    "analogy": "Nếu cuộc sống tương ứng với nhà hát, thì một người tương ứng với ...?.",
+    "true_preds": [
+        "diễn viên"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu cuộc sống tương ứng với nhà hát, thì một người tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  một người tương ứng với một vở kịch"
+}
+{
+    "id": 124,
+    "analogy": "Nếu cuộc sống tương ứng với nhà hát, thì lịch sử tương ứng với ...?.",
+    "true_preds": [
+        "kịch bản"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu cuộc sống tương ứng với nhà hát, thì lịch sử tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  kịch"
+}
+{
+    "id": 125,
+    "analogy": "Nếu cuộc sống tương ứng với nhà hát, thì sự kiện tương ứng với ...?.",
+    "true_preds": [
+        "hành động"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu cuộc sống tương ứng với nhà hát, thì sự kiện tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự kiện tương ứng với một vở kịch"
+}
+{
+    "id": 126,
+    "analogy": "Nếu cuộc sống tương ứng với nhà hát, thì tuổi tương ứng với ...?.",
+    "true_preds": [
+        "hành động"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu cuộc sống tương ứng với nhà hát, thì tuổi tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tuổi trẻ"
+}
+{
+    "id": 127,
+    "analogy": "Nếu cuộc sống tương ứng với nhà hát, thì số mệnh tương ứng với ...?.",
+    "true_preds": [
+        "vai trò",
+        "kịch bản",
+        "vai diễn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu cuộc sống tương ứng với nhà hát, thì số mệnh tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tương ứng với nhà hát"
+}
+{
+    "id": 128,
+    "analogy": "Nếu cuộc sống tương ứng với nhà hát, thì môi trường xung quanh tương ứng với ...?.",
+    "true_preds": [
+        "trang trí",
+        "vật trang trí"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu cuộc sống tương ứng với nhà hát, thì môi trường xung quanh tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sân khấu"
+}
+{
+    "id": 129,
+    "analogy": "Nếu cuộc sống tương ứng với nhà hát, thì xã hội tương ứng với ...?.",
+    "true_preds": [
+        "sân khấu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu cuộc sống tương ứng với nhà hát, thì xã hội tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  nhà hát"
+}
+{
+    "id": 130,
+    "analogy": "Nếu sự đổi mới tương ứng với hoa, thì tài trợ tương ứng với ...?.",
+    "true_preds": [
+        "nước",
+        "phân bón"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự đổi mới tương ứng với hoa, thì tài trợ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự đổi mới"
+}
+{
+    "id": 131,
+    "analogy": "Nếu sự đổi mới tương ứng với hoa, thì nghiên cứu tương ứng với ...?.",
+    "true_preds": [
+        "thân cây"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự đổi mới tương ứng với hoa, thì nghiên cứu tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự đổi mới tương ứng với hoa"
+}
+{
+    "id": 132,
+    "analogy": "Nếu sự đổi mới tương ứng với hoa, thì phòng thí nghiệm tương ứng với ...?.",
+    "true_preds": [
+        "đất"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự đổi mới tương ứng với hoa, thì phòng thí nghiệm tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  phòng thí nghiệm tương ứng với một vườn hoa"
+}
+{
+    "id": 133,
+    "analogy": "Nếu sự đổi mới tương ứng với hoa, thì cuộc thí nghiệm tương ứng với ...?.",
+    "true_preds": [
+        "trồng trọt",
+        "trồng",
+        "nuôi trồng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự đổi mới tương ứng với hoa, thì cuộc thí nghiệm tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  thí nghiệm"
+}
+{
+    "id": 134,
+    "analogy": "Nếu sự đổi mới tương ứng với hoa, thì ý tưởng tương ứng với ...?.",
+    "true_preds": [
+        "nở hoa",
+        "hoa",
+        "bông hoa"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự đổi mới tương ứng với hoa, thì ý tưởng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hoa"
+}
+{
+    "id": 135,
+    "analogy": "Nếu sự đổi mới tương ứng với hoa, thì hội nghị tương ứng với ...?.",
+    "true_preds": [
+        "nhà kính"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự đổi mới tương ứng với hoa, thì hội nghị tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự đổi mới"
+}
+{
+    "id": 136,
+    "analogy": "Nếu sự đổi mới tương ứng với hoa, thì sự hợp tác tương ứng với ...?.",
+    "true_preds": [
+        "sự cộng sinh"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự đổi mới tương ứng với hoa, thì sự hợp tác tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  cây"
+}
+{
+    "id": 137,
+    "analogy": "Nếu sự nghiệp tương ứng với ngọn núi, thì thành công tương ứng với ...?.",
+    "true_preds": [
+        "sự leo",
+        "sự đi lên",
+        "sự leo lên"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với ngọn núi, thì thành công tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự nghiệp"
+}
+{
+    "id": 138,
+    "analogy": "Nếu sự nghiệp tương ứng với ngọn núi, thì sự thất bại tương ứng với ...?.",
+    "true_preds": [
+        "sự đi xuống",
+        "ngã",
+        "vực thẳm"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với ngọn núi, thì sự thất bại tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự thất bại tương ứng với sự nghiệp tương ứng với ngọn núi"
+}
+{
+    "id": 139,
+    "analogy": "Nếu sự nghiệp tương ứng với ngọn núi, thì công việc tương ứng với ...?.",
+    "true_preds": [
+        "leo"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với ngọn núi, thì công việc tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự nghiệp"
+}
+{
+    "id": 140,
+    "analogy": "Nếu sự nghiệp tương ứng với ngọn núi, thì công việc tương ứng với ...?.",
+    "true_preds": [
+        "lên xuống",
+        "lên",
+        "leo"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với ngọn núi, thì công việc tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  ngọn núi"
+}
+{
+    "id": 141,
+    "analogy": "Nếu sự nghiệp tương ứng với ngọn núi, thì ông chủ tương ứng với ...?.",
+    "true_preds": [
+        "hướng dẫn",
+        "người hướng dẫn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với ngọn núi, thì ông chủ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  ngọn núi"
+}
+{
+    "id": 142,
+    "analogy": "Nếu sự nghiệp tương ứng với ngọn núi, thì người lao động tương ứng với ...?.",
+    "true_preds": [
+        "người leo núi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với ngọn núi, thì người lao động tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  ngọn núi"
+}
+{
+    "id": 143,
+    "analogy": "Nếu sự nghiệp tương ứng với ngọn đồi, thì thành công tương ứng với ...?.",
+    "true_preds": [
+        "sự leo",
+        "sự đi lên",
+        "sự leo lên"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với ngọn đồi, thì thành công tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  ngọn đồi"
+}
+{
+    "id": 144,
+    "analogy": "Nếu sự nghiệp tương ứng với ngọn đồi, thì sự thất bại tương ứng với ...?.",
+    "true_preds": [
+        "sự đi xuống",
+        "ngã",
+        "vực thẳm"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với ngọn đồi, thì sự thất bại tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  ngọn đồi"
+}
+{
+    "id": 145,
+    "analogy": "Nếu sự nghiệp tương ứng với ngọn đồi, thì công việc tương ứng với ...?.",
+    "true_preds": [
+        "leo"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với ngọn đồi, thì công việc tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  ngọn đồi"
+}
+{
+    "id": 146,
+    "analogy": "Nếu sự nghiệp tương ứng với ngọn đồi, thì công việc tương ứng với ...?.",
+    "true_preds": [
+        "lên xuống",
+        "lên",
+        "leo"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với ngọn đồi, thì công việc tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  ngọn đồi"
+}
+{
+    "id": 147,
+    "analogy": "Nếu sự nghiệp tương ứng với ngọn đồi, thì ông chủ tương ứng với ...?.",
+    "true_preds": [
+        "hướng dẫn",
+        "người hướng dẫn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với ngọn đồi, thì ông chủ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  ngọn đồi"
+}
+{
+    "id": 148,
+    "analogy": "Nếu sự nghiệp tương ứng với ngọn đồi, thì người lao động tương ứng với ...?.",
+    "true_preds": [
+        "người leo núi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với ngọn đồi, thì người lao động tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  ngọn đồi"
+}
+{
+    "id": 149,
+    "analogy": "Nếu sự nghiệp tương ứng với con dốc, thì thành công tương ứng với ...?.",
+    "true_preds": [
+        "sự đi lên",
+        "lên dốc",
+        "sự lên dốc"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với con dốc, thì thành công tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  con dốc"
+}
+{
+    "id": 150,
+    "analogy": "Nếu sự nghiệp tương ứng với con dốc, thì sự thất bại tương ứng với ...?.",
+    "true_preds": [
+        "sự đi xuống xuống",
+        "ngã",
+        "trượt"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với con dốc, thì sự thất bại tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  con dốc"
+}
+{
+    "id": 151,
+    "analogy": "Nếu sự nghiệp tương ứng với con dốc, thì công việc tương ứng với ...?.",
+    "true_preds": [
+        "leo",
+        "lên",
+        "lên dốc"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với con dốc, thì công việc tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  con dốc"
+}
+{
+    "id": 152,
+    "analogy": "Nếu xã hội tương ứng với sinh vật, thì con người tương ứng với ...?.",
+    "true_preds": [
+        "tế bào"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu xã hội tương ứng với sinh vật, thì con người tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  con người tương ứng với một loài"
+}
+{
+    "id": 153,
+    "analogy": "Nếu xã hội tương ứng với sinh vật, thì công dân tương ứng với ...?.",
+    "true_preds": [
+        "tế bào"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu xã hội tương ứng với sinh vật, thì công dân tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  công dân tương ứng với sinh vật"
+}
+{
+    "id": 154,
+    "analogy": "Nếu xã hội tương ứng với sinh vật, thì tổ chức tương ứng với ...?.",
+    "true_preds": [
+        "cơ quan"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu xã hội tương ứng với sinh vật, thì tổ chức tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sinh vật"
+}
+{
+    "id": 155,
+    "analogy": "Nếu xã hội tương ứng với sinh vật, thì con người tương ứng với ...?.",
+    "true_preds": [
+        "mô"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu xã hội tương ứng với sinh vật, thì con người tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  xã hội"
+}
+{
+    "id": 156,
+    "analogy": "Nếu xã hội tương ứng với sinh vật, thì giao tiếp tương ứng với ...?.",
+    "true_preds": [
+        "tĩnh mạch"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu xã hội tương ứng với sinh vật, thì giao tiếp tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  giao tiếp tương ứng với sinh vật"
+}
+{
+    "id": 157,
+    "analogy": "Nếu chính phủ tương ứng với hộ gia đình, thì quốc hội tương ứng với ...?.",
+    "true_preds": [
+        "căn nhà"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính phủ tương ứng với hộ gia đình, thì quốc hội tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hộ gia đình"
+}
+{
+    "id": 158,
+    "analogy": "Nếu chính phủ tương ứng với hộ gia đình, thì chủ tịch tương ứng với ...?.",
+    "true_preds": [
+        "bố"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính phủ tương ứng với hộ gia đình, thì chủ tịch tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Chủ tịch tương ứng với hộ gia đình"
+}
+{
+    "id": 159,
+    "analogy": "Nếu chính phủ tương ứng với hộ gia đình, thì chính trị gia tương ứng với ...?.",
+    "true_preds": [
+        "người ở",
+        "người hầu",
+        "người phục vụ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính phủ tương ứng với hộ gia đình, thì chính trị gia tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chính trị gia"
+}
+{
+    "id": 160,
+    "analogy": "Nếu chính phủ tương ứng với hộ gia đình, thì thống đốc tương ứng với ...?.",
+    "true_preds": [
+        "bố"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính phủ tương ứng với hộ gia đình, thì thống đốc tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hộ gia đình"
+}
+{
+    "id": 161,
+    "analogy": "Nếu chính phủ tương ứng với hộ gia đình, thì thị trưởng tương ứng với ...?.",
+    "true_preds": [
+        "bố"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính phủ tương ứng với hộ gia đình, thì thị trưởng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Thị trưởng"
+}
+{
+    "id": 162,
+    "analogy": "Nếu chính phủ tương ứng với hộ gia đình, thì thư ký tương ứng với ...?.",
+    "true_preds": [
+        "người quản gia"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính phủ tương ứng với hộ gia đình, thì thư ký tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  thư ký"
+}
+{
+    "id": 163,
+    "analogy": "Nếu sự nghèo đói tương ứng với căn bệnh, thì chính trị gia tương ứng với ...?.",
+    "true_preds": [
+        "bác sĩ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghèo đói tương ứng với căn bệnh, thì chính trị gia tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  bệnh"
+}
+{
+    "id": 164,
+    "analogy": "Nếu sự nghèo đói tương ứng với căn bệnh, thì người làm ơn tương ứng với ...?.",
+    "true_preds": [
+        "bác sĩ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghèo đói tương ứng với căn bệnh, thì người làm ơn tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  bệnh"
+}
+{
+    "id": 165,
+    "analogy": "Nếu sự nghèo đói tương ứng với căn bệnh, thì công dân tương ứng với ...?.",
+    "true_preds": [
+        "bệnh nhân"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghèo đói tương ứng với căn bệnh, thì công dân tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  bệnh"
+}
+{
+    "id": 166,
+    "analogy": "Nếu sự nghèo đói tương ứng với căn bệnh, thì nhà nước tương ứng với ...?.",
+    "true_preds": [
+        "bệnh viện"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghèo đói tương ứng với căn bệnh, thì nhà nước tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  bệnh"
+}
+{
+    "id": 167,
+    "analogy": "Nếu sự nghèo đói tương ứng với căn bệnh, thì sự trợ cấp tương ứng với ...?.",
+    "true_preds": [
+        "thuốc",
+        "thuốc thang",
+        "chữa trị",
+        "sự chữa trị"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghèo đói tương ứng với căn bệnh, thì sự trợ cấp tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự trợ cấp tương ứng với bệnh tật"
+}
+{
+    "id": 168,
+    "analogy": "Nếu sự nghèo đói tương ứng với căn bệnh, thì sự chi trả tương ứng với ...?.",
+    "true_preds": [
+        "thuốc",
+        "thuốc thang",
+        "chữa trị",
+        "sự chữa trị"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghèo đói tương ứng với căn bệnh, thì sự chi trả tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  bệnh"
+}
+{
+    "id": 169,
+    "analogy": "Nếu sự nghèo đói tương ứng với căn bệnh, thì tiền tương ứng với ...?.",
+    "true_preds": [
+        "sự chữa bệnh"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghèo đói tương ứng với căn bệnh, thì tiền tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự giàu có"
+}
+{
+    "id": 170,
+    "analogy": "Nếu giáo dục tương ứng với hành trình, thì bài thi tương ứng với ...?.",
+    "true_preds": [
+        "trạm dừng",
+        "trạm nghỉ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu giáo dục tương ứng với hành trình, thì bài thi tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 171,
+    "analogy": "Nếu giáo dục tương ứng với hành trình, thì lớp học tương ứng với ...?.",
+    "true_preds": [
+        "nhà ga",
+        "chuyến đi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu giáo dục tương ứng với hành trình, thì lớp học tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 172,
+    "analogy": "Nếu giáo dục tương ứng với hành trình, thì bài giảng tương ứng với ...?.",
+    "true_preds": [
+        "phương tiện"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu giáo dục tương ứng với hành trình, thì bài giảng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 173,
+    "analogy": "Nếu giáo dục tương ứng với hành trình, thì đọc tương ứng với ...?.",
+    "true_preds": [
+        "phương tiện"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu giáo dục tương ứng với hành trình, thì đọc tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 174,
+    "analogy": "Nếu giáo dục tương ứng với hành trình, thì sách giáo khoa tương ứng với ...?.",
+    "true_preds": [
+        "phương tiện"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu giáo dục tương ứng với hành trình, thì sách giáo khoa tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 175,
+    "analogy": "Nếu giáo dục tương ứng với hành trình, thì sách tương ứng với ...?.",
+    "true_preds": [
+        "phương tiện"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu giáo dục tương ứng với hành trình, thì sách tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 176,
+    "analogy": "Nếu giáo dục tương ứng với hành trình, thì kiến thức tương ứng với ...?.",
+    "true_preds": [
+        "phong cảnh",
+        "điểm đến"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu giáo dục tương ứng với hành trình, thì kiến thức tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 177,
+    "analogy": "Nếu giáo dục tương ứng với hành trình, thì kỹ năng tương ứng với ...?.",
+    "true_preds": [
+        "điểm đến"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu giáo dục tương ứng với hành trình, thì kỹ năng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 178,
+    "analogy": "Nếu giáo dục tương ứng với hành trình, thì học sinh tương ứng với ...?.",
+    "true_preds": [
+        "người du lịch",
+        "hành khách",
+        "lữ khách"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu giáo dục tương ứng với hành trình, thì học sinh tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 179,
+    "analogy": "Nếu giáo dục tương ứng với hành trình, thì giáo viên tương ứng với ...?.",
+    "true_preds": [
+        "người hướng dẫn",
+        "hướng dẫn viên",
+        "tài xế"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu giáo dục tương ứng với hành trình, thì giáo viên tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 180,
+    "analogy": "Nếu giáo dục tương ứng với hành trình, thì giáo sư tương ứng với ...?.",
+    "true_preds": [
+        "tài xế"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu giáo dục tương ứng với hành trình, thì giáo sư tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 181,
+    "analogy": "Nếu giáo dục tương ứng với hành trình, thì học bổng tương ứng với ...?.",
+    "true_preds": [
+        "nhiên liệu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu giáo dục tương ứng với hành trình, thì học bổng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 182,
+    "analogy": "Nếu giáo dục tương ứng với hành trình, thì giám khảo tương ứng với ...?.",
+    "true_preds": [
+        "người chỉ huy"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu giáo dục tương ứng với hành trình, thì giám khảo tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 183,
+    "analogy": "Nếu ý tưởng tương ứng với đồ ăn, thì sự hiểu biết tương ứng với ...?.",
+    "true_preds": [
+        "sự ăn uống",
+        "sự tiêu thụ",
+        "sự tiêu hóa"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với đồ ăn, thì sự hiểu biết tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  đồ ăn"
+}
+{
+    "id": 184,
+    "analogy": "Nếu ý tưởng tương ứng với đồ ăn, thì sự thông hiểu tương ứng với ...?.",
+    "true_preds": [
+        "sự tiêu hóa",
+        "sự tiêu thụ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với đồ ăn, thì sự thông hiểu tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự thông hiểu tương ứng với sự thông hiểu"
+}
+{
+    "id": 185,
+    "analogy": "Nếu ý tưởng tương ứng với đồ ăn, thì sự giảng dạy tương ứng với ...?.",
+    "true_preds": [
+        "sự cho ăn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với đồ ăn, thì sự giảng dạy tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự giảng dạy tương ứng với đồ ăn"
+}
+{
+    "id": 186,
+    "analogy": "Nếu ý tưởng tương ứng với đồ ăn, thì sự thuyết phục tương ứng với ...?.",
+    "true_preds": [
+        "sự cho ăn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với đồ ăn, thì sự thuyết phục tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự thuyết phục là một dạng của sự đánh giá, là sự đánh giá của một cá nhân đối với một ý tưởng, sự vật hay hành động nào đó."
+}
+{
+    "id": 187,
+    "analogy": "Nếu ý tưởng tương ứng với đồ ăn, thì lý thuyết tương ứng với ...?.",
+    "true_preds": [
+        "đồ ăn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với đồ ăn, thì lý thuyết tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  lý thuyết tương ứng với một món ăn"
+}
+{
+    "id": 188,
+    "analogy": "Nếu ý tưởng tương ứng với đồ ăn, thì sự sáng tạo tương ứng với ...?.",
+    "true_preds": [
+        "nấu ăn",
+        "sự nấu ăn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với đồ ăn, thì sự sáng tạo tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự sáng tạo tương ứng với... thức ăn"
+}
+{
+    "id": 189,
+    "analogy": "Nếu lý thuyết tương ứng với toà nhà, thì phỏng đoán tương ứng với ...?.",
+    "true_preds": [
+        "sự thi công"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý thuyết tương ứng với toà nhà, thì phỏng đoán tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  toà nhà"
+}
+{
+    "id": 190,
+    "analogy": "Nếu lý thuyết tương ứng với toà nhà, thì ý tưởng tương ứng với ...?.",
+    "true_preds": [
+        "sự thi công",
+        "trụ cột",
+        "nền tảng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý thuyết tương ứng với toà nhà, thì ý tưởng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  toà nhà"
+}
+{
+    "id": 191,
+    "analogy": "Nếu lý thuyết tương ứng với toà nhà, thì dữ liệu tương ứng với ...?.",
+    "true_preds": [
+        "nền móng",
+        "nền tảng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý thuyết tương ứng với toà nhà, thì dữ liệu tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  dữ liệu tương ứng với các toà nhà"
+}
+{
+    "id": 192,
+    "analogy": "Nếu lý thuyết tương ứng với toà nhà, thì chứng cớ tương ứng với ...?.",
+    "true_preds": [
+        "nền móng",
+        "ủng hộ",
+        "hỗ trợ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý thuyết tương ứng với toà nhà, thì chứng cớ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chứng cớ"
+}
+{
+    "id": 193,
+    "analogy": "Nếu lý thuyết tương ứng với toà nhà, thì mối quan hệ tương ứng với ...?.",
+    "true_preds": [
+        "xi măng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý thuyết tương ứng với toà nhà, thì mối quan hệ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tòa nhà"
+}
+{
+    "id": 194,
+    "analogy": "Nếu lý thuyết tương ứng với toà nhà, thì ý tưởng tương ứng với ...?.",
+    "true_preds": [
+        "khối"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý thuyết tương ứng với toà nhà, thì ý tưởng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tòa nhà"
+}
+{
+    "id": 195,
+    "analogy": "Nếu gia đình tương ứng với toà nhà, thì tình yêu tương ứng với ...?.",
+    "true_preds": [
+        "nền móng",
+        "trụ",
+        "xi măng",
+        "nền tảng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu gia đình tương ứng với toà nhà, thì tình yêu tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  toà nhà"
+}
+{
+    "id": 196,
+    "analogy": "Nếu gia đình tương ứng với toà nhà, thì sự thấu hiểu tương ứng với ...?.",
+    "true_preds": [
+        "xi măng",
+        "gạch vữa"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu gia đình tương ứng với toà nhà, thì sự thấu hiểu tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự thông cảm"
+}
+{
+    "id": 197,
+    "analogy": "Nếu tranh luận tương ứng với trận đánh, thì người phản bác tương ứng với ...?.",
+    "true_preds": [
+        "quân lính",
+        "chiến binh",
+        "kẻ thù"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tranh luận tương ứng với trận đánh, thì người phản bác tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  trận đánh"
+}
+{
+    "id": 198,
+    "analogy": "Nếu tranh luận tương ứng với trận đánh, thì ý kiến tương ứng với ...?.",
+    "true_preds": [
+        "chiến trường"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tranh luận tương ứng với trận đánh, thì ý kiến tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  trận đánh"
+}
+{
+    "id": 199,
+    "analogy": "Nếu tranh luận tương ứng với trận đánh, thì lập trường tương ứng với ...?.",
+    "true_preds": [
+        "chiến trường"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tranh luận tương ứng với trận đánh, thì lập trường tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  lập trường tương ứng với trận đánh"
+}
+{
+    "id": 200,
+    "analogy": "Nếu tranh luận tương ứng với trận đánh, thì lý lẽ tương ứng với ...?.",
+    "true_preds": [
+        "vũ khí"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tranh luận tương ứng với trận đánh, thì lý lẽ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  trận đánh"
+}
+{
+    "id": 201,
+    "analogy": "Nếu tranh luận tương ứng với trận đánh, thì kiến thức tương ứng với ...?.",
+    "true_preds": [
+        "vũ khí"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tranh luận tương ứng với trận đánh, thì kiến thức tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  trận đánh"
+}
+{
+    "id": 202,
+    "analogy": "Nếu tranh luận tương ứng với trận đánh, thì trí tuệ tương ứng với ...?.",
+    "true_preds": [
+        "vũ khí"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tranh luận tương ứng với trận đánh, thì trí tuệ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  trận đánh"
+}
+{
+    "id": 203,
+    "analogy": "Nếu tranh luận tương ứng với trận đánh, thì đề tài tương ứng với ...?.",
+    "true_preds": [
+        "chiến trường"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tranh luận tương ứng với trận đánh, thì đề tài tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tranh luận"
+}
+{
+    "id": 204,
+    "analogy": "Nếu tranh luận tương ứng với trận đánh, thì vấn đề tương ứng với ...?.",
+    "true_preds": [
+        "chiến trường"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tranh luận tương ứng với trận đánh, thì vấn đề tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  trận đánh"
+}
+{
+    "id": 205,
+    "analogy": "Nếu tranh luận tương ứng với trận đánh, thì thuyết phục tương ứng với ...?.",
+    "true_preds": [
+        "chiến thắng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tranh luận tương ứng với trận đánh, thì thuyết phục tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tương ứng với trận đánh"
+}
+{
+    "id": 206,
+    "analogy": "Nếu tranh luận tương ứng với trận đánh, thì sự tranh luận tương ứng với ...?.",
+    "true_preds": [
+        "chiến thuật",
+        "chiến lược"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tranh luận tương ứng với trận đánh, thì sự tranh luận tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  trận đánh"
+}
+{
+    "id": 207,
+    "analogy": "Nếu tiền bạc tương ứng với vũ khí, thì con người tương ứng với ...?.",
+    "true_preds": [
+        "chiến sĩ",
+        "chiến binh",
+        "người chiến đấu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với vũ khí, thì con người tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  vũ khí"
+}
+{
+    "id": 208,
+    "analogy": "Nếu tiền bạc tương ứng với vũ khí, thì doanh nhân tương ứng với ...?.",
+    "true_preds": [
+        "chiến sĩ",
+        "chiến binh",
+        "người chiến đấu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với vũ khí, thì doanh nhân tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  vũ khí"
+}
+{
+    "id": 209,
+    "analogy": "Nếu tiền bạc tương ứng với vũ khí, thì buôn bán tương ứng với ...?.",
+    "true_preds": [
+        "chiến tranh"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với vũ khí, thì buôn bán tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  buôn bán tương ứng với ...? buôn bán tương ứng với vũ khí"
+}
+{
+    "id": 210,
+    "analogy": "Nếu tiền bạc tương ứng với vũ khí, thì kinh doanh tương ứng với ...?.",
+    "true_preds": [
+        "chiến tranh"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với vũ khí, thì kinh doanh tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  vũ khí"
+}
+{
+    "id": 211,
+    "analogy": "Nếu kỹ năng tương ứng với chiếm hữu, thì con người tương ứng với ...?.",
+    "true_preds": [
+        "người sở hữu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kỹ năng tương ứng với chiếm hữu, thì con người tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiếm hữu"
+}
+{
+    "id": 212,
+    "analogy": "Nếu kỹ năng tương ứng với chiếm hữu, thì giáo dục tương ứng với ...?.",
+    "true_preds": [
+        "sự thu nạp"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kỹ năng tương ứng với chiếm hữu, thì giáo dục tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiếm hữu"
+}
+{
+    "id": 213,
+    "analogy": "Nếu kỹ năng tương ứng với chiếm hữu, thì giáo dục tương ứng với ...?.",
+    "true_preds": [
+        "sự thu nạp"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kỹ năng tương ứng với chiếm hữu, thì giáo dục tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiếm hữu"
+}
+{
+    "id": 214,
+    "analogy": "Nếu kỹ năng tương ứng với chiếm hữu, thì luyện tập tương ứng với ...?.",
+    "true_preds": [
+        "sự thu nạp"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kỹ năng tương ứng với chiếm hữu, thì luyện tập tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  luyện tập"
+}
+{
+    "id": 215,
+    "analogy": "Nếu cuộc thi tương ứng với cuộc đua, thì đối thủ tương ứng với ...?.",
+    "true_preds": [
+        "tay đua",
+        "người đua"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu cuộc thi tương ứng với cuộc đua, thì đối thủ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  đối thủ"
+}
+{
+    "id": 216,
+    "analogy": "Nếu cuộc thi tương ứng với cuộc đua, thì việc kinh doanh tương ứng với ...?.",
+    "true_preds": [
+        "tay đua",
+        "người đua"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu cuộc thi tương ứng với cuộc đua, thì việc kinh doanh tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  kinh doanh"
+}
+{
+    "id": 217,
+    "analogy": "Nếu cuộc thi tương ứng với cuộc đua, thì thị trường tương ứng với ...?.",
+    "true_preds": [
+        "đường đua"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu cuộc thi tương ứng với cuộc đua, thì thị trường tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  thị trường tương ứng với cuộc thi"
+}
+{
+    "id": 218,
+    "analogy": "Nếu cuộc thi tương ứng với cuộc đua, thì thành công tương ứng với ...?.",
+    "true_preds": [
+        "tốc độ",
+        "hoàn thành"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu cuộc thi tương ứng với cuộc đua, thì thành công tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  thành công"
+}
+{
+    "id": 219,
+    "analogy": "Nếu cuộc thi tương ứng với cuộc đua, thì thất bại tương ứng với ...?.",
+    "true_preds": [
+        "sự thụt lùi",
+        "trễ",
+        "chậm",
+        "thụt lùi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu cuộc thi tương ứng với cuộc đua, thì thất bại tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  thất bại"
+}
+{
+    "id": 220,
+    "analogy": "Nếu thể thao tương ứng với chiến tranh, thì đội tuyển tương ứng với ...?.",
+    "true_preds": [
+        "quân đội"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu thể thao tương ứng với chiến tranh, thì đội tuyển tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 221,
+    "analogy": "Nếu thể thao tương ứng với chiến tranh, thì huấn luyện viên tương ứng với ...?.",
+    "true_preds": [
+        "tướng",
+        "chỉ huy",
+        "người chỉ huy"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu thể thao tương ứng với chiến tranh, thì huấn luyện viên tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 222,
+    "analogy": "Nếu thể thao tương ứng với chiến tranh, thì cuộc thi đấu tương ứng với ...?.",
+    "true_preds": [
+        "trận đánh"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu thể thao tương ứng với chiến tranh, thì cuộc thi đấu tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 223,
+    "analogy": "Nếu thể thao tương ứng với chiến tranh, thì trò chơi tương ứng với ...?.",
+    "true_preds": [
+        "trận đánh"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu thể thao tương ứng với chiến tranh, thì trò chơi tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 224,
+    "analogy": "Nếu thể thao tương ứng với chiến tranh, thì cuộc đua tương ứng với ...?.",
+    "true_preds": [
+        "trận đánh"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu thể thao tương ứng với chiến tranh, thì cuộc đua tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 225,
+    "analogy": "Nếu thể thao tương ứng với chiến tranh, thì vận động viên tương ứng với ...?.",
+    "true_preds": [
+        "lính"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu thể thao tương ứng với chiến tranh, thì vận động viên tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  quân đội"
+}
+{
+    "id": 226,
+    "analogy": "Nếu thể thao tương ứng với chiến tranh, thì cầu thủ bóng đá tương ứng với ...?.",
+    "true_preds": [
+        "lính"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu thể thao tương ứng với chiến tranh, thì cầu thủ bóng đá tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  quân đội"
+}
+{
+    "id": 227,
+    "analogy": "Nếu thể thao tương ứng với chiến tranh, thì người chơi tương ứng với ...?.",
+    "true_preds": [
+        "lính"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu thể thao tương ứng với chiến tranh, thì người chơi tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  người chiến đấu"
+}
+{
+    "id": 228,
+    "analogy": "Nếu thể thao tương ứng với chiến tranh, thì sân bóng tương ứng với ...?.",
+    "true_preds": [
+        "tiền tuyến"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu thể thao tương ứng với chiến tranh, thì sân bóng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 229,
+    "analogy": "Nếu thể thao tương ứng với chiến tranh, thì quả bóng tương ứng với ...?.",
+    "true_preds": [
+        "vũ khí"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu thể thao tương ứng với chiến tranh, thì quả bóng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến đấu"
+}
+{
+    "id": 230,
+    "analogy": "Nếu tiền bạc tương ứng với chất lỏng, thì đầu tư tương ứng với ...?.",
+    "true_preds": [
+        "đổ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với chất lỏng, thì đầu tư tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chất lỏng"
+}
+{
+    "id": 231,
+    "analogy": "Nếu tiền bạc tương ứng với chất lỏng, thì chuyển khoản tương ứng với ...?.",
+    "true_preds": [
+        "chảy"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với chất lỏng, thì chuyển khoản tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chất lỏng"
+}
+{
+    "id": 232,
+    "analogy": "Nếu tiền bạc tương ứng với chất lỏng, thì thu nhập tương ứng với ...?.",
+    "true_preds": [
+        "dòng chảy",
+        "chảy vào",
+        "dòng chảy vào"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với chất lỏng, thì thu nhập tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chất lỏng"
+}
+{
+    "id": 233,
+    "analogy": "Nếu tiền bạc tương ứng với chất lỏng, thì lợi nhuận tương ứng với ...?.",
+    "true_preds": [
+        "dòng chảy",
+        "chảy vào",
+        "dòng chảy vào"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với chất lỏng, thì lợi nhuận tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chất lỏng"
+}
+{
+    "id": 234,
+    "analogy": "Nếu tiền bạc tương ứng với chất lỏng, thì sự lỗ tương ứng với ...?.",
+    "true_preds": [
+        "chảy ra",
+        "dòng chảy ra",
+        "sự mất",
+        "sự thoát"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với chất lỏng, thì sự lỗ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự lỗ tương ứng với chất lỏng"
+}
+{
+    "id": 235,
+    "analogy": "Nếu tiền bạc tương ứng với chất lỏng, thì chi tiêu tương ứng với ...?.",
+    "true_preds": [
+        "chảy ra",
+        "dòng chảy ra",
+        "sự mất",
+        "sự thoát"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với chất lỏng, thì chi tiêu tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chất lỏng"
+}
+{
+    "id": 236,
+    "analogy": "Nếu tiền bạc tương ứng với chất lỏng, thì ngân hàng tương ứng với ...?.",
+    "true_preds": [
+        "thùng chứa"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với chất lỏng, thì ngân hàng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  ngân hàng tương ứng với chất lỏng"
+}
+{
+    "id": 237,
+    "analogy": "Nếu tiền bạc tương ứng với chất lỏng, thì tài khoản tương ứng với ...?.",
+    "true_preds": [
+        "thùng chứa"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với chất lỏng, thì tài khoản tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chất lỏng"
+}
+{
+    "id": 238,
+    "analogy": "Nếu tiền bạc tương ứng với chất lỏng, thì sự giàu có tương ứng với ...?.",
+    "true_preds": [
+        "biển"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với chất lỏng, thì sự giàu có tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  lượng chất lỏng"
+}
+{
+    "id": 239,
+    "analogy": "Nếu tiền bạc tương ứng với chất lỏng, thì lương tương ứng với ...?.",
+    "true_preds": [
+        "nguồn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với chất lỏng, thì lương tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chất lỏng"
+}
+{
+    "id": 240,
+    "analogy": "Nếu tiền bạc tương ứng với chất lỏng, thì vốn tư bản tương ứng với ...?.",
+    "true_preds": [
+        "hồ bơi",
+        "bể bơi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tiền bạc tương ứng với chất lỏng, thì vốn tư bản tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chất lỏng"
+}
+{
+    "id": 241,
+    "analogy": "Nếu kiến thức tương ứng với chất lỏng, thì tâm trí tương ứng với ...?.",
+    "true_preds": [
+        "thùng chứa"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kiến thức tương ứng với chất lỏng, thì tâm trí tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chất lỏng"
+}
+{
+    "id": 242,
+    "analogy": "Nếu kiến thức tương ứng với chất lỏng, thì ký ức tương ứng với ...?.",
+    "true_preds": [
+        "thùng chứa",
+        "ly",
+        "cốc"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kiến thức tương ứng với chất lỏng, thì ký ức tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chất lỏng"
+}
+{
+    "id": 243,
+    "analogy": "Nếu kiến thức tương ứng với chất lỏng, thì cuộc hội thoại tương ứng với ...?.",
+    "true_preds": [
+        "dòng sông"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kiến thức tương ứng với chất lỏng, thì cuộc hội thoại tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chất lỏng"
+}
+{
+    "id": 244,
+    "analogy": "Nếu kiến thức tương ứng với chất lỏng, thì sự quên lãng tương ứng với ...?.",
+    "true_preds": [
+        "sự làm rỗng",
+        "sa mạc",
+        "hoang mạc",
+        "làm rỗng",
+        "đổ ra"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kiến thức tương ứng với chất lỏng, thì sự quên lãng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chất lỏng"
+}
+{
+    "id": 245,
+    "analogy": "Nếu kiến thức tương ứng với chất lỏng, thì kho lưu trữ tương ứng với ...?.",
+    "true_preds": [
+        "hồ bơi",
+        "bể chứa"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kiến thức tương ứng với chất lỏng, thì kho lưu trữ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chất lỏng"
+}
+{
+    "id": 246,
+    "analogy": "Nếu kiến thức tương ứng với chất lỏng, thì sách tương ứng với ...?.",
+    "true_preds": [
+        "hồ bơi",
+        "bể chứa"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kiến thức tương ứng với chất lỏng, thì sách tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chất rắn"
+}
+{
+    "id": 247,
+    "analogy": "Nếu nghiên cứu tương ứng với săn bắt, thì ý tưởng tương ứng với ...?.",
+    "true_preds": [
+        "con mồi",
+        "động vật"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu nghiên cứu tương ứng với săn bắt, thì ý tưởng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  nghiên cứu"
+}
+{
+    "id": 248,
+    "analogy": "Nếu nghiên cứu tương ứng với săn bắt, thì thông tin tương ứng với ...?.",
+    "true_preds": [
+        "con mồi",
+        "động vật"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu nghiên cứu tương ứng với săn bắt, thì thông tin tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  thông tin về săn bắn"
+}
+{
+    "id": 249,
+    "analogy": "Nếu nghiên cứu tương ứng với săn bắt, thì tìm thấy tương ứng với ...?.",
+    "true_preds": [
+        "săn giết",
+        "giết chết"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu nghiên cứu tương ứng với săn bắt, thì tìm thấy tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  săn bắn"
+}
+{
+    "id": 250,
+    "analogy": "Nếu nghiên cứu tương ứng với săn bắt, thì phòng thí nghiệm tương ứng với ...?.",
+    "true_preds": [
+        "cánh đồng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu nghiên cứu tương ứng với săn bắt, thì phòng thí nghiệm tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  nghiên cứu"
+}
+{
+    "id": 251,
+    "analogy": "Nếu nghiên cứu tương ứng với săn bắt, thì nhà nghiên cứu tương ứng với ...?.",
+    "true_preds": [
+        "thợ săn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu nghiên cứu tương ứng với săn bắt, thì nhà nghiên cứu tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  săn bắt"
+}
+{
+    "id": 252,
+    "analogy": "Nếu nghiên cứu tương ứng với săn bắt, thì dụng cụ tương ứng với ...?.",
+    "true_preds": [
+        "vũ khí"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu nghiên cứu tương ứng với săn bắt, thì dụng cụ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  săn bắn"
+}
+{
+    "id": 253,
+    "analogy": "Nếu việc kinh doanh tương ứng với săn bắt, thì khách hàng tương ứng với ...?.",
+    "true_preds": [
+        "con mồi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc kinh doanh tương ứng với săn bắt, thì khách hàng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  con mồi"
+}
+{
+    "id": 254,
+    "analogy": "Nếu việc kinh doanh tương ứng với săn bắt, thì tiền bạc tương ứng với ...?.",
+    "true_preds": [
+        "con mồi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc kinh doanh tương ứng với săn bắt, thì tiền bạc tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tiền bạc"
+}
+{
+    "id": 255,
+    "analogy": "Nếu việc kinh doanh tương ứng với săn bắt, thì lợi nhuận tương ứng với ...?.",
+    "true_preds": [
+        "con mồi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc kinh doanh tương ứng với săn bắt, thì lợi nhuận tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Lợi nhuận tương ứng với việc săn bắt"
+}
+{
+    "id": 256,
+    "analogy": "Nếu việc kinh doanh tương ứng với săn bắt, thì thị trường tương ứng với ...?.",
+    "true_preds": [
+        "cánh đồng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc kinh doanh tương ứng với săn bắt, thì thị trường tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  thị trường tương ứng với săn bắn"
+}
+{
+    "id": 257,
+    "analogy": "Nếu việc kinh doanh tương ứng với săn bắt, thì doanh nhân tương ứng với ...?.",
+    "true_preds": [
+        "thợ săn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc kinh doanh tương ứng với săn bắt, thì doanh nhân tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  con người"
+}
+{
+    "id": 258,
+    "analogy": "Nếu việc kinh doanh tương ứng với săn bắt, thì sản phẩm tương ứng với ...?.",
+    "true_preds": [
+        "vũ khí"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc kinh doanh tương ứng với săn bắt, thì sản phẩm tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sản phẩm tương ứng với việc săn bắn"
+}
+{
+    "id": 259,
+    "analogy": "Nếu kết hôn tương ứng với thuyền, thì vợ chồng tương ứng với ...?.",
+    "true_preds": [
+        "hành khách",
+        "thủy thủ",
+        "thuyền trưởng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kết hôn tương ứng với thuyền, thì vợ chồng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  thuyền"
+}
+{
+    "id": 260,
+    "analogy": "Nếu kết hôn tương ứng với thuyền, thì ly hôn tương ứng với ...?.",
+    "true_preds": [
+        "đắm tàu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kết hôn tương ứng với thuyền, thì ly hôn tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  thuyền"
+}
+{
+    "id": 261,
+    "analogy": "Nếu kết hôn tương ứng với thuyền, thì cãi nhau tương ứng với ...?.",
+    "true_preds": [
+        "bão"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kết hôn tương ứng với thuyền, thì cãi nhau tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  cãi nhau tương ứng với thuyền"
+}
+{
+    "id": 262,
+    "analogy": "Nếu kết hôn tương ứng với thuyền, thì sự tức giận tương ứng với ...?.",
+    "true_preds": [
+        "cơn bão"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kết hôn tương ứng với thuyền, thì sự tức giận tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tức giận tương ứng với thuyền"
+}
+{
+    "id": 263,
+    "analogy": "Nếu kết hôn tương ứng với thuyền, thì niềm hạnh phúc tương ứng với ...?.",
+    "true_preds": [
+        "cánh buồm",
+        "gió"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kết hôn tương ứng với thuyền, thì niềm hạnh phúc tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  thuyền"
+}
+{
+    "id": 264,
+    "analogy": "Nếu kết hôn tương ứng với thuyền, thì yêu tương ứng với ...?.",
+    "true_preds": [
+        "cánh buồm",
+        "gió"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kết hôn tương ứng với thuyền, thì yêu tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Thuyền"
+}
+{
+    "id": 265,
+    "analogy": "Nếu kết hôn tương ứng với thuyền, thì ngoại tình tương ứng với ...?.",
+    "true_preds": [
+        "tảng đá",
+        "cản trở"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kết hôn tương ứng với thuyền, thì ngoại tình tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  thuyền"
+}
+{
+    "id": 266,
+    "analogy": "Nếu kết hôn tương ứng với thuyền, thì vấn đề tương ứng với ...?.",
+    "true_preds": [
+        "đá"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kết hôn tương ứng với thuyền, thì vấn đề tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  câu hỏi"
+}
+{
+    "id": 267,
+    "analogy": "Nếu kết hôn tương ứng với thuyền, thì ngôi nhà tương ứng với ...?.",
+    "true_preds": [
+        "bến neo",
+        "bến tàu",
+        "bến cảng",
+        "nơi đỗ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kết hôn tương ứng với thuyền, thì ngôi nhà tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  thuyền"
+}
+{
+    "id": 268,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì đề tài tương ứng với ...?.",
+    "true_preds": [
+        "chiến trường"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì đề tài tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 269,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì người tranh luận tương ứng với ...?.",
+    "true_preds": [
+        "chiến binh"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì người tranh luận tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 270,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì lời tuyên bố tương ứng với ...?.",
+    "true_preds": [
+        "vị trí"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì lời tuyên bố tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tương ứng với chiến tranh"
+}
+{
+    "id": 271,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì chỉ trích tương ứng với ...?.",
+    "true_preds": [
+        "tấn công"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì chỉ trích tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 272,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì tu từ học tương ứng với ...?.",
+    "true_preds": [
+        "điều động"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì tu từ học tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  lý lẽ"
+}
+{
+    "id": 273,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì sự rút lại tương ứng với ...?.",
+    "true_preds": [
+        "rút lui"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì sự rút lại tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự rút lui"
+}
+{
+    "id": 274,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì sự mất mát tương ứng với ...?.",
+    "true_preds": [
+        "đầu hàng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì sự mất mát tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự mất mát tương ứng với chiến tranh"
+}
+{
+    "id": 275,
+    "analogy": "Nếu lý lẽ tương ứng với chiến tranh, thì thắng tương ứng với ...?.",
+    "true_preds": [
+        "chiến thắng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý lẽ tương ứng với chiến tranh, thì thắng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến thắng"
+}
+{
+    "id": 276,
+    "analogy": "Nếu quốc gia tương ứng với tàu thủy, thì chủ tịch tương ứng với ...?.",
+    "true_preds": [
+        "thuyền trưởng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu quốc gia tương ứng với tàu thủy, thì chủ tịch tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chủ tịch quốc hội"
+}
+{
+    "id": 277,
+    "analogy": "Nếu quốc gia tương ứng với tàu thủy, thì đại hội tương ứng với ...?.",
+    "true_preds": [
+        "phi hành đoàn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu quốc gia tương ứng với tàu thủy, thì đại hội tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  đại hội"
+}
+{
+    "id": 278,
+    "analogy": "Nếu quốc gia tương ứng với tàu thủy, thì công dân tương ứng với ...?.",
+    "true_preds": [
+        "hành khách"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu quốc gia tương ứng với tàu thủy, thì công dân tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tàu thủy"
+}
+{
+    "id": 279,
+    "analogy": "Nếu quốc gia tương ứng với tàu thủy, thì vấn đề tương ứng với ...?.",
+    "true_preds": [
+        "cơn bão",
+        "bão"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu quốc gia tương ứng với tàu thủy, thì vấn đề tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  quốc gia"
+}
+{
+    "id": 280,
+    "analogy": "Nếu quốc gia tương ứng với tàu thủy, thì triển vọng tương ứng với ...?.",
+    "true_preds": [
+        "dự báo"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu quốc gia tương ứng với tàu thủy, thì triển vọng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tàu thủy"
+}
+{
+    "id": 281,
+    "analogy": "Nếu quốc gia tương ứng với gia đình, thì pháp luật tương ứng với ...?.",
+    "true_preds": [
+        "bố",
+        "luật lệ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu quốc gia tương ứng với gia đình, thì pháp luật tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  pháp luật tương ứng với gia đình."
+}
+{
+    "id": 282,
+    "analogy": "Nếu quốc gia tương ứng với gia đình, thì công chúng tương ứng với ...?.",
+    "true_preds": [
+        "những đứa trẻ",
+        "đứa trẻ",
+        "thành viên"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu quốc gia tương ứng với gia đình, thì công chúng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  công chúng"
+}
+{
+    "id": 283,
+    "analogy": "Nếu quốc gia tương ứng với gia đình, thì tội phạm tương ứng với ...?.",
+    "true_preds": [
+        "sự bất tuân"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu quốc gia tương ứng với gia đình, thì tội phạm tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  gia đình"
+}
+{
+    "id": 284,
+    "analogy": "Nếu quốc gia tương ứng với gia đình, thì sự giam cầm tương ứng với ...?.",
+    "true_preds": [
+        "hình phạt",
+        "trừng trị"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu quốc gia tương ứng với gia đình, thì sự giam cầm tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  giam cầm tương ứng với gia đình"
+}
+{
+    "id": 285,
+    "analogy": "Nếu quốc gia tương ứng với gia đình, thì sự giúp đỡ tương ứng với ...?.",
+    "true_preds": [
+        "nuôi dưỡng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu quốc gia tương ứng với gia đình, thì sự giúp đỡ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  gia đình"
+}
+{
+    "id": 286,
+    "analogy": "Nếu đức tin tương ứng với nghề nông, thì giáo hoàng tương ứng với ...?.",
+    "true_preds": [
+        "người chăn nuôi",
+        "người nông dân",
+        "nông dân"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu đức tin tương ứng với nghề nông, thì giáo hoàng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  nông dân"
+}
+{
+    "id": 287,
+    "analogy": "Nếu đức tin tương ứng với nghề nông, thì tín đồ tương ứng với ...?.",
+    "true_preds": [
+        "con cừu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu đức tin tương ứng với nghề nông, thì tín đồ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  nông nghiệp"
+}
+{
+    "id": 288,
+    "analogy": "Nếu đức tin tương ứng với nghề nông, thì sự thông suốt tương ứng với ...?.",
+    "true_preds": [
+        "sự thành thạo"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu đức tin tương ứng với nghề nông, thì sự thông suốt tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự thông suốt tương ứng với sự thông suốt"
+}
+{
+    "id": 289,
+    "analogy": "Nếu đức tin tương ứng với nghề nông, thì sự chuộc tội tương ứng với ...?.",
+    "true_preds": [
+        "giết mổ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu đức tin tương ứng với nghề nông, thì sự chuộc tội tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự canh tác"
+}
+{
+    "id": 290,
+    "analogy": "Nếu đức tin tương ứng với nghề nông, thì giáo đoàn tương ứng với ...?.",
+    "true_preds": [
+        "bầy đàn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu đức tin tương ứng với nghề nông, thì giáo đoàn tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  giáo đoàn tương ứng với nghề nông"
+}
+{
+    "id": 291,
+    "analogy": "Nếu tội phạm tương ứng với thú vật, thì người phạm tội tương ứng với ...?.",
+    "true_preds": [
+        "thú vật"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tội phạm tương ứng với thú vật, thì người phạm tội tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Một con chó"
+}
+{
+    "id": 292,
+    "analogy": "Nếu tội phạm tương ứng với thú vật, thì nạn nhân tương ứng với ...?.",
+    "true_preds": [
+        "con mồi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tội phạm tương ứng với thú vật, thì nạn nhân tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  nạn nhân tương ứng với con vật bị thương"
+}
+{
+    "id": 293,
+    "analogy": "Nếu tội phạm tương ứng với thú vật, thì bắt giữ tương ứng với ...?.",
+    "true_preds": [
+        "chiếm đoạt",
+        "chiếm lấy"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tội phạm tương ứng với thú vật, thì bắt giữ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  bắt giữ tương ứng với bắt giữ"
+}
+{
+    "id": 294,
+    "analogy": "Nếu tội phạm tương ứng với thú vật, thì nhà giam tương ứng với ...?.",
+    "true_preds": [
+        "lồng",
+        "lồng nhốt"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tội phạm tương ứng với thú vật, thì nhà giam tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  nhà chứa"
+}
+{
+    "id": 295,
+    "analogy": "Nếu tội phạm tương ứng với thú vật, thì cuộc điều tra tương ứng với ...?.",
+    "true_preds": [
+        "cuộc săn bắt",
+        "săn lùng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tội phạm tương ứng với thú vật, thì cuộc điều tra tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Điều tra tương ứng với một cuộc điều tra"
+}
+{
+    "id": 296,
+    "analogy": "Nếu tội phạm tương ứng với thú vật, thì sự hành quyết tương ứng với ...?.",
+    "true_preds": [
+        "sự giết",
+        "giết chết"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tội phạm tương ứng với thú vật, thì sự hành quyết tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự hành quyết tương ứng với việc giết một con vật"
+}
+{
+    "id": 297,
+    "analogy": "Nếu tội phạm tương ứng với vi-rút, thì chuỗi phạm tội tương ứng với ...?.",
+    "true_preds": [
+        "sự bùng phát",
+        "sự nhiễm trùng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tội phạm tương ứng với vi-rút, thì chuỗi phạm tội tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chuỗi vi-rút"
+}
+{
+    "id": 298,
+    "analogy": "Nếu tội phạm tương ứng với vi-rút, thì lây lan tương ứng với ...?.",
+    "true_preds": [
+        "bệnh dịch"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tội phạm tương ứng với vi-rút, thì lây lan tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  lây lan tương ứng với ...?"
+}
+{
+    "id": 299,
+    "analogy": "Nếu tội phạm tương ứng với vi-rút, thì thông tin tương ứng với ...?.",
+    "true_preds": [
+        "tiêm chủng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tội phạm tương ứng với vi-rút, thì thông tin tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  thông tin tương ứng với vi-rút"
+}
+{
+    "id": 300,
+    "analogy": "Nếu tội phạm tương ứng với vi-rút, thì giáo dục tương ứng với ...?.",
+    "true_preds": [
+        "phòng ngừa"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tội phạm tương ứng với vi-rút, thì giáo dục tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  giáo dục tương ứng với ...?"
+}
+{
+    "id": 301,
+    "analogy": "Nếu tội phạm tương ứng với vi-rút, thì nghèo tương ứng với ...?.",
+    "true_preds": [
+        "dấu hiệu",
+        "chỉ dấu",
+        "tiền thân"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tội phạm tương ứng với vi-rút, thì nghèo tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  vi-rút"
+}
+{
+    "id": 302,
+    "analogy": "Nếu sự ốm yếu tương ứng với trận đánh, thì bệnh nhân tương ứng với ...?.",
+    "true_preds": [
+        "chiến binh"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự ốm yếu tương ứng với trận đánh, thì bệnh nhân tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  bệnh nhân"
+}
+{
+    "id": 303,
+    "analogy": "Nếu sự ốm yếu tương ứng với trận đánh, thì bệnh tật tương ứng với ...?.",
+    "true_preds": [
+        "kẻ thù"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự ốm yếu tương ứng với trận đánh, thì bệnh tật tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự ốm yếu tương ứng với trận đánh"
+}
+{
+    "id": 304,
+    "analogy": "Nếu sự ốm yếu tương ứng với trận đánh, thì thuốc tương ứng với ...?.",
+    "true_preds": [
+        "vũ khí"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự ốm yếu tương ứng với trận đánh, thì thuốc tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  trận chiến"
+}
+{
+    "id": 305,
+    "analogy": "Nếu sự ốm yếu tương ứng với trận đánh, thì khoẻ mạnh tương ứng với ...?.",
+    "true_preds": [
+        "chiến thắng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự ốm yếu tương ứng với trận đánh, thì khoẻ mạnh tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  trận đấu"
+}
+{
+    "id": 306,
+    "analogy": "Nếu sự ốm yếu tương ứng với trận đánh, thì cái chết tương ứng với ...?.",
+    "true_preds": [
+        "đầu hàng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự ốm yếu tương ứng với trận đánh, thì cái chết tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  trận đánh"
+}
+{
+    "id": 307,
+    "analogy": "Nếu sự ốm yếu tương ứng với hành trình, thì kiên nhẫn tương ứng với ...?.",
+    "true_preds": [
+        "lữ khách",
+        "người du lịch"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự ốm yếu tương ứng với hành trình, thì kiên nhẫn tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự kiên nhẫn"
+}
+{
+    "id": 308,
+    "analogy": "Nếu sự ốm yếu tương ứng với hành trình, thì vi-rút tương ứng với ...?.",
+    "true_preds": [
+        "phương tiện"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự ốm yếu tương ứng với hành trình, thì vi-rút tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 309,
+    "analogy": "Nếu sự ốm yếu tương ứng với hành trình, thì bệnh dịch tương ứng với ...?.",
+    "true_preds": [
+        "phương tiện"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự ốm yếu tương ứng với hành trình, thì bệnh dịch tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  bệnh dịch tương ứng với hành trình"
+}
+{
+    "id": 310,
+    "analogy": "Nếu sự ốm yếu tương ứng với hành trình, thì chẩn đoán tương ứng với ...?.",
+    "true_preds": [
+        "trạm dừng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự ốm yếu tương ứng với hành trình, thì chẩn đoán tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 311,
+    "analogy": "Nếu sự ốm yếu tương ứng với hành trình, thì sự thuyên giảm tương ứng với ...?.",
+    "true_preds": [
+        "trạm dừng",
+        "dừng lại"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự ốm yếu tương ứng với hành trình, thì sự thuyên giảm tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự thuyên giảm"
+}
+{
+    "id": 312,
+    "analogy": "Nếu sự ốm yếu tương ứng với hành trình, thì diễn tiến tương ứng với ...?.",
+    "true_preds": [
+        "con đường"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự ốm yếu tương ứng với hành trình, thì diễn tiến tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự ốm yếu"
+}
+{
+    "id": 313,
+    "analogy": "Nếu sự ốm yếu tương ứng với hành trình, thì tình trạng tương ứng với ...?.",
+    "true_preds": [
+        "cột mốc"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự ốm yếu tương ứng với hành trình, thì tình trạng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành vi"
+}
+{
+    "id": 314,
+    "analogy": "Nếu sự ốm yếu tương ứng với hành trình, thì cái chết tương ứng với ...?.",
+    "true_preds": [
+        "điểm đến"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự ốm yếu tương ứng với hành trình, thì cái chết tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 315,
+    "analogy": "Nếu sự ốm yếu tương ứng với hành trình, thì khỏe mạnh tương ứng với ...?.",
+    "true_preds": [
+        "điểm đến"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự ốm yếu tương ứng với hành trình, thì khỏe mạnh tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự khỏe mạnh tương ứng với sự mạnh mẽ, năng lực và khả năng"
+}
+{
+    "id": 316,
+    "analogy": "Nếu sự ốm yếu tương ứng với hành trình, thì sự nhiễm trùng tương ứng với ...?.",
+    "true_preds": [
+        "nhiên liệu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự ốm yếu tương ứng với hành trình, thì sự nhiễm trùng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 317,
+    "analogy": "Nếu lý thuyết tương ứng với toà nhà, thì tiên đề tương ứng với ...?.",
+    "true_preds": [
+        "nền móng",
+        "nền tảng",
+        "móng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý thuyết tương ứng với toà nhà, thì tiên đề tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  toà nhà"
+}
+{
+    "id": 318,
+    "analogy": "Nếu lý thuyết tương ứng với toà nhà, thì định đề tương ứng với ...?.",
+    "true_preds": [
+        "khung",
+        "bộ khung"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý thuyết tương ứng với toà nhà, thì định đề tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  toà nhà"
+}
+{
+    "id": 319,
+    "analogy": "Nếu lý thuyết tương ứng với toà nhà, thì lập luận logic tương ứng với ...?.",
+    "true_preds": [
+        "khung",
+        "trụ chống đỡ",
+        "cột trụ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý thuyết tương ứng với toà nhà, thì lập luận logic tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  lập luận logic tương ứng với ...?"
+}
+{
+    "id": 320,
+    "analogy": "Nếu lý thuyết tương ứng với toà nhà, thì nhà khoa học tương ứng với ...?.",
+    "true_preds": [
+        "kiến trúc sư"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu lý thuyết tương ứng với toà nhà, thì nhà khoa học tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  khoa học"
+}
+{
+    "id": 321,
+    "analogy": "Nếu tình yêu tương ứng với hành trình, thì người yêu tương ứng với ...?.",
+    "true_preds": [
+        "lữ khách",
+        "người du lịch"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tình yêu tương ứng với hành trình, thì người yêu tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Hành trình"
+}
+{
+    "id": 322,
+    "analogy": "Nếu tình yêu tương ứng với hành trình, thì mối quan hệ tương ứng với ...?.",
+    "true_preds": [
+        "con đường",
+        "phương tiện"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tình yêu tương ứng với hành trình, thì mối quan hệ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 323,
+    "analogy": "Nếu tình yêu tương ứng với hành trình, thì sự hạnh phúc tương ứng với ...?.",
+    "true_preds": [
+        "điểm đến"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tình yêu tương ứng với hành trình, thì sự hạnh phúc tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự hoàn thành"
+}
+{
+    "id": 324,
+    "analogy": "Nếu tình yêu tương ứng với hành trình, thì sự chia ly tương ứng với ...?.",
+    "true_preds": [
+        "điểm đến",
+        "trạm dừng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tình yêu tương ứng với hành trình, thì sự chia ly tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự kết thúc"
+}
+{
+    "id": 325,
+    "analogy": "Nếu tình yêu tương ứng với hành trình, thì sự phát triển tương ứng với ...?.",
+    "true_preds": [
+        "tiến triển"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tình yêu tương ứng với hành trình, thì sự phát triển tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự phát triển"
+}
+{
+    "id": 326,
+    "analogy": "Nếu tình yêu tương ứng với hành trình, thì tình trạng tương ứng với ...?.",
+    "true_preds": [
+        "cột mốc"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tình yêu tương ứng với hành trình, thì tình trạng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 327,
+    "analogy": "Nếu tình yêu tương ứng với hành trình, thì khó khăn tương ứng với ...?.",
+    "true_preds": [
+        "trở ngại"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tình yêu tương ứng với hành trình, thì khó khăn tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  khó khăn"
+}
+{
+    "id": 328,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì não tương ứng với ...?.",
+    "true_preds": [
+        "phần cứng"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì não tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Máy tính"
+}
+{
+    "id": 329,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì tế bào thần kinh tương ứng với ...?.",
+    "true_preds": [
+        "phần cứng",
+        "dây điện"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì tế bào thần kinh tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  máy tính"
+}
+{
+    "id": 330,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì chức năng tương ứng với ...?.",
+    "true_preds": [
+        "phần mềm"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì chức năng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chức năng tương ứng với ...?"
+}
+{
+    "id": 331,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì suy nghĩ ý thức tương ứng với ...?.",
+    "true_preds": [
+        "vi xử lý",
+        "CPU",
+        "bộ xử lý"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì suy nghĩ ý thức tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Máy tính"
+}
+{
+    "id": 332,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì ký ức tương ứng với ...?.",
+    "true_preds": [
+        "RAM",
+        "bộ nhớ truy xuất",
+        "bộ nhớ tạm",
+        "bộ nhớ"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì ký ức tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  máy tính"
+}
+{
+    "id": 333,
+    "analogy": "Nếu tâm trí tương ứng với máy tính, thì đầu vào tương ứng với ...?.",
+    "true_preds": [
+        "dữ liệu"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu tâm trí tương ứng với máy tính, thì đầu vào tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  đầu vào"
+}
+{
+    "id": 334,
+    "analogy": "Nếu ý tưởng tương ứng với đồ ăn, thì sự tò mò tương ứng với ...?.",
+    "true_preds": [
+        "sự thèm ăn",
+        "sự đói"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với đồ ăn, thì sự tò mò tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự tò mò tương ứng với đồ ăn"
+}
+{
+    "id": 335,
+    "analogy": "Nếu ý tưởng tương ứng với đồ ăn, thì sự thú vị tương ứng với ...?.",
+    "true_preds": [
+        "hương vị"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với đồ ăn, thì sự thú vị tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  đồ ăn"
+}
+{
+    "id": 336,
+    "analogy": "Nếu ý tưởng tương ứng với đồ ăn, thì sự suy nghĩ tương ứng với ...?.",
+    "true_preds": [
+        "sự nấu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với đồ ăn, thì sự suy nghĩ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự suy nghĩ tương ứng với đồ ăn"
+}
+{
+    "id": 337,
+    "analogy": "Nếu ý tưởng tương ứng với đồ ăn, thì tính nguyên bản tương ứng với ...?.",
+    "true_preds": [
+        "sự tươi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với đồ ăn, thì tính nguyên bản tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  đồ ăn"
+}
+{
+    "id": 338,
+    "analogy": "Nếu ý tưởng tương ứng với đồ ăn, thì sự không thích hợp tương ứng với ...?.",
+    "true_preds": [
+        "sự cũ",
+        "sự hỏng",
+        "sự ôi thiu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với đồ ăn, thì sự không thích hợp tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  không thích hợp"
+}
+{
+    "id": 339,
+    "analogy": "Nếu ý tưởng tương ứng với đồ ăn, thì sự khiêu khích tương ứng với ...?.",
+    "true_preds": [
+        "sự nêm nếm gia vị",
+        "sự nêm nếm"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với đồ ăn, thì sự khiêu khích tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự thèm muốn"
+}
+{
+    "id": 340,
+    "analogy": "Nếu ý tưởng tương ứng với đồ ăn, thì học hỏi tương ứng với ...?.",
+    "true_preds": [
+        "dinh dưỡng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu ý tưởng tương ứng với đồ ăn, thì học hỏi tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  đồ ăn"
+}
+{
+    "id": 341,
+    "analogy": "Nếu tham vọng tương ứng với sự đói, thì sự công nhận tương ứng với ...?.",
+    "true_preds": [
+        "đồ ăn",
+        "dinh dưỡng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tham vọng tương ứng với sự đói, thì sự công nhận tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự đói"
+}
+{
+    "id": 342,
+    "analogy": "Nếu tham vọng tương ứng với sự đói, thì sự nuôi dưỡng tương ứng với ...?.",
+    "true_preds": [
+        "đồ ăn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tham vọng tương ứng với sự đói, thì sự nuôi dưỡng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự nuôi dưỡng tương ứng với sự đói"
+}
+{
+    "id": 343,
+    "analogy": "Nếu tham vọng tương ứng với sự đói, thì thành tựu tương ứng với ...?.",
+    "true_preds": [
+        "sự no đủ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tham vọng tương ứng với sự đói, thì thành tựu tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự đói"
+}
+{
+    "id": 344,
+    "analogy": "Nếu tham vọng tương ứng với sự đói, thì sự tự mãn tương ứng với ...?.",
+    "true_preds": [
+        "sự no đủ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tham vọng tương ứng với sự đói, thì sự tự mãn tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự đói"
+}
+{
+    "id": 345,
+    "analogy": "Nếu tham vọng tương ứng với sự đói, thì sự cạnh tranh tương ứng với ...?.",
+    "true_preds": [
+        "sự khan hiếm"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tham vọng tương ứng với sự đói, thì sự cạnh tranh tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự đói"
+}
+{
+    "id": 346,
+    "analogy": "Nếu tham vọng tương ứng với sự đói, thì sự thất bại tương ứng với ...?.",
+    "true_preds": [
+        "nạn đói"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tham vọng tương ứng với sự đói, thì sự thất bại tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự thất bại tương ứng với sự đói"
+}
+{
+    "id": 347,
+    "analogy": "Nếu chính trị tương ứng với sự tán tỉnh, thì đương nhiệm tương ứng với ...?.",
+    "true_preds": [
+        "người cầu hôn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với sự tán tỉnh, thì đương nhiệm tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự tán tỉnh"
+}
+{
+    "id": 348,
+    "analogy": "Nếu chính trị tương ứng với sự tán tỉnh, thì chính trị gia tương ứng với ...?.",
+    "true_preds": [
+        "người cầu hôn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với sự tán tỉnh, thì chính trị gia tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự tán tỉnh"
+}
+{
+    "id": 349,
+    "analogy": "Nếu chính trị tương ứng với sự tán tỉnh, thì công chúng tương ứng với ...?.",
+    "true_preds": [
+        "đàn bà"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với sự tán tỉnh, thì công chúng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự tán tỉnh"
+}
+{
+    "id": 350,
+    "analogy": "Nếu chính trị tương ứng với sự tán tỉnh, thì người thách đấu tương ứng với ...?.",
+    "true_preds": [
+        "đối thủ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với sự tán tỉnh, thì người thách đấu tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự tán tỉnh"
+}
+{
+    "id": 351,
+    "analogy": "Nếu chính trị tương ứng với sự tán tỉnh, thì vận động tương ứng với ...?.",
+    "true_preds": [
+        "đang ve vãn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với sự tán tỉnh, thì vận động tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Sự tán tỉnh"
+}
+{
+    "id": 352,
+    "analogy": "Nếu dòng code tương ứng với vi-rút, thì phần mềm độc hại tương ứng với ...?.",
+    "true_preds": [
+        "vi-rút"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu dòng code tương ứng với vi-rút, thì phần mềm độc hại tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  phần mềm độc hại"
+}
+{
+    "id": 353,
+    "analogy": "Nếu dòng code tương ứng với vi-rút, thì sự sao chép tương ứng với ...?.",
+    "true_preds": [
+        "sự sinh sản"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu dòng code tương ứng với vi-rút, thì sự sao chép tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự sao chép"
+}
+{
+    "id": 354,
+    "analogy": "Nếu dòng code tương ứng với vi-rút, thì sự cài đặt tương ứng với ...?.",
+    "true_preds": [
+        "sự nhiễm trùng"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu dòng code tương ứng với vi-rút, thì sự cài đặt tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự cài đặt tương ứng với sự khởi động"
+}
+{
+    "id": 355,
+    "analogy": "Nếu dòng code tương ứng với vi-rút, thì sự xoá bỏ tương ứng với ...?.",
+    "true_preds": [
+        "sự diệt trừ"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu dòng code tương ứng với vi-rút, thì sự xoá bỏ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự xoá bỏ tương ứng với sự diệt chủng"
+}
+{
+    "id": 356,
+    "analogy": "Nếu dòng code tương ứng với vi-rút, thì phần mềm diệt vi-rút tương ứng với ...?.",
+    "true_preds": [
+        "vắc-xin"
+    ],
+    "analogy_category": "science",
+    "response": "Trả lời câu hỏi: Nếu dòng code tương ứng với vi-rút, thì phần mềm diệt vi-rút tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  phần mềm diệt vi-rút tương ứng với ...?"
+}
+{
+    "id": 357,
+    "analogy": "Nếu tình yêu tương ứng với sự buôn bán, thì con người tương ứng với ...?.",
+    "true_preds": [
+        "người mua",
+        "người bán"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tình yêu tương ứng với sự buôn bán, thì con người tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  người buôn bán"
+}
+{
+    "id": 358,
+    "analogy": "Nếu tình yêu tương ứng với sự buôn bán, thì thuộc tính tương ứng với ...?.",
+    "true_preds": [
+        "hàng hóa",
+        "tiền tệ",
+        "đồng tiền"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tình yêu tương ứng với sự buôn bán, thì thuộc tính tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự buôn bán"
+}
+{
+    "id": 359,
+    "analogy": "Nếu tình yêu tương ứng với sự buôn bán, thì sự cam kết tương ứng với ...?.",
+    "true_preds": [
+        "điều khoản"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tình yêu tương ứng với sự buôn bán, thì sự cam kết tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự buôn bán"
+}
+{
+    "id": 360,
+    "analogy": "Nếu xã hội tương ứng với xe lửa, thì công dân tương ứng với ...?.",
+    "true_preds": [
+        "hành khách"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu xã hội tương ứng với xe lửa, thì công dân tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  công dân tương ứng với... tàu hỏa"
+}
+{
+    "id": 361,
+    "analogy": "Nếu xã hội tương ứng với xe lửa, thì mọi người tương ứng với ...?.",
+    "true_preds": [
+        "hành khách"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu xã hội tương ứng với xe lửa, thì mọi người tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  xe lửa"
+}
+{
+    "id": 362,
+    "analogy": "Nếu xã hội tương ứng với xe lửa, thì pháp luật tương ứng với ...?.",
+    "true_preds": [
+        "đường ray"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu xã hội tương ứng với xe lửa, thì pháp luật tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Luật pháp"
+}
+{
+    "id": 363,
+    "analogy": "Nếu xã hội tương ứng với xe lửa, thì hiến pháp tương ứng với ...?.",
+    "true_preds": [
+        "đường ray"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu xã hội tương ứng với xe lửa, thì hiến pháp tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Hiến pháp tương ứng với đường sắt"
+}
+{
+    "id": 364,
+    "analogy": "Nếu xã hội tương ứng với xe lửa, thì lịch sử tương ứng với ...?.",
+    "true_preds": [
+        "tuyến đường",
+        "hành trình"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu xã hội tương ứng với xe lửa, thì lịch sử tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Xe lửa"
+}
+{
+    "id": 365,
+    "analogy": "Nếu xã hội tương ứng với xe lửa, thì giai cấp tương ứng với ...?.",
+    "true_preds": [
+        "toa tàu",
+        "toa xe",
+        "toa"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu xã hội tương ứng với xe lửa, thì giai cấp tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  xe lửa"
+}
+{
+    "id": 366,
+    "analogy": "Nếu xã hội tương ứng với xe lửa, thì nhà lãnh đạo tương ứng với ...?.",
+    "true_preds": [
+        "người lái",
+        "người lái tàu",
+        "lái tàu",
+        "tài xế"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu xã hội tương ứng với xe lửa, thì nhà lãnh đạo tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tàu trưởng"
+}
+{
+    "id": 367,
+    "analogy": "Nếu xã hội tương ứng với xe lửa, thì hộ chiếu tương ứng với ...?.",
+    "true_preds": [
+        "vé",
+        "giấy thông hành"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu xã hội tương ứng với xe lửa, thì hộ chiếu tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tàu hỏa"
+}
+{
+    "id": 368,
+    "analogy": "Nếu xã hội tương ứng với xe lửa, thì tương lai tương ứng với ...?.",
+    "true_preds": [
+        "điểm đến"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu xã hội tương ứng với xe lửa, thì tương lai tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tương ứng với tàu điện ngầm"
+}
+{
+    "id": 369,
+    "analogy": "Nếu xã hội tương ứng với xe lửa, thì ngân sách tương ứng với ...?.",
+    "true_preds": [
+        "nhiên liệu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu xã hội tương ứng với xe lửa, thì ngân sách tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  ngân sách tương ứng với..."
+}
+{
+    "id": 370,
+    "analogy": "Nếu sự nghiệp tương ứng với hành trình, thì giáo dục tương ứng với ...?.",
+    "true_preds": [
+        "nhiên liệu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với hành trình, thì giáo dục tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 371,
+    "analogy": "Nếu sự nghiệp tương ứng với hành trình, thì kỹ năng tương ứng với ...?.",
+    "true_preds": [
+        "nhiên liệu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với hành trình, thì kỹ năng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 372,
+    "analogy": "Nếu sự nghiệp tương ứng với hành trình, thì công việc tương ứng với ...?.",
+    "true_preds": [
+        "chuyên chở",
+        "nhà ga"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với hành trình, thì công việc tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự nghiệp tương ứng với hành trình"
+}
+{
+    "id": 373,
+    "analogy": "Nếu sự nghiệp tương ứng với hành trình, thì kinh nghiệm tương ứng với ...?.",
+    "true_preds": [
+        "hành lý"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với hành trình, thì kinh nghiệm tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tương ứng với một chuyến đi"
+}
+{
+    "id": 374,
+    "analogy": "Nếu sự nghiệp tương ứng với hành trình, thì đồng nghiệp tương ứng với ...?.",
+    "true_preds": [
+        "lữ khách",
+        "người du lịch"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với hành trình, thì đồng nghiệp tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 375,
+    "analogy": "Nếu sự nghiệp tương ứng với hành trình, thì người lao động tương ứng với ...?.",
+    "true_preds": [
+        "lữ khách",
+        "người du lịch"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với hành trình, thì người lao động tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 376,
+    "analogy": "Nếu sự nghiệp tương ứng với hành trình, thì nghỉ hưu tương ứng với ...?.",
+    "true_preds": [
+        "điểm đến",
+        "đích đến"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với hành trình, thì nghỉ hưu tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  sự nghiệp"
+}
+{
+    "id": 377,
+    "analogy": "Nếu sự nghiệp tương ứng với hành trình, thì văn phòng tương ứng với ...?.",
+    "true_preds": [
+        "toa xe"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với hành trình, thì văn phòng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 378,
+    "analogy": "Nếu sự nghiệp tương ứng với hành trình, thì ông chủ tương ứng với ...?.",
+    "true_preds": [
+        "người hướng dẫn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với hành trình, thì ông chủ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  hành trình"
+}
+{
+    "id": 379,
+    "analogy": "Nếu sự nghiệp tương ứng với hành trình, thì sự tài trợ vốn tương ứng với ...?.",
+    "true_preds": [
+        "tấm vé",
+        "thông hành"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu sự nghiệp tương ứng với hành trình, thì sự tài trợ vốn tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tương ứng với hành trình"
+}
+{
+    "id": 380,
+    "analogy": "Nếu nhà nước tương ứng với gia đình, thì chủ tịch tương ứng với ...?.",
+    "true_preds": [
+        "bố"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu nhà nước tương ứng với gia đình, thì chủ tịch tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  gia đình"
+}
+{
+    "id": 381,
+    "analogy": "Nếu nhà nước tương ứng với gia đình, thì thống đốc tương ứng với ...?.",
+    "true_preds": [
+        "bố"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu nhà nước tương ứng với gia đình, thì thống đốc tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  người nắm quyền"
+}
+{
+    "id": 382,
+    "analogy": "Nếu nhà nước tương ứng với gia đình, thì công dân tương ứng với ...?.",
+    "true_preds": [
+        "đứa trẻ",
+        "anh em",
+        "họ hàng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu nhà nước tương ứng với gia đình, thì công dân tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  công dân tương ứng với gia đình"
+}
+{
+    "id": 383,
+    "analogy": "Nếu nhà nước tương ứng với gia đình, thì pháp luật tương ứng với ...?.",
+    "true_preds": [
+        "quy tắc",
+        "luật lệ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu nhà nước tương ứng với gia đình, thì pháp luật tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  gia đình"
+}
+{
+    "id": 384,
+    "analogy": "Nếu nhà nước tương ứng với gia đình, thì chính phủ tương ứng với ...?.",
+    "true_preds": [
+        "cha mẹ"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu nhà nước tương ứng với gia đình, thì chính phủ tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  gia đình"
+}
+{
+    "id": 385,
+    "analogy": "Nếu nhà nước tương ứng với gia đình, thì trợ cấp tương ứng với ...?.",
+    "true_preds": [
+        "đồ ăn",
+        "dinh dưỡng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu nhà nước tương ứng với gia đình, thì trợ cấp tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  gia đình"
+}
+{
+    "id": 386,
+    "analogy": "Nếu nhà nước tương ứng với gia đình, thì đất nước tương ứng với ...?.",
+    "true_preds": [
+        "nhà"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu nhà nước tương ứng với gia đình, thì đất nước tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  gia đình"
+}
+{
+    "id": 387,
+    "analogy": "Nếu chính trị tương ứng với trò chơi, thì chính trị gia tương ứng với ...?.",
+    "true_preds": [
+        "người chơi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với trò chơi, thì chính trị gia tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  người chơi"
+}
+{
+    "id": 388,
+    "analogy": "Nếu chính trị tương ứng với trò chơi, thì cuộc bầu cử tương ứng với ...?.",
+    "true_preds": [
+        "cược",
+        "cá cược"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với trò chơi, thì cuộc bầu cử tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  một ván cờ"
+}
+{
+    "id": 389,
+    "analogy": "Nếu chính trị tương ứng với trò chơi, thì pháp luật tương ứng với ...?.",
+    "true_preds": [
+        "quy tắc"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với trò chơi, thì pháp luật tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Luật"
+}
+{
+    "id": 390,
+    "analogy": "Nếu chính trị tương ứng với trò chơi, thì quốc hội tương ứng với ...?.",
+    "true_preds": [
+        "sân chơi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với trò chơi, thì quốc hội tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Trò chơi"
+}
+{
+    "id": 391,
+    "analogy": "Nếu chính trị tương ứng với trò chơi, thì báo chí truyền thông tương ứng với ...?.",
+    "true_preds": [
+        "quả bóng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với trò chơi, thì báo chí truyền thông tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Trò chơi"
+}
+{
+    "id": 392,
+    "analogy": "Nếu chính trị tương ứng với trò chơi, thì công dân tương ứng với ...?.",
+    "true_preds": [
+        "món đồ chơi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với trò chơi, thì công dân tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  dân chủ"
+}
+{
+    "id": 393,
+    "analogy": "Nếu chính trị tương ứng với nhà hát, thì chính trị gia tương ứng với ...?.",
+    "true_preds": [
+        "diễn viên"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với nhà hát, thì chính trị gia tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  diễn viên"
+}
+{
+    "id": 394,
+    "analogy": "Nếu chính trị tương ứng với nhà hát, thì chiến dịch tương ứng với ...?.",
+    "true_preds": [
+        "hiệu suất",
+        "trình diễn"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với nhà hát, thì chiến dịch tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  kịch"
+}
+{
+    "id": 395,
+    "analogy": "Nếu chính trị tương ứng với nhà hát, thì quốc hội tương ứng với ...?.",
+    "true_preds": [
+        "sân khấu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với nhà hát, thì quốc hội tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  nhà hát"
+}
+{
+    "id": 396,
+    "analogy": "Nếu chính trị tương ứng với nhà hát, thì báo chí truyền thông tương ứng với ...?.",
+    "true_preds": [
+        "nhà phê bình",
+        "tờ quảng cáo"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với nhà hát, thì báo chí truyền thông tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  nhà hát"
+}
+{
+    "id": 397,
+    "analogy": "Nếu chính trị tương ứng với nhà hát, thì quần chúng tương ứng với ...?.",
+    "true_preds": [
+        "khán giả"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với nhà hát, thì quần chúng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  khán giả"
+}
+{
+    "id": 398,
+    "analogy": "Nếu chính trị tương ứng với nhà hát, thì công dân tương ứng với ...?.",
+    "true_preds": [
+        "khán giả"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với nhà hát, thì công dân tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  công chúng"
+}
+{
+    "id": 399,
+    "analogy": "Nếu chính trị tương ứng với máy móc, thì pháp luật tương ứng với ...?.",
+    "true_preds": [
+        "thuật toán",
+        "thủ tục",
+        "hướng dẫn",
+        "quy trình"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với máy móc, thì pháp luật tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  máy móc"
+}
+{
+    "id": 400,
+    "analogy": "Nếu chính trị tương ứng với máy móc, thì chủ tịch tương ứng với ...?.",
+    "true_preds": [
+        "người điều hành"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với máy móc, thì chủ tịch tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  máy móc"
+}
+{
+    "id": 401,
+    "analogy": "Nếu chính trị tương ứng với máy móc, thì báo chí truyền thông tương ứng với ...?.",
+    "true_preds": [
+        "dầu",
+        "nhiên liệu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với máy móc, thì báo chí truyền thông tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  máy móc"
+}
+{
+    "id": 402,
+    "analogy": "Nếu chính trị tương ứng với máy móc, thì chiến dịch tương ứng với ...?.",
+    "true_preds": [
+        "dầu",
+        "nhiên liệu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với máy móc, thì chiến dịch tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến dịch"
+}
+{
+    "id": 403,
+    "analogy": "Nếu chính trị tương ứng với máy móc, thì tiền bạc tương ứng với ...?.",
+    "true_preds": [
+        "dầu",
+        "nhiên liệu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với máy móc, thì tiền bạc tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  máy móc"
+}
+{
+    "id": 404,
+    "analogy": "Nếu chính trị tương ứng với máy móc, thì khủng hoảng tương ứng với ...?.",
+    "true_preds": [
+        "sự cố"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với máy móc, thì khủng hoảng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  khủng hoảng"
+}
+{
+    "id": 405,
+    "analogy": "Nếu chính trị tương ứng với máy móc, thì tham nhũng tương ứng với ...?.",
+    "true_preds": [
+        "rỉ sét"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu chính trị tương ứng với máy móc, thì tham nhũng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  tham nhũng tương ứng với ...?"
+}
+{
+    "id": 406,
+    "analogy": "Nếu kết hôn tương ứng với trò chơi, thì vợ chồng tương ứng với ...?.",
+    "true_preds": [
+        "người chơi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kết hôn tương ứng với trò chơi, thì vợ chồng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Trò chơi"
+}
+{
+    "id": 407,
+    "analogy": "Nếu kết hôn tương ứng với trò chơi, thì nhà tương ứng với ...?.",
+    "true_preds": [
+        "sân chơi"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kết hôn tương ứng với trò chơi, thì nhà tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  nhà tương ứng với ...?"
+}
+{
+    "id": 408,
+    "analogy": "Nếu kết hôn tương ứng với trò chơi, thì cuộc cãi vã tương ứng với ...?.",
+    "true_preds": [
+        "cuộc thi đấu"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kết hôn tương ứng với trò chơi, thì cuộc cãi vã tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  cuộc cãi vã tương ứng với cuộc sống hôn nhân"
+}
+{
+    "id": 409,
+    "analogy": "Nếu kết hôn tương ứng với trò chơi, thì ly hôn tương ứng với ...?.",
+    "true_preds": [
+        "sự đánh bại",
+        "sự mất mát",
+        "thất bại"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu kết hôn tương ứng với trò chơi, thì ly hôn tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  ly hôn tương ứng với ...?"
+}
+{
+    "id": 410,
+    "analogy": "Nếu việc kinh doanh tương ứng với chiến tranh, thì đối thủ cạnh tranh tương ứng với ...?.",
+    "true_preds": [
+        "kẻ thù"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc kinh doanh tương ứng với chiến tranh, thì đối thủ cạnh tranh tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  đối thủ cạnh tranh tương ứng với... chiến tranh"
+}
+{
+    "id": 411,
+    "analogy": "Nếu việc kinh doanh tương ứng với chiến tranh, thì thị trường tương ứng với ...?.",
+    "true_preds": [
+        "chiến trường"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc kinh doanh tương ứng với chiến tranh, thì thị trường tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 412,
+    "analogy": "Nếu việc kinh doanh tương ứng với chiến tranh, thì tiền bạc tương ứng với ...?.",
+    "true_preds": [
+        "vũ khí"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc kinh doanh tương ứng với chiến tranh, thì tiền bạc tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 413,
+    "analogy": "Nếu việc kinh doanh tương ứng với chiến tranh, thì sản phẩm tương ứng với ...?.",
+    "true_preds": [
+        "vũ khí"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc kinh doanh tương ứng với chiến tranh, thì sản phẩm tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 414,
+    "analogy": "Nếu việc kinh doanh tương ứng với chiến tranh, thì luật sư tương ứng với ...?.",
+    "true_preds": [
+        "vũ khí",
+        "lính"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc kinh doanh tương ứng với chiến tranh, thì luật sư tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 415,
+    "analogy": "Nếu việc kinh doanh tương ứng với chiến tranh, thì người lao động tương ứng với ...?.",
+    "true_preds": [
+        "lính"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc kinh doanh tương ứng với chiến tranh, thì người lao động tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 416,
+    "analogy": "Nếu việc kinh doanh tương ứng với chiến tranh, thì thu nhập tương ứng với ...?.",
+    "true_preds": [
+        "chiến tích",
+        "chiến lợi phẩm"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc kinh doanh tương ứng với chiến tranh, thì thu nhập tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 417,
+    "analogy": "Nếu việc kinh doanh tương ứng với chiến tranh, thì lợi nhuận tương ứng với ...?.",
+    "true_preds": [
+        "chiến tích",
+        "chiến lợi phẩm"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc kinh doanh tương ứng với chiến tranh, thì lợi nhuận tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 418,
+    "analogy": "Nếu việc kinh doanh tương ứng với chiến tranh, thì khách hàng tương ứng với ...?.",
+    "true_preds": [
+        "chiến tích",
+        "chiến lợi phẩm"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc kinh doanh tương ứng với chiến tranh, thì khách hàng tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 419,
+    "analogy": "Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với ...?.",
+    "true_preds": [
+        "tướng"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc kinh doanh tương ứng với chiến tranh, thì giám đốc điều hành tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 420,
+    "analogy": "Nếu việc kinh doanh tương ứng với chiến tranh, thì công ty tương ứng với ...?.",
+    "true_preds": [
+        "quân đội"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc kinh doanh tương ứng với chiến tranh, thì công ty tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 421,
+    "analogy": "Nếu việc kinh doanh tương ứng với chiến tranh, thì người lao động tương ứng với ...?.",
+    "true_preds": [
+        "quân đội",
+        "đội quân"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu việc kinh doanh tương ứng với chiến tranh, thì người lao động tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  chiến tranh"
+}
+{
+    "id": 422,
+    "analogy": "Nếu tội phạm tương ứng với bệnh tật, thì kẻ phạm tội tương ứng với ...?.",
+    "true_preds": [
+        "vi-rút",
+        "vi khuẩn",
+        "ký sinh trùng",
+        "bệnh tật"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tội phạm tương ứng với bệnh tật, thì kẻ phạm tội tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  Bệnh tật"
+}
+{
+    "id": 423,
+    "analogy": "Nếu tội phạm tương ứng với bệnh tật, thì việc xét xử tương ứng với ...?.",
+    "true_preds": [
+        "sự đánh giá"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tội phạm tương ứng với bệnh tật, thì việc xét xử tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  bệnh tật"
+}
+{
+    "id": 424,
+    "analogy": "Nếu tội phạm tương ứng với bệnh tật, thì nhà tù tương ứng với ...?.",
+    "true_preds": [
+        "cách ly",
+        "khu trú"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tội phạm tương ứng với bệnh tật, thì nhà tù tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  bệnh tật"
+}
+{
+    "id": 425,
+    "analogy": "Nếu tội phạm tương ứng với bệnh tật, thì lời tuyên án tương ứng với ...?.",
+    "true_preds": [
+        "chẩn đoán"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tội phạm tương ứng với bệnh tật, thì lời tuyên án tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  lời tuyên án tương ứng với bệnh tật"
+}
+{
+    "id": 426,
+    "analogy": "Nếu tội phạm tương ứng với bệnh tật, thì hình phạt tương ứng với ...?.",
+    "true_preds": [
+        "ca phẫu thuật",
+        "chữa bệnh",
+        "phương thuốc",
+        "thuốc men"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tội phạm tương ứng với bệnh tật, thì hình phạt tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  bệnh tật"
+}
+{
+    "id": 427,
+    "analogy": "Nếu tội phạm tương ứng với bệnh tật, thì xã hội tương ứng với ...?.",
+    "true_preds": [
+        "bệnh nhân"
+    ],
+    "analogy_category": "metaphor",
+    "response": "Trả lời câu hỏi: Nếu tội phạm tương ứng với bệnh tật, thì xã hội tương ứng với ...?. Diễn giải câu trả lời với suy luận từng bước.  bệnh tật"
+}

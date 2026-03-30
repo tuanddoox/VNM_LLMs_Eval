@@ -1,0 +1,302 @@
+[
+    {
+        "source_eng": "able",
+        "target_eng": "unable/incapable/incompetent/unequal",
+        "source_vnm": "có thể",
+        "target_vnm": "không thể/không có khả năng/bất tài/không bình đẳng/không có năng lực"
+    },
+    {
+        "source_eng": "abundant",
+        "target_eng": "scarce/rare/tight/meager/meagre/meagerly/stingy/scrimpy/insufficient/deficient",
+        "source_vnm": "dồi dào",
+        "target_vnm": "khan hiếm/thiếu thốn/hiếm/ít ỏi/keo kiệt/kín đáo/hiếm"
+    },
+    {
+        "source_eng": "aware",
+        "target_eng": "unaware/oblivious/unmindful/unconscious/unsuspecting/asleep/insensible/unconscious/unwitting/ignorant/indifferent/oblivious",
+        "source_vnm": "nhận thức",
+        "target_vnm": "không có nhận thức/vô cảm/không biết/vô thức/không để ý/không có ý thức/ngủ/vô minh/thờ ơ/không cố ý/không nghi ngờ/không chú ý"
+    },
+    {
+        "source_eng": "beautiful",
+        "target_eng": "ugly/disfigured/evil-looking/fugly/grotesque/monstrous/hideous/repulsive/ill-favored/ill-favoured/scrofulous/unlovely/unpicturesque/unsightly/displeasing/unattractive/awkward",
+        "source_vnm": "xinh đẹp",
+        "target_vnm": "xấu/trông xấu xa/biến dạng/không hấp dẫn/bầm dập/không đáng yêu/kỳ cục/ghê tởm/khó coi/quái dị/xấu xí/khó xử/tồi tệ/không đẹp"
+    },
+    {
+        "source_eng": "big",
+        "target_eng": "small/atomic/subatomic/bantam/diminutive/lilliputian/midget/petite/tiny/flyspeck/bitty/bittie/teensy/teentsy/teeny/wee/weeny/weensy/teensy-weensy/teeny-weeny/itty-bitty/itsy-bitsy/dinky/dwarfish/elfin/elflike/gnomish/half-size/infinitesimal/minute/lesser/microscopic/microscopical/micro/miniature/minuscule/miniscule/olive-sized/pocket-size/pocket-sized/pocketable/puny/runty/shrimpy/slender/slim/smaller/littler/smallish/small-scale/undersize/undersized",
+        "source_vnm": "to",
+        "target_vnm": "bé/lùn/bé tí/hạt nhân/li ti/vô hạn nhỏ/nửa kích thước/nhỏ xíu/tôm/tin hin/liu tiu/vi mô/nhỏ bé/gà lùn/nhỏ nhắn/quy mô nhỏ/cực nhỏ/siêu nhỏ/có thể bỏ túi/kích thước bỏ túi/nguyên tử/phân tử/quá nhỏ/nhỏ/thu nhỏ/mảnh mai/cục mịch/cá lùn/nhỏ hơn/hạ nguyên tử/kích thước ô liu/phút/siêu nhỏ"
+    },
+    {
+        "source_eng": "bright",
+        "target_eng": "pale/colorless/colourless/dull/neutral/pale/white/bleached/faded/washed-out/washy/drab/somber/sombre/dulled/greyed/etiolate/etiolated/lurid/waxen/waxlike/waxy/whitened",
+        "source_vnm": "sáng",
+        "target_vnm": "xỉn/trung tính/xám/xỉn màu/không màu/tối tăm/lờn màu/rậm màu/rửa trôi/sáng bóng/nhạt/phai màu/u ám/đen/sáp/tẩy trắng/trắng/nhợt nhạt"
+    },
+    {
+        "source_eng": "cheap",
+        "target_eng": "expensive/big-ticket/high-ticket/costly/dear/high-priced/pricey/pricy/dearly-won/overpriced/valuable",
+        "source_vnm": "rẻ",
+        "target_vnm": "đắt/giá quá cao/giá cao/có giá trị/giá đắt/đắt đỏ"
+    },
+    {
+        "source_eng": "clean",
+        "target_eng": "dirty/soiled/unclean/augean/bedraggled/draggled/befouled/fouled/begrimed/dingy/grimy/grubby/grungy/raunchy/black/smutty/buggy/cobwebby/dirty-faced/feculent/filthy/foul/nasty/flyblown/squalid/sordid/greasy/oily/lousy/maculate/mucky/muddy/ratty/scummy/smudgy/snotty/snot-nosed/sooty/travel-soiled/travel-stained/uncleanly/unswept/unwashed",
+        "source_vnm": "sạch",
+        "target_vnm": "bẩn/mặt bẩn/không được rửa/chuột/thô lỗ/ruồi bay/nước mũi/nhờn/lỗi lạc/nhờn nhờn/thối rữa/lầy lội/mạng nhện/đen/bẩn thỉu/mùi hôi thối/vết bẩn/kéo lê/không sạch/vấy bẩn khi đi du lịch/không được quét dọn/bẩn thỉu khi đi du lịch/dơ bẩn/dầu"
+    },
+    {
+        "source_eng": "clear",
+        "target_eng": "vague/obscure/unclear/undefined/indefinable/undefinable",
+        "source_vnm": "rõ ràng",
+        "target_vnm": "không rõ ràng/không xác định/tối nghĩa/không thể định nghĩa/mơ hồ"
+    },
+    {
+        "source_eng": "close",
+        "target_eng": "distant/remote/removed/far/faraway/",
+        "source_vnm": "gần",
+        "target_vnm": "xa/xa xôi/xa lắm/xa cách"
+    },
+    {
+        "source_eng": "colorful",
+        "target_eng": "colorless/colourless/dull/neutral/pale/white/bleached/faded/washed-out/washy/drab/somber/sombre/dulled/greyed/etiolate/etiolated/lurid/waxen/waxlike/waxy/whitened",
+        "source_vnm": "đầy màu sắc",
+        "target_vnm": "không màu/trung tính/bị rửa trôi/xám/xỉn màu/rùng rợn/tối tăm/lờn màu/giống sáp/u ám/nhợt nhạt/phai màu/đen/sáp/tẩy trắng/trắng"
+    },
+    {
+        "source_eng": "common",
+        "target_eng": "rare/infrequent/scarce/uncommon/extraordinary",
+        "source_vnm": "phổ biến",
+        "target_vnm": "hiếm/ít khi/phi thường/không phổ biến"
+    },
+    {
+        "source_eng": "competent",
+        "target_eng": "incompetent/unskilled/unqualified/inefficient/unqualified/unskilled",
+        "source_vnm": "có năng lực",
+        "target_vnm": "không đủ trình độ/không đủ năng lực/không có kỹ năng/không hiệu quả"
+    },
+    {
+        "source_eng": "concerned",
+        "target_eng": "unconcerned/blase/blithe/casual/insouciant/nonchalant/degage/detached/uninvolved/indifferent/careless/uninvolved/untroubled",
+        "source_vnm": "lo lắng",
+        "target_vnm": "lơ là/vô tư/không bận tâm/không lo lắng/vui vẻ/trơ lì/thờ ơ/không quan tâm/tách biệt/bình thường/không liên quan"
+    },
+    {
+        "source_eng": "cooked",
+        "target_eng": "raw/half-baked/fresh/natural/underdone/rare/uncooked/untoasted",
+        "source_vnm": "đã nấu chín",
+        "target_vnm": "tái/nướng dở/chưa nấu/chưa nướng/tự nhiên/chưa chín/sống/tươi"
+    },
+    {
+        "source_eng": "dangerous",
+        "target_eng": "safe/fail-safe/risk-free/riskless/unhazardous/safe-and-sound/unhurt/harmless/invulnerable/secure/uninjured",
+        "source_vnm": "nguy hiểm",
+        "target_vnm": "an toàn/không rủi ro/an toàn tuyệt đối/vô hại/không nguy hiểm/không bị thương/an toàn và lành mạnh"
+    },
+    {
+        "source_eng": "decisive",
+        "target_eng": "hesitating/indecisive/hesitant/inconclusive/irresolute",
+        "source_vnm": "quyết định",
+        "target_vnm": "không kiên quyết/thiếu quyết đoán/do dự/ngập ngừng/không dứt khoát"
+    },
+    {
+        "source_eng": "dry",
+        "target_eng": "wet/bedewed/dewy/besprent/boggy/marshy/miry/mucky/muddy/quaggy/sloppy/sloughy/soggy/squashy/swampy/waterlogged/clammy/dank/damp/dampish/moist/sodden/soppy/drippy/drizzly/humid/misty/muggy/steamy/sticky/reeking/watery/rheumy/showery/rainy/steaming/tacky/undried/washed",
+        "source_vnm": "khô",
+        "target_vnm": "ẩm/mưa phùn/ướt/mưa bốc hơi/ẩm ướt/hơi nước/hôi thối/thô/sương mù/chưa giặt/phủ sương/nước/nhỏ giọt/kín nước/đầy sương/bùn lầy/lầy lội/bẩn thỉu/ẩm/mưa rào/đầm lầy/dính/ngập nước/sũng nước"
+    },
+    {
+        "source_eng": "energetic",
+        "target_eng": "lethargic/unergetic/dazed/foggy/groggy/logy/stuporous/dreamy/lackadaisical/languid/languorous/listless/inactive",
+        "source_vnm": "mãnh liệt",
+        "target_vnm": "lờ đờ/mơ màng/lơ mơ/không hoạt động/thiếu động lực/chậm chạp/mờ mịt"
+    },
+    {
+        "source_eng": "familiar",
+        "target_eng": "unfamiliar/strange/unknown/unacquainted/unacquainted/foreign/strange/unknown",
+        "source_vnm": "thân thuộc",
+        "target_vnm": "xa lạ/không rõ/lạ/không quen"
+    },
+    {
+        "source_eng": "fat",
+        "target_eng": "thin/lean/anorexic/anorectic/bony/cadaverous/emaciated/gaunt/haggard/pinched/skeletal/wasted/deep-eyed/hollow-eyed/sunken-eyed/gangling/gangly/lanky/lank/spindly/rawboned/reedy/reedlike/twiggy/twiglike/scarecrowish/scraggy/boney/scrawny/skinny/underweight/weedy/shriveled/shrivelled/shrunken/withered/wizen/wizened/slender/slight/slim/svelte/slender-waisted/slim-waisted/wasp-waisted/spare/trim/spindle-legged/spindle-shanked/stringy/wiry/wisplike/wispy",
+        "source_vnm": "mập",
+        "target_vnm": "gầy/chân mảnh khảnh/tẻ nhạt/eo thon/xác chết/gãy/eo mảnh khảnh/giống như sợi chỉ/gầy úa/mắt sâu/thiếu cân/thắt gọn/gầy sụa/xương xẩu/mắt trũng/giòn queo/cẳng lê/mắt híp/gãy bù nhìn/chân dài ngoằng/gầy gò/héo úa/dài ngoằng/mảnh mai/eo ong/chán ăn/mỏng manh/thô kệch/xương thô/giống như cây sậy/co rúm"
+    },
+    {
+        "source_eng": "full",
+        "target_eng": "empty/bare/stripped/blank/clean/white/empty-handed/glassy/glazed/lifeless/looted/pillaged/plundered/ransacked/vacant/vacuous/void",
+        "source_vnm": "đầy",
+        "target_vnm": "rỗng/trống rỗng/thủy tinh/vô hồn/láng bóng/trần trụi/hư vô/bị lột sạch/sạch/bị cướp bóc/trống không/bị lục soát/trắng"
+    },
+    {
+        "source_eng": "gaseous",
+        "target_eng": "solid/hard/coagulated/solidified/concrete/congealed/jelled/jellied/dry/semisolid/solid-state",
+        "source_vnm": "khí",
+        "target_vnm": "rắn/bê tông/cứng/trạng thái rắn/khô/bán rắn/đặc/đông đặc"
+    },
+    {
+        "source_eng": "generous",
+        "target_eng": "stingy/beggarly/mean/cheap/chinchy/chintzy/cheeseparing/close/near/penny-pinching/skinny/closefisted/hardfisted/tightfisted/grudging/niggardly/scrimy/mingy/miserly/tight/parsimonious/penurious/selfish/uncharitable/ungenerous/meanspirited",
+        "source_vnm": "hào phóng",
+        "target_vnm": "keo kiệt/ăn mày/kém sang/keo/kín đáo/bủn xỉn/hèn hạ/tệ bạc/kém tiết kiệm"
+    },
+    {
+        "source_eng": "happy",
+        "target_eng": "sad/bittersweet/doleful/mournful/heavyhearted/melancholy/melancholic/pensive/wistful/tragic/tragical/tragicomic/tragicomical/deplorable/distressing/lamentable/pitiful/sorry",
+        "source_vnm": "vui",
+        "target_vnm": "buồn bã/bi thảm/nặng lòng/buồn/cay đắng/đau khổ/trầm ngâm/đáng thương/thương xót/thương hại/u sầu/bi hài hước/xin lỗi"
+    },
+    {
+        "source_eng": "hard",
+        "target_eng": "soft/mellow/brushed/fleecy/napped/cheeselike/compressible/squeezable/cottony/cushioned/cushiony/padded/demulcent/emollient/salving/softening/downy/downlike/flossy/fluffy/flaccid/flocculent/woolly/wooly/yielding/mushy/overstuffed/softish/semisoft/spongy/squashy/squishy/spongelike/velvet/velvety",
+        "source_vnm": "cứng",
+        "target_vnm": "mềm/nhũn/êm/có đệm/nhung/làm mềm/xù xì/bông/làm dịu/bọt/lông cừu/có thể bóp/giống như bọt biển/bông tuyết/giống như pho mát/xơ/len/chải/bán mềm/xốp/lông mịn/xù/có thể nén/giống như lông tơ/nhồi quá mức/đệm"
+    },
+    {
+        "source_eng": "hot",
+        "target_eng": "cold/chilly/frosty/cool/frigid",
+        "source_vnm": "nóng",
+        "target_vnm": "lạnh/sương giá/mát mẻ/lạnh giá"
+    },
+    {
+        "source_eng": "interesting",
+        "target_eng": "uninteresting/dull/boring/deadening/ho-hum/irksome/slow/tedious/tiresome/wearisome/insipid/jejune/narcotic/soporiferous/soporific/prosaic/prosy/earthbound/ponderous/putdownable/unexciting/unstimulating",
+        "source_vnm": "hấp dẫn",
+        "target_vnm": "không thú vị/mệt mỏi/thô tục/không đáng quan tâm/buồn tẻ/gây ngủ/nghiêm túc/tẻ nhạt/nhàm chán/không kích thích/trầm tư/buồn ngủ/khó chịu/chậm chạp/nhạt nhẽo"
+    },
+    {
+        "source_eng": "introvert",
+        "target_eng": "extravert/extrovert/outgoing/extroverted/forthcoming/sociable",
+        "source_vnm": "hướng nội",
+        "target_vnm": "hướng ngoại/dễ gần/quảng giao/hòa đồng"
+    },
+    {
+        "source_eng": "large",
+        "target_eng": "small/little/atomic/subatomic/bantam/diminutive/lilliputian/midget/petite/tiny/flyspeck/bitty/bittie/teensy/teentsy/teeny/wee/weeny/weensy/teensy-weensy/teeny-weeny/itty-bitty/itsy-bitsy/dinky/dwarfish/elfin/elflike/gnomish/half-size/infinitesimal/minute/lesser/microscopic/microscopical/micro/miniature/minuscule/miniscule/olive-sized/pocket-size/pocket-sized/pocketable/puny/runty/shrimpy/slender/slim/smaller/littler/smallish/small-scale/undersize/undersized",
+        "source_vnm": "lớn",
+        "target_vnm": "nhỏ/teentsy/bittie/itty-bitty/elfin/vô hạn nhỏ/flyspeck/nhỏ xíu/tôm/weeny/gnomish/vi mô/nhỏ bé/gà lùn/lilliputian/nhỏ nhắn/dinky/kích thước nhỏ/elflike/weensy/teensy/cực nhỏ/nửa-kích thước/teeny/có thể bỏ túi/kích thước bỏ túi/teensy-weensy/nguyên tử/itsy-bitsy/wee/quá nhỏ/nhỏ/thu nhỏ/mảnh mai/cá lùn/nhỏ hơn/hạ nguyên tử/kích thước ô liu/phút/bitty/siêu nhỏ/teeny-weeny"
+    },
+    {
+        "source_eng": "long",
+        "target_eng": "short/abbreviated/shortened/truncated/brief/clipped/fleeting/fugitive/momentaneous/momentary/short and sweet/short-dated/short-range/short-run/short-term/abbreviated/brief/close/curtal/sawed-off/sawn-off/shortened/shortish/short-range/short-snouted/snub/stubby/telescoped/truncate/truncated/chunky/dumpy/low-set/squat/squatty/stumpy/compact/heavyset/stocky/thick/thickset/half-length/pint-size/pint-sized/runty/sawed-off/sawn-off/short-stalked/squab/squabby",
+        "source_vnm": "dài",
+        "target_vnm": "thoáng qua/lùn/kéo dài/dày/gọn/hẹp/ngắn và ngọt ngào/chạy ngắn/rút ngắn/mập/tạm thời/cắt cụt/ngắn hạn/thấp/ngắn/rút gọn/tầm ngắn/phù du/nặng/mũi ngắn/đóng/cưa cắt/lùn .../chắc"
+    },
+    {
+        "source_eng": "lumpy",
+        "target_eng": "flat/level/plane/even/",
+        "source_vnm": "cục mịch",
+        "target_vnm": "bằng phẳng/đều/phẳng/mặt phẳng"
+    },
+    {
+        "source_eng": "noisy",
+        "target_eng": "silent/uncommunicative/dumb/mute/inarticulate/unarticulate",
+        "source_vnm": "ồn ào",
+        "target_vnm": "yên lặng/ nói được/không giao tiếp/ngu ngốc/im lặng/không diễn đạt được/câm lặng"
+    },
+    {
+        "source_eng": "normal",
+        "target_eng": "abnormal/aberrant/deviant/deviate/anomalous/antidromic/atypical/irregular/brachydactylic/brachydactylous/defective/freakish/kinky/perverted/subnormal/supernormal/vicarious/unusual/exceptional/insane/unnatural",
+        "source_vnm": "bình thường",
+        "target_vnm": "không bình thượng/không điển hình/khuyết tật/lệch hướng/siêu bình thường/thay thế/dưới mức bình thường/điên rồ/không tự nhiên/biến thái/ngoại lệ/ngón tay ngắn/bất thường/lệch chuẩn/quái đản/phản ngẫu nhiên"
+    },
+    {
+        "source_eng": "organized",
+        "target_eng": "unorganized/unstructured/uncoordinated/unformed/unincorporated",
+        "source_vnm": "có tổ chức",
+        "target_vnm": "không có tổ chức/không được phối hợp/không được hợp nhất/không được hình thành/không có cấu trúc"
+    },
+    {
+        "source_eng": "pale",
+        "target_eng": "tanned/bronzed/suntanned/brunet/brunette",
+        "source_vnm": "tái nhợt",
+        "target_vnm": "rám nắng/nâu đen/nâu nâu"
+    },
+    {
+        "source_eng": "rich",
+        "target_eng": "poor/broke/bust/skint/stone-broke/stony-broke/destitute/impoverished/indigent/necessitous/needy/poverty-stricken/hard up/impecunious/penniless/penurious/pinched/moneyless/unprovided",
+        "source_vnm": "giàu",
+        "target_vnm": "nghèo/thiếu thốn/cần thiết/cần giúp đỡ/không một xu dính túi/không được cung cấp/nghèo túng/khó khăn/nghèo/thiếu tiền/bần cùng/vỡ nợ/phá sản"
+    },
+    {
+        "source_eng": "sane",
+        "target_eng": "crazy/loony/looney/nutcase/weirdo/mad/insane",
+        "source_vnm": "tỉnh táo",
+        "target_vnm": "điên rồ/lập dị/điên khùng/kẻ điên"
+    },
+    {
+        "source_eng": "short",
+        "target_eng": "tall/gangling/gangly/lanky/rangy/height/leggy/long-legged/long-shanked/tall-growing/long/long-stalked/tall-stalked/stately/statuesque/tallish",
+        "source_vnm": "ngắn",
+        "target_vnm": "dài/oai vệ/rậm dài/bắp chân dài/cao lêu nghêu/chiều cao/tượng đài/cao lớn/cao/gầy gò/dài/chân dài"
+    },
+    {
+        "source_eng": "simple",
+        "target_eng": "difficult/challenging/hard/complicated/demanding/daunting/taxing",
+        "source_vnm": "đơn giản",
+        "target_vnm": "khó/thách thức/nản lòng/khó khăn/phức tạp/gánh nặng/đòi hỏi"
+    },
+    {
+        "source_eng": "sincere",
+        "target_eng": "insincere/bootlicking/fawning/obsequious/sycophantic/toadyish/buttery/fulsome/oily/oleaginous/smarmy/soapy/unctuous/dissimulative/false/feigned/gilded/meretricious/specious/hypocritical/plausible/counterfeit/imitative/dishonest/dishonorable/disingenuous/artful/false/unreal",
+        "source_vnm": "chân thành",
+        "target_vnm": "không chân thành/giả tạo/ hợp lý/ không trung thực/ không thực tế/ nhờn nhợt/ vô liêm sỉ/ khúm núm/ giả dối/ nịnh hót/ giả tạo/ bắt chước/ mạ vàng/ giả mạo"
+    },
+    {
+        "source_eng": "slow",
+        "target_eng": "fast/quick/accelerated/alacritous/blistering/hot/red-hot/double-quick/express/fast-breaking/fast-paced/fleet/swift/high-speed/high-velocity/hurrying/scurrying/immediate/prompt/quick/straightaway/instantaneous/instant/meteoric/speedy/rapid/winged/windy",
+        "source_vnm": "chậm",
+        "target_vnm": "nhanh gấp đôi/nhanh nhẹn/bùng nổ/có cánh/nhanh chóng/nóng đỏ/gió/tốc độ cao/thiên thạch/đội tàu/nhanh/phá vỡ tốc độ/vội vã/ngay lập tức/chạy vội/vận tốc cao/tức thời/nóng/tăng tốc"
+    },
+    {
+        "source_eng": "sweet",
+        "target_eng": "sour/acerb/acerbic/astringent/acetose/acetous/vinegary/vinegarish/acidic/acid/acidulent/acidulous/lemony/lemonlike/sourish/tangy/tart/subacid/bitter",
+        "source_vnm": "ngọt",
+        "target_vnm": "chua/giấm chua/chua/giống chanh/axetous/chanh chua/chua/axetose/chát/axit/axit nhẹ/đắng/giấm"
+    },
+    {
+        "source_eng": "tasty",
+        "target_eng": "tasteless/bland/flat/flavorless/flavourless/insipid/savorless/savourless/vapid/unflavored/unflavoured/nonflavored/nonflavoured/unsalted/unseasoned/unappetizing/unappetising/unpalatable",
+        "source_vnm": "ngon",
+        "target_vnm": "nhạt nhẽo/không hấp dẫn/không có muối/không vị/tẻ nhạt/vô vị/không mùi vị/không có hương vị/không ngon miệng/không có gia vị"
+    },
+    {
+        "source_eng": "tight",
+        "target_eng": "loose/lax/baggy/loose-fitting/sloppy/flyaway/free/liberal/informal/unofficial",
+        "source_vnm": "chặt",
+        "target_vnm": "lỏng/tự do/bay bổng/không chính thức/rộng rãi/rộng thùng thình/lỏng lẻo/thoáng đãng"
+    },
+    {
+        "source_eng": "warm",
+        "target_eng": "cool/cold/chilly/frosty/cool/frigid",
+        "source_vnm": "ấm",
+        "target_vnm": "lạnh/lạnh giá/mát mẻ"
+    },
+    {
+        "source_eng": "white",
+        "target_eng": "black/dark/lightless",
+        "source_vnm": "trắng",
+        "target_vnm": "đen/tối/không có ánh sáng"
+    },
+    {
+        "source_eng": "wide",
+        "target_eng": "narrow/constricting/constrictive/narrowing/narrowed/narrow-mouthed/slender/thin/strait/straplike/tapered/tapering/limited",
+        "source_vnm": "rộng",
+        "target_vnm": "hẹp/giống dây đeo/mảnh mai/thẳng/hạn chế/miệng hẹp/co thắt/thuôn nhọn/mỏng"
+    },
+    {
+        "source_eng": "willing",
+        "target_eng": "unwilling/defiantnoncompliant/involuntary/nonvoluntary/unvoluntary/disinclined/averse/backward/hesitant/indisposed/loath/reluctant/uneager/unwishful",
+        "source_vnm": "tự nguyện",
+        "target_vnm": "không tự nguyện/bất tuân/do dự/không muốn/phản đối/không mong muốn/không thích/ghét/miễn cưỡng/lạc hậu"
+    },
+    {
+        "source_eng": "young",
+        "target_eng": "old/aged/elderly/older/senior/age/aging/ageing/senescent/ancient/anile/centenarian/darkened/doddering/doddery/gaga/senile/emeritus/grey/gray/grey-haired/gray-haired/grey-headed/gray-headed/grizzly/hoar/hoary/white-haired/middle-aged/nonagenarian/octogenarian/oldish/overage/overaged/superannuated/over-the-hill/sexagenarian/venerable/experienced/experient/mature/senior",
+        "source_vnm": "trẻ",
+        "target_vnm": "già/tóc xám/già cỗi/già hóa/đã nghỉ hưu/râu ria/xám/ngây ngô/đáng kính/đầu xám/trung niên/có kinh nghiệm/tóc bạc/tuổi/lảo đảo/lão hóa/quá già/già hơn/bát mươi tuổi/suy yếu/quá tuổi/trăm tuổi/cổ xưa/đầu bạc/cao tuổi/tối màu/trẻ/chưa đến chín mươi tuổi/trưởng thành/sáu mươi tuổi"
+    }
+]

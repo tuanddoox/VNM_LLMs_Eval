@@ -1,0 +1,429 @@
+target,source,targ_word,src_word,alternatives,analogy_type
+nguyên tử,hệ mặt trời,hạt nhân,mặt trời,,science
+nguyên tử,hệ mặt trời,hạt electron,hành tinh,,science
+nguyên tử,hệ mặt trời,điện tích,khối lượng,,science
+nguyên tử,hệ mặt trời,điện từ học,trọng lực,,science
+truyền nhiệt,dòng nước chảy,sự truyền,sự chảy,,science
+truyền nhiệt,dòng nước chảy,nhiệt độ,áp lực,"áp suất",science
+truyền nhiệt,dòng nước chảy,lò đốt,tháp nước,,science
+truyền nhiệt,dòng nước chảy,ấm đun nước,cái xô,,science
+truyền nhiệt,dòng nước chảy,làm nóng,làm đầy,,science
+truyền nhiệt,dòng nước chảy,làm mát,làm rỗng,,science
+truyền nhiệt,dòng nước chảy,nhiệt động lực học,thủy động lực học,,science
+âm thanh,sóng,bức tường,bờ biển,,science
+âm thanh,sóng,sự vang,sự phản xạ,,science
+âm thanh,sóng,không khí,nước,,science
+âm thanh,sóng,sự cách âm,đê chắn sóng,"sự chắn sóng",science
+âm thanh,sóng,to,mạnh,"dữ dội",science
+âm thanh,sóng,im lặng,điềm tĩnh,,science
+âm thanh,sóng,sự dao động,sự vỗ,"sự đập",science
+sự hô hấp,sự đốt cháy,động vật,ngọn lửa,"lửa",science
+sự hô hấp,sự đốt cháy,đồ ăn,nhiên liệu,,science
+sự hô hấp,sự đốt cháy,sự thở,sự đốt,"đốt cháy,sự đốt cháy",science
+sự hô hấp,sự đốt cháy,đang sống,nóng,"hừng hực",science
+sự hô hấp,sự đốt cháy,mạnh mẽ,mãnh liệt,,science
+ánh sáng,âm thanh,màu đỏ,thấp,,science
+ánh sáng,âm thanh,màu tím,cao,,science
+ánh sáng,âm thanh,sự phản xạ,sự vang,"tiếng vang",science
+ánh sáng,âm thanh,sáng,ồn ào,,science
+ánh sáng,âm thanh,mờ,im lặng,"yên lặng,yên tĩnh",science
+ánh sáng,âm thanh,ống kính,còi,"cái còi",science
+hành tinh,vật phóng đi,quỹ đạo,đường đi,"quỹ đạo",science
+hành tinh,vật phóng đi,mặt trời,trái đất,,science
+hành tinh,vật phóng đi,hình elip,hình parabol,,science
+hành tinh,vật phóng đi,không gian,không trung,,science
+sự chọn lọc tự nhiên,sự chọn lọc nhân tạo,giống loài,giống loài,"giống",science
+sự chọn lọc tự nhiên,sự chọn lọc nhân tạo,cạnh tranh trong tự nhiên,lựa chọn,"lựa chọn nhân tạo,chọn lựa,sự chọn lựa",science
+sự chọn lọc tự nhiên,sự chọn lọc nhân tạo,sự thích nghi,sự phù hợp,,science
+sự chọn lọc tự nhiên,sự chọn lọc nhân tạo,tự nhiên,nhân tạo,,science
+sự chọn lọc tự nhiên,sự chọn lọc nhân tạo,sự thích hợp,sự phổ biến,,science
+sự chọn lọc tự nhiên,sự chọn lọc nhân tạo,giao phối,gây giống,"sự gây giống",science
+sự chọn lọc tự nhiên,sự chọn lọc nhân tạo,hoang dã,đã thuần hóa,"thuần hoá",science
+phân tử khí,quả bóng bi-a,phân tử,quả bóng,,science
+phân tử khí,quả bóng bi-a,khí,bi-a,,science
+phân tử khí,quả bóng bi-a,nhiệt độ,tốc độ,,science
+phân tử khí,quả bóng bi-a,bình chứa,bàn,"cái bàn",science
+phân tử khí,quả bóng bi-a,sự ép,sự nảy,"nảy,sự nảy lên",science
+phân tử khí,quả bóng bi-a,lạnh,chậm,,science
+phân tử khí,quả bóng bi-a,nóng,nhanh,,science
+tâm trí,máy tính,suy nghĩ,xử lý,,science
+tâm trí,máy tính,sự quên,sự xoá,,science
+tâm trí,máy tính,ghi nhớ,viết,,science
+tâm trí,máy tính,nhớ,đọc,,science
+tâm trí,máy tính,ký ức,bộ nhớ,"dữ liệu",science
+tâm trí,máy tính,cơ bắp,đầu ra,,science
+tâm trí,máy tính,giác quan,đầu vào,,science
+tâm trí,máy tính,sai lầm,lỗi,,science
+sự đột biến vi khuẩn,máy đánh bạc,vi khuẩn,máy đánh bạc,,science
+sự đột biến vi khuẩn,máy đánh bạc,gen,cuộn,"guồng,ống",science
+sự đột biến vi khuẩn,máy đánh bạc,sự đột biến,sự quay,,science
+sự đột biến vi khuẩn,máy đánh bạc,sinh sản,chiến thắng,,science
+sự đột biến vi khuẩn,máy đánh bạc,chết,thua,"sự thua,thua cuộc,sự thua cuộc",science
+lý lẽ,chiến tranh,người tranh luận,lính,,metaphor
+lý lẽ,chiến tranh,sự bác bỏ,sự hủy hoại,"sự phá huỷ",metaphor
+lý lẽ,chiến tranh,sự lập luận,sự chiến đấu,"sự đấu tranh",metaphor
+lý lẽ,chiến tranh,sự chấp nhận,thất bại,"sự thất bại",metaphor
+lý lẽ,chiến tranh,sự chỉ trích,tấn công,"sự tấn công",metaphor
+lý lẽ,chiến tranh,lý luận,vũ khí,,metaphor
+việc chấp nhận một niềm tin,việc mua một mặt hàng,người tin tưởng,người mua,,metaphor
+việc chấp nhận một niềm tin,việc mua một mặt hàng,niềm tin,hàng hóa,,metaphor
+việc chấp nhận một niềm tin,việc mua một mặt hàng,chấp nhận,mua,,metaphor
+việc chấp nhận một niềm tin,việc mua một mặt hàng,sự tán thành,sự bán,,metaphor
+việc chấp nhận một niềm tin,việc mua một mặt hàng,sự từ chối,sự trả,"sự trả lại",metaphor
+việc chấp nhận một niềm tin,việc mua một mặt hàng,đúng đắn,có giá,"đáng giá,có giá trị",metaphor
+việc chấp nhận một niềm tin,việc mua một mặt hàng,sai,vô giá trị,"không có giá trị",metaphor
+lý do cho một lý thuyết,nền móng cho một tòa nhà,lý do,nền móng,"nền tảng,bệ đỡ,móng",metaphor
+lý do cho một lý thuyết,nền móng cho một tòa nhà,các lý thuyết,các tòa nhà,,metaphor
+lý do cho một lý thuyết,nền móng cho một tòa nhà,xác nhận,hỗ trợ,,metaphor
+lý do cho một lý thuyết,nền móng cho một tòa nhà,hợp lý,vững chắc,"vững chãi",metaphor
+lý do cho một lý thuyết,nền móng cho một tòa nhà,không đáng tin,yếu,,metaphor
+lý do cho một lý thuyết,nền móng cho một tòa nhà,khuyết điểm,nứt,"vết nứt",metaphor
+những khó khăn,những trở ngại trong việc đi lại,những khó khăn,những cản trở,"cản trở",metaphor
+những khó khăn,những trở ngại trong việc đi lại,mục tiêu,điểm đến,,metaphor
+những khó khăn,những trở ngại trong việc đi lại,kế hoạch,tuyến đường,"lối,lối đi",metaphor
+những khó khăn,những trở ngại trong việc đi lại,con người,người du lịch,,metaphor
+những khó khăn,những trở ngại trong việc đi lại,giải quyết vấn đề,du lịch,,metaphor
+những khó khăn,những trở ngại trong việc đi lại,cộng sự,bạn đồng hành,"người đồng hành",metaphor
+những khó khăn,những trở ngại trong việc đi lại,việc vượt qua khó khăn,việc đến đích,"việc tới đích,việc về đích,việc tới nơi",metaphor
+thời gian,tiền bạc,đầu tư,phân bổ,,metaphor
+thời gian,tiền bạc,kế hoạch,ngân sách,,metaphor
+thời gian,tiền bạc,có hiệu quả,hiệu quả,,metaphor
+thời gian,tiền bạc,nhanh,rẻ,,metaphor
+thời gian,tiền bạc,chậm,đắt,,metaphor
+ý tưởng,hạt giống,sự khơi gợi cảm hứng,sự trồng,"sự gieo trồng,sự gieo hạt",metaphor
+ý tưởng,hạt giống,có năng suất,có kết quả,,metaphor
+ý tưởng,hạt giống,sản phẩm,hoa quả,"quả",metaphor
+ý tưởng,hạt giống,phát triển,phát triển,"lớn lên,trồng",metaphor
+ý tưởng,hạt giống,thất bại,héo úa,,metaphor
+ý tưởng,hạt giống,thành công,nở hoa,"nở",metaphor
+tâm trí,máy móc,suy nghĩ,đang làm việc,,metaphor
+tâm trí,máy móc,tỉnh táo,đã bật,"bật,đang chaỵ",metaphor
+tâm trí,máy móc,buồn ngủ,đã tắt,"tắt",metaphor
+tâm trí,máy móc,bối rối,hỏng,"hỏng hóc",metaphor
+tâm trí,máy móc,trí thông minh,năng lượng,,metaphor
+tâm trí,máy móc,tâm lý trị liệu,sửa chữa,"sửa",metaphor
+ý tưởng,một vật,hiểu,cầm,"cầm nắm,nắm",metaphor
+ý tưởng,một vật,cân nhắc,cân,,metaphor
+ý tưởng,một vật,quan trọng,nặng,,metaphor
+ý tưởng,một vật,tầm thường,nhẹ,,metaphor
+sự hiểu biết,sự dõi theo,hiểu,theo,,metaphor
+sự hiểu biết,sự dõi theo,người nói,người lãnh đạo,,metaphor
+sự hiểu biết,sự dõi theo,lập luận,con đường,,metaphor
+sự hiểu biết,sự dõi theo,người nghe,người theo dõi,,metaphor
+sự hiểu biết,sự dõi theo,bị hiểu lầm,mất,"lạc",metaphor
+sự hiểu biết,sự dõi theo,lạc đề,lang thang,,metaphor
+sự hiểu biết,sự dõi theo,phức tap,xoắn,,metaphor
+sự hiểu biết,sự dõi theo,đơn giản,thẳng,,metaphor
+sự hiểu biết,sự nhìn thấy,kiến thức,ánh sáng,,metaphor
+sự hiểu biết,sự nhìn thấy,giải thích,chiếu sáng,,metaphor
+sự hiểu biết,sự nhìn thấy,lú lẫn,bóng tối,,metaphor
+sự hiểu biết,sự nhìn thấy,sự diễn giải,sự nhìn,"sự ngắm,sự ngắm nhìn,sự nhìn ngắm,sự xem",metaphor
+sự hiểu biết,sự nhìn thấy,bí mật,ẩn giấu,,metaphor
+cuộc sống,nhà hát,thế giới,sân khấu,,metaphor
+cuộc sống,nhà hát,con người,diễn viên,,metaphor
+cuộc sống,nhà hát,một người,diễn viên,,metaphor
+cuộc sống,nhà hát,lịch sử,kịch bản,,metaphor
+cuộc sống,nhà hát,sự kiện,hành động,,metaphor
+cuộc sống,nhà hát,tuổi,hành động,,metaphor
+cuộc sống,nhà hát,số mệnh,vai trò,"kịch bản,vai diễn",metaphor
+cuộc sống,nhà hát,môi trường xung quanh,trang trí,"vật trang trí",metaphor
+cuộc sống,nhà hát,xã hội,sân khấu,,metaphor
+sự đổi mới,hoa,tài trợ,nước,"phân bón",metaphor
+sự đổi mới,hoa,nghiên cứu,thân cây,,metaphor
+sự đổi mới,hoa,phòng thí nghiệm,đất,,metaphor
+sự đổi mới,hoa,cuộc thí nghiệm,trồng trọt,"trồng,nuôi trồng",metaphor
+sự đổi mới,hoa,ý tưởng,nở hoa,"hoa,bông hoa",metaphor
+sự đổi mới,hoa,hội nghị,nhà kính,,metaphor
+sự đổi mới,hoa,sự hợp tác,sự cộng sinh,,metaphor
+sự nghiệp,ngọn núi,thành công,sự leo,"sự đi lên,sự leo lên",metaphor
+sự nghiệp,ngọn núi,sự thất bại,sự đi xuống,"ngã,vực thẳm",metaphor
+sự nghiệp,ngọn núi,công việc,leo,,metaphor
+sự nghiệp,ngọn núi,công việc,lên xuống,"lên,leo",metaphor
+sự nghiệp,ngọn núi,ông chủ,hướng dẫn,"người hướng dẫn",metaphor
+sự nghiệp,ngọn núi,người lao động,người leo núi,,metaphor
+sự nghiệp,ngọn đồi,thành công,sự leo,"sự đi lên,sự leo lên",metaphor
+sự nghiệp,ngọn đồi,sự thất bại,sự đi xuống,"ngã,vực thẳm",metaphor
+sự nghiệp,ngọn đồi,công việc,leo,,metaphor
+sự nghiệp,ngọn đồi,công việc,lên xuống,"lên,leo",metaphor
+sự nghiệp,ngọn đồi,ông chủ,hướng dẫn,"người hướng dẫn",metaphor
+sự nghiệp,ngọn đồi,người lao động,người leo núi,,metaphor
+sự nghiệp,con dốc,thành công,sự đi lên,"lên dốc,sự lên dốc",metaphor
+sự nghiệp,con dốc,sự thất bại,sự đi xuống xuống,"ngã,trượt",metaphor
+sự nghiệp,con dốc,công việc,leo,"lên,lên dốc",metaphor
+sự nghiệp,con dốc,người lao động,người leo,"người lên dốc",,metaphor
+xã hội,sinh vật,con người,tế bào,,metaphor
+xã hội,sinh vật,công dân,tế bào,,metaphor
+xã hội,sinh vật,tổ chức,cơ quan,,metaphor
+xã hội,sinh vật,con người,mô,,metaphor
+xã hội,sinh vật,giao tiếp,tĩnh mạch,,metaphor
+chính phủ,hộ gia đình,quốc hội,căn nhà,,metaphor
+chính phủ,hộ gia đình,chủ tịch,bố,,metaphor
+chính phủ,hộ gia đình,chính trị gia,người ở,"người hầu,người phục vụ",metaphor
+chính phủ,hộ gia đình,thống đốc,bố,,metaphor
+chính phủ,hộ gia đình,thị trưởng,bố,,metaphor
+chính phủ,hộ gia đình,thư ký,người quản gia,,metaphor
+sự nghèo đói,căn bệnh,chính trị gia,bác sĩ,,metaphor
+sự nghèo đói,căn bệnh,người làm ơn,bác sĩ,,metaphor
+sự nghèo đói,căn bệnh,công dân,bệnh nhân,,metaphor
+sự nghèo đói,căn bệnh,nhà nước,bệnh viện,,metaphor
+sự nghèo đói,căn bệnh,sự trợ cấp,thuốc,"thuốc thang,chữa trị,sự chữa trị",metaphor
+sự nghèo đói,căn bệnh,sự chi trả,thuốc,"thuốc thang,chữa trị,sự chữa trị",metaphor
+sự nghèo đói,căn bệnh,tiền,sự chữa bệnh,,metaphor
+giáo dục,hành trình,bài thi,trạm dừng,"trạm nghỉ",metaphor
+giáo dục,hành trình,lớp học,nhà ga,"chuyến đi",metaphor
+giáo dục,hành trình,bài giảng,phương tiện,,metaphor
+giáo dục,hành trình,đọc,phương tiện,,metaphor
+giáo dục,hành trình,sách giáo khoa,phương tiện,,metaphor
+giáo dục,hành trình,sách,phương tiện,,metaphor
+giáo dục,hành trình,kiến thức,phong cảnh,"điểm đến",metaphor
+giáo dục,hành trình,kỹ năng,điểm đến,,metaphor
+giáo dục,hành trình,học sinh,người du lịch,"hành khách,lữ khách",metaphor
+giáo dục,hành trình,giáo viên,người hướng dẫn,"hướng dẫn viên,tài xế",metaphor
+giáo dục,hành trình,giáo sư,tài xế,,metaphor
+giáo dục,hành trình,học bổng,nhiên liệu,,metaphor
+giáo dục,hành trình,giám khảo,người chỉ huy,,metaphor
+ý tưởng,đồ ăn,sự hiểu biết,sự ăn uống,"sự tiêu thụ,sự tiêu hóa",metaphor
+ý tưởng,đồ ăn,sự thông hiểu,sự tiêu hóa,"sự tiêu thụ",metaphor
+ý tưởng,đồ ăn,sự giảng dạy,sự cho ăn,,metaphor
+ý tưởng,đồ ăn,sự thuyết phục,sự cho ăn,,metaphor
+ý tưởng,đồ ăn,lý thuyết,đồ ăn,,metaphor
+ý tưởng,đồ ăn,sự sáng tạo,nấu ăn,"sự nấu ăn",metaphor
+lý thuyết,toà nhà,phỏng đoán,sự thi công,,metaphor
+lý thuyết,toà nhà,ý tưởng,sự thi công,"trụ cột,nền tảng",metaphor
+lý thuyết,toà nhà,dữ liệu,nền móng,"nền tảng",metaphor
+lý thuyết,toà nhà,chứng cớ,nền móng,"ủng hộ,hỗ trợ",metaphor
+lý thuyết,toà nhà,mối quan hệ,xi măng,,metaphor
+lý thuyết,toà nhà,ý tưởng,khối,,metaphor
+gia đình,toà nhà,tình yêu,nền móng,"trụ,xi măng,nền tảng",metaphor
+gia đình,toà nhà,sự thấu hiểu,xi măng,"gạch vữa",metaphor
+tranh luận,trận đánh,người phản bác,quân lính,"chiến binh,kẻ thù",metaphor
+tranh luận,trận đánh,ý kiến,chiến trường,,metaphor
+tranh luận,trận đánh,lập trường,chiến trường,,metaphor
+tranh luận,trận đánh,lý lẽ,vũ khí,,metaphor
+tranh luận,trận đánh,kiến thức,vũ khí,,metaphor
+tranh luận,trận đánh,trí tuệ,vũ khí,,metaphor
+tranh luận,trận đánh,đề tài,chiến trường,,metaphor
+tranh luận,trận đánh,vấn đề,chiến trường,,metaphor
+tranh luận,trận đánh,thuyết phục,chiến thắng,,metaphor
+tranh luận,trận đánh,sự tranh luận,chiến thuật,"chiến lược",metaphor
+tiền bạc,vũ khí,con người,chiến sĩ,"chiến binh,người chiến đấu",metaphor
+tiền bạc,vũ khí,doanh nhân,chiến sĩ,"chiến binh,người chiến đấu",metaphor
+tiền bạc,vũ khí,buôn bán,chiến tranh,,metaphor
+tiền bạc,vũ khí,kinh doanh,chiến tranh,,metaphor
+kỹ năng,chiếm hữu,con người,người sở hữu,,metaphor
+kỹ năng,chiếm hữu,giáo dục,sự thu nạp,,metaphor
+kỹ năng,chiếm hữu,giáo dục,sự thu nạp,,metaphor
+kỹ năng,chiếm hữu,luyện tập,sự thu nạp,,metaphor
+cuộc thi,cuộc đua,đối thủ,tay đua,"người đua",metaphor
+cuộc thi,cuộc đua,việc kinh doanh,tay đua,"người đua",metaphor
+cuộc thi,cuộc đua,thị trường,đường đua,,metaphor
+cuộc thi,cuộc đua,thành công,tốc độ,"hoàn thành",metaphor
+cuộc thi,cuộc đua,thất bại,sự thụt lùi,"trễ,chậm,thụt lùi",metaphor
+thể thao,chiến tranh,đội tuyển,quân đội,,metaphor
+thể thao,chiến tranh,huấn luyện viên,tướng,"chỉ huy,người chỉ huy",metaphor
+thể thao,chiến tranh,cuộc thi đấu,trận đánh,,metaphor
+thể thao,chiến tranh,trò chơi,trận đánh,,metaphor
+thể thao,chiến tranh,cuộc đua,trận đánh,,metaphor
+thể thao,chiến tranh,vận động viên,lính,,metaphor
+thể thao,chiến tranh,cầu thủ bóng đá,lính,,metaphor
+thể thao,chiến tranh,người chơi,lính,,metaphor
+thể thao,chiến tranh,sân bóng,tiền tuyến,,metaphor
+thể thao,chiến tranh,quả bóng,vũ khí,,metaphor
+tiền bạc,chất lỏng,đầu tư,đổ,,metaphor
+tiền bạc,chất lỏng,chuyển khoản,chảy,,metaphor
+tiền bạc,chất lỏng,thu nhập,dòng chảy,"chảy vào,dòng chảy vào",metaphor
+tiền bạc,chất lỏng,lợi nhuận,dòng chảy,"chảy vào,dòng chảy vào",metaphor
+tiền bạc,chất lỏng,sự lỗ,chảy ra,"dòng chảy ra,sự mất,sự thoát",metaphor
+tiền bạc,chất lỏng,chi tiêu,chảy ra,"dòng chảy ra,sự mất,sự thoát",metaphor
+tiền bạc,chất lỏng,ngân hàng,thùng chứa,,metaphor
+tiền bạc,chất lỏng,tài khoản,thùng chứa,,metaphor
+tiền bạc,chất lỏng,sự giàu có,biển,,metaphor
+tiền bạc,chất lỏng,lương,nguồn,,metaphor
+tiền bạc,chất lỏng,vốn tư bản,hồ bơi,"bể bơi",metaphor
+kiến thức,chất lỏng,tâm trí,thùng chứa,,metaphor
+kiến thức,chất lỏng,ký ức,thùng chứa,"ly,cốc",metaphor
+kiến thức,chất lỏng,cuộc hội thoại,dòng sông,,metaphor
+kiến thức,chất lỏng,sự quên lãng,sự làm rỗng,"sa mạc,hoang mạc,làm rỗng,đổ ra",metaphor
+kiến thức,chất lỏng,kho lưu trữ,hồ bơi,"bể chứa",metaphor
+kiến thức,chất lỏng,sách,hồ bơi,"bể chứa",metaphor
+nghiên cứu,săn bắt,ý tưởng,con mồi,"động vật",metaphor
+nghiên cứu,săn bắt,thông tin,con mồi,"động vật",metaphor
+nghiên cứu,săn bắt,tìm thấy,săn giết,"giết chết",metaphor
+nghiên cứu,săn bắt,phòng thí nghiệm,cánh đồng,,metaphor
+nghiên cứu,săn bắt,nhà nghiên cứu,thợ săn,,metaphor
+nghiên cứu,săn bắt,dụng cụ,vũ khí,,metaphor
+việc kinh doanh,săn bắt,khách hàng,con mồi,,metaphor
+việc kinh doanh,săn bắt,tiền bạc,con mồi,,metaphor
+việc kinh doanh,săn bắt,lợi nhuận,con mồi,,metaphor
+việc kinh doanh,săn bắt,thị trường,cánh đồng,,metaphor
+việc kinh doanh,săn bắt,doanh nhân,thợ săn,,metaphor
+việc kinh doanh,săn bắt,sản phẩm,vũ khí,,metaphor
+kết hôn,thuyền,vợ chồng,hành khách,"thủy thủ,thuyền trưởng",metaphor
+kết hôn,thuyền,ly hôn,đắm tàu,,metaphor
+kết hôn,thuyền,cãi nhau,bão,,metaphor
+kết hôn,thuyền,sự tức giận,cơn bão,,metaphor
+kết hôn,thuyền,niềm hạnh phúc,cánh buồm,"gió",metaphor
+kết hôn,thuyền,yêu,cánh buồm,"gió",metaphor
+kết hôn,thuyền,ngoại tình,tảng đá,"cản trở",metaphor
+kết hôn,thuyền,vấn đề,đá,,metaphor
+kết hôn,thuyền,ngôi nhà,bến neo,"bến tàu,bến cảng,nơi đỗ",metaphor
+lý lẽ,chiến tranh,đề tài,chiến trường,,metaphor
+lý lẽ,chiến tranh,người tranh luận,chiến binh,,metaphor
+lý lẽ,chiến tranh,lời tuyên bố,vị trí,,metaphor
+lý lẽ,chiến tranh,chỉ trích,tấn công,,metaphor
+lý lẽ,chiến tranh,tu từ học,điều động,,metaphor
+lý lẽ,chiến tranh,sự rút lại,rút lui,,metaphor
+lý lẽ,chiến tranh,sự mất mát,đầu hàng,,metaphor
+lý lẽ,chiến tranh,thắng,chiến thắng,,metaphor
+quốc gia,tàu thủy,chủ tịch,thuyền trưởng,,metaphor
+quốc gia,tàu thủy,đại hội,phi hành đoàn,,metaphor
+quốc gia,tàu thủy,công dân,hành khách,,metaphor
+quốc gia,tàu thủy,vấn đề,cơn bão,"bão",metaphor
+quốc gia,tàu thủy,triển vọng,dự báo,,metaphor
+quốc gia,gia đình,pháp luật,bố,"luật lệ",metaphor
+quốc gia,gia đình,công chúng,những đứa trẻ,"đứa trẻ,thành viên",metaphor
+quốc gia,gia đình,tội phạm,sự bất tuân,,metaphor
+quốc gia,gia đình,sự giam cầm,hình phạt,"trừng trị",metaphor
+quốc gia,gia đình,sự giúp đỡ,nuôi dưỡng,,metaphor
+đức tin,nghề nông,giáo hoàng,người chăn nuôi,"người nông dân,nông dân",metaphor
+đức tin,nghề nông,tín đồ,con cừu,,metaphor
+đức tin,nghề nông,sự thông suốt,sự thành thạo,,metaphor
+đức tin,nghề nông,sự chuộc tội,giết mổ,,metaphor
+đức tin,nghề nông,giáo đoàn,bầy đàn,,metaphor
+tội phạm,thú vật,người phạm tội,thú vật,,metaphor
+tội phạm,thú vật,nạn nhân,con mồi,,metaphor
+tội phạm,thú vật,bắt giữ,chiếm đoạt,"chiếm lấy",metaphor
+tội phạm,thú vật,nhà giam,lồng,"lồng nhốt",metaphor
+tội phạm,thú vật,cuộc điều tra,cuộc săn bắt,"săn lùng",metaphor
+tội phạm,thú vật,sự hành quyết,sự giết,"giết chết",metaphor
+tội phạm,vi-rút,chuỗi phạm tội,sự bùng phát,"sự nhiễm trùng",metaphor
+tội phạm,vi-rút,lây lan,bệnh dịch,,metaphor
+tội phạm,vi-rút,thông tin,tiêm chủng,,metaphor
+tội phạm,vi-rút,giáo dục,phòng ngừa,,metaphor
+tội phạm,vi-rút,nghèo,dấu hiệu,"chỉ dấu,tiền thân",metaphor
+sự ốm yếu,trận đánh,bệnh nhân,chiến binh,,metaphor
+sự ốm yếu,trận đánh,bệnh tật,kẻ thù,,metaphor
+sự ốm yếu,trận đánh,thuốc,vũ khí,,metaphor
+sự ốm yếu,trận đánh,khoẻ mạnh,chiến thắng,,metaphor
+sự ốm yếu,trận đánh,cái chết,đầu hàng,,metaphor
+sự ốm yếu,hành trình,kiên nhẫn,lữ khách,"người du lịch",metaphor
+sự ốm yếu,hành trình,vi-rút,phương tiện,,metaphor
+sự ốm yếu,hành trình,bệnh dịch,phương tiện,,metaphor
+sự ốm yếu,hành trình,chẩn đoán,trạm dừng,,metaphor
+sự ốm yếu,hành trình,sự thuyên giảm,trạm dừng,"dừng lại",metaphor
+sự ốm yếu,hành trình,diễn tiến,con đường,,metaphor
+sự ốm yếu,hành trình,tình trạng,cột mốc,,metaphor
+sự ốm yếu,hành trình,cái chết,điểm đến,,metaphor
+sự ốm yếu,hành trình,khỏe mạnh,điểm đến,,metaphor
+sự ốm yếu,hành trình,sự nhiễm trùng,nhiên liệu,,metaphor
+lý thuyết,toà nhà,tiên đề,nền móng,"nền tảng,móng",metaphor
+lý thuyết,toà nhà,định đề,khung,"bộ khung",metaphor
+lý thuyết,toà nhà,lập luận logic,khung,"trụ chống đỡ,cột trụ",metaphor
+lý thuyết,toà nhà,nhà khoa học,kiến trúc sư,,metaphor
+tình yêu,hành trình,người yêu,lữ khách,"người du lịch",metaphor
+tình yêu,hành trình,mối quan hệ,con đường,"phương tiện",metaphor
+tình yêu,hành trình,sự hạnh phúc,điểm đến,,metaphor
+tình yêu,hành trình,sự chia ly,điểm đến,"trạm dừng",metaphor
+tình yêu,hành trình,sự phát triển,tiến triển,,metaphor
+tình yêu,hành trình,tình trạng,cột mốc,,metaphor
+tình yêu,hành trình,khó khăn,trở ngại,,metaphor
+tâm trí,máy tính,não,phần cứng,,science
+tâm trí,máy tính,tế bào thần kinh,phần cứng,"dây điện",science
+tâm trí,máy tính,chức năng,phần mềm,,science
+tâm trí,máy tính,suy nghĩ ý thức,vi xử lý,"CPU,bộ xử lý",science
+tâm trí,máy tính,ký ức,RAM,"bộ nhớ truy xuất,bộ nhớ tạm,bộ nhớ",science
+tâm trí,máy tính,đầu vào,dữ liệu,,science
+ý tưởng,đồ ăn,sự tò mò,sự thèm ăn,"sự đói",metaphor
+ý tưởng,đồ ăn,sự thú vị,hương vị,,metaphor
+ý tưởng,đồ ăn,sự suy nghĩ,sự nấu,,metaphor
+ý tưởng,đồ ăn,tính nguyên bản,sự tươi,,metaphor
+ý tưởng,đồ ăn,sự không thích hợp,sự cũ,"sự hỏng,sự ôi thiu",metaphor
+ý tưởng,đồ ăn,sự khiêu khích,sự nêm nếm gia vị,"sự nêm nếm",metaphor
+ý tưởng,đồ ăn,học hỏi,dinh dưỡng,,metaphor
+tham vọng,sự đói,sự công nhận,đồ ăn,"dinh dưỡng",metaphor
+tham vọng,sự đói,sự nuôi dưỡng,đồ ăn,,metaphor
+tham vọng,sự đói,thành tựu,sự no đủ,,metaphor
+tham vọng,sự đói,sự tự mãn,sự no đủ,,metaphor
+tham vọng,sự đói,sự cạnh tranh,sự khan hiếm,,metaphor
+tham vọng,sự đói,sự thất bại,nạn đói,,metaphor
+chính trị,sự tán tỉnh,đương nhiệm,người cầu hôn,,metaphor
+chính trị,sự tán tỉnh,chính trị gia,người cầu hôn,,metaphor
+chính trị,sự tán tỉnh,công chúng,đàn bà,,metaphor
+chính trị,sự tán tỉnh,người thách đấu,đối thủ,,metaphor
+chính trị,sự tán tỉnh,vận động,đang ve vãn,,metaphor
+dòng code,vi-rút,phần mềm độc hại,vi-rút,,science
+dòng code,vi-rút,sự sao chép,sự sinh sản,,science
+dòng code,vi-rút,sự cài đặt,sự nhiễm trùng,,science
+dòng code,vi-rút,sự xoá bỏ,sự diệt trừ,,science
+dòng code,vi-rút,phần mềm diệt vi-rút,vắc-xin,,science
+tình yêu,sự buôn bán,con người,người mua,"người bán",metaphor
+tình yêu,sự buôn bán,thuộc tính,hàng hóa,"tiền tệ,đồng tiền",metaphor
+tình yêu,sự buôn bán,sự cam kết,điều khoản,,metaphor
+xã hội,xe lửa,công dân,hành khách,,metaphor
+xã hội,xe lửa,mọi người,hành khách,,metaphor
+xã hội,xe lửa,pháp luật,đường ray,,metaphor
+xã hội,xe lửa,hiến pháp,đường ray,,metaphor
+xã hội,xe lửa,lịch sử,tuyến đường,"hành trình",metaphor
+xã hội,xe lửa,giai cấp,toa tàu,"toa xe,toa",metaphor
+xã hội,xe lửa,nhà lãnh đạo,người lái,"người lái tàu,lái tàu,tài xế",metaphor
+xã hội,xe lửa,hộ chiếu,vé,"giấy thông hành",metaphor
+xã hội,xe lửa,tương lai,điểm đến,,metaphor
+xã hội,xe lửa,ngân sách,nhiên liệu,,metaphor
+sự nghiệp,hành trình,giáo dục,nhiên liệu,,metaphor
+sự nghiệp,hành trình,kỹ năng,nhiên liệu,,metaphor
+sự nghiệp,hành trình,công việc,chuyên chở,"nhà ga",metaphor
+sự nghiệp,hành trình,kinh nghiệm,hành lý,,metaphor
+sự nghiệp,hành trình,đồng nghiệp,lữ khách,"người du lịch",metaphor
+sự nghiệp,hành trình,người lao động,lữ khách,"người du lịch",metaphor
+sự nghiệp,hành trình,nghỉ hưu,điểm đến,"đích đến",metaphor
+sự nghiệp,hành trình,văn phòng,toa xe,,metaphor
+sự nghiệp,hành trình,ông chủ,người hướng dẫn,,metaphor
+sự nghiệp,hành trình,sự tài trợ vốn,tấm vé,"thông hành",metaphor
+nhà nước,gia đình,chủ tịch,bố,,metaphor
+nhà nước,gia đình,thống đốc,bố,,metaphor
+nhà nước,gia đình,công dân,đứa trẻ,"anh em,họ hàng",metaphor
+nhà nước,gia đình,pháp luật,quy tắc,"luật lệ",metaphor
+nhà nước,gia đình,chính phủ,cha mẹ,,metaphor
+nhà nước,gia đình,trợ cấp,đồ ăn,"dinh dưỡng",metaphor
+nhà nước,gia đình,đất nước,nhà,,metaphor
+chính trị,trò chơi,chính trị gia,người chơi,,metaphor
+chính trị,trò chơi,cuộc bầu cử,cược,"cá cược",metaphor
+chính trị,trò chơi,pháp luật,quy tắc,,metaphor
+chính trị,trò chơi,quốc hội,sân chơi,,metaphor
+chính trị,trò chơi,báo chí truyền thông,quả bóng,,metaphor
+chính trị,trò chơi,công dân,món đồ chơi,,metaphor
+chính trị,nhà hát,chính trị gia,diễn viên,,metaphor
+chính trị,nhà hát,chiến dịch,hiệu suất,"trình diễn",metaphor
+chính trị,nhà hát,quốc hội,sân khấu,,metaphor
+chính trị,nhà hát,báo chí truyền thông,nhà phê bình,"tờ quảng cáo",metaphor
+chính trị,nhà hát,quần chúng,khán giả,,metaphor
+chính trị,nhà hát,công dân,khán giả,,metaphor
+chính trị,máy móc,pháp luật,thuật toán,"thủ tục,hướng dẫn,quy trình",metaphor
+chính trị,máy móc,chủ tịch,người điều hành,,metaphor
+chính trị,máy móc,báo chí truyền thông,dầu,"nhiên liệu",metaphor
+chính trị,máy móc,chiến dịch,dầu,"nhiên liệu",metaphor
+chính trị,máy móc,tiền bạc,dầu,"nhiên liệu",metaphor
+chính trị,máy móc,khủng hoảng,sự cố,,metaphor
+chính trị,máy móc,tham nhũng,rỉ sét,,metaphor
+kết hôn,trò chơi,vợ chồng,người chơi,,metaphor
+kết hôn,trò chơi,nhà,sân chơi,,metaphor
+kết hôn,trò chơi,cuộc cãi vã,cuộc thi đấu,,metaphor
+kết hôn,trò chơi,ly hôn,sự đánh bại,"sự mất mát,thất bại",metaphor
+việc kinh doanh,chiến tranh,đối thủ cạnh tranh,kẻ thù,,metaphor
+việc kinh doanh,chiến tranh,thị trường,chiến trường,,metaphor
+việc kinh doanh,chiến tranh,tiền bạc,vũ khí,,metaphor
+việc kinh doanh,chiến tranh,sản phẩm,vũ khí,,metaphor
+việc kinh doanh,chiến tranh,luật sư,vũ khí,"lính",metaphor
+việc kinh doanh,chiến tranh,người lao động,lính,,metaphor
+việc kinh doanh,chiến tranh,thu nhập,chiến tích,"chiến lợi phẩm",metaphor
+việc kinh doanh,chiến tranh,lợi nhuận,chiến tích,"chiến lợi phẩm",metaphor
+việc kinh doanh,chiến tranh,khách hàng,chiến tích,"chiến lợi phẩm",metaphor
+việc kinh doanh,chiến tranh,giám đốc điều hành,tướng,,metaphor
+việc kinh doanh,chiến tranh,công ty,quân đội,,metaphor
+việc kinh doanh,chiến tranh,người lao động,quân đội,"đội quân",metaphor
+tội phạm,bệnh tật,kẻ phạm tội,vi-rút,"vi khuẩn,ký sinh trùng,bệnh tật",metaphor
+tội phạm,bệnh tật,việc xét xử,sự đánh giá,,metaphor
+tội phạm,bệnh tật,nhà tù,cách ly,"khu trú",metaphor
+tội phạm,bệnh tật,lời tuyên án,chẩn đoán,,metaphor
+tội phạm,bệnh tật,hình phạt,ca phẫu thuật,"chữa bệnh,phương thuốc,thuốc men",metaphor
+tội phạm,bệnh tật,xã hội,bệnh nhân,,metaphor
